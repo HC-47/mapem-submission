@@ -71099,6 +71099,228 @@
     "opening_variant": "EUR"
   },
   {
+    "id": "eurostat-nama-10r-3nlp",
+    "title": "Nominal Labour productivity",
+    "description": "Nominal Labour productivity, across European regions, from Eurostat table nama_10r_3nlp.",
+    "subject": "Nominal Labour productivity",
+    "category": "Economy",
+    "publisher": "Eurostat",
+    "source": "Eurostat nama_10r_3nlp",
+    "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10r_3nlp/default/table",
+    "source_type": "official",
+    "status": "official_source",
+    "licence": {
+      "id": "EC-REUSE-2011-833",
+      "name": "European Commission reuse policy (Decision 2011/833/EU)",
+      "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+      "attribution": "Source: Eurostat (nama_10r_3nlp)",
+      "commercial_use": true,
+      "attribution_required": true,
+      "share_alike": false,
+      "redistribution": true
+    },
+    "methodology": "Direct extract from Eurostat nama_10r_3nlp. The slice this dataset publishes is fixed by its filters; what varies inside it becomes the indicators, discovered from the source rather than chosen. Coverage follows the NUTS 2024 geography contract and upstream availability, not a fixed country list.",
+    "geography": {
+      "scheme": "NUTS",
+      "version": "2024",
+      "levels": [0, 1, 2, 3]
+    },
+    "geographic_coverage": ["Europe (NUTS 2024)"],
+    "temporal_frequency": "annual",
+    "semantic_hints": {
+      "aliases": [],
+      "topics": ["economy"],
+      "example_questions": [],
+      "caveats": []
+    },
+    "created_at": "2026-12-10",
+    "quality": {
+      "score": 95,
+      "methodology_documented": true,
+      "source_documented": true,
+      "reproducible": true,
+      "peer_reviews": 0,
+      "community_votes": 0
+    },
+    "dataset_code": "nama_10r_3nlp",
+    "filters": {
+      "freq": "A",
+      "unit": "EUR"
+    },
+    "period_start": "2015",
+    "period_end": "latest",
+    "indicator_dimension": "na_item",
+    "variant": {
+      "dimension": "unit",
+      "code": "EUR",
+      "label": "Euro",
+      "unit": "€"
+    },
+    "indicators": [
+      {
+        "id": "nlpr-per",
+        "name": "Nominal labour productivity per person",
+        "description": "Nominal Labour productivity — Nominal labour productivity per person (NLPR_PER).",
+        "unit": "€",
+        "statistic": "annual_value",
+        "definition": {
+          "na_item": "NLPR_PER"
+        },
+        "code": "NLPR_PER",
+        "primary": true
+      }
+    ],
+    "opening_variant": "EUR"
+  },
+  {
+    "id": "eurostat-nama-10r-3nlp-nac",
+    "title": "Nominal Labour productivity · National currency",
+    "description": "Nominal Labour productivity, across European regions, from Eurostat table nama_10r_3nlp.",
+    "subject": "Nominal Labour productivity",
+    "category": "Economy",
+    "publisher": "Eurostat",
+    "source": "Eurostat nama_10r_3nlp",
+    "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10r_3nlp/default/table",
+    "source_type": "official",
+    "status": "official_source",
+    "licence": {
+      "id": "EC-REUSE-2011-833",
+      "name": "European Commission reuse policy (Decision 2011/833/EU)",
+      "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+      "attribution": "Source: Eurostat (nama_10r_3nlp)",
+      "commercial_use": true,
+      "attribution_required": true,
+      "share_alike": false,
+      "redistribution": true
+    },
+    "methodology": "Direct extract from Eurostat nama_10r_3nlp. The slice this dataset publishes is fixed by its filters; what varies inside it becomes the indicators, discovered from the source rather than chosen. Coverage follows the NUTS 2024 geography contract and upstream availability, not a fixed country list.",
+    "geography": {
+      "scheme": "NUTS",
+      "version": "2024",
+      "levels": [0, 1, 2, 3]
+    },
+    "geographic_coverage": ["Europe (NUTS 2024)"],
+    "temporal_frequency": "annual",
+    "semantic_hints": {
+      "aliases": [],
+      "topics": ["economy"],
+      "example_questions": [],
+      "caveats": []
+    },
+    "created_at": "2026-12-10",
+    "quality": {
+      "score": 95,
+      "methodology_documented": true,
+      "source_documented": true,
+      "reproducible": true,
+      "peer_reviews": 0,
+      "community_votes": 0
+    },
+    "dataset_code": "nama_10r_3nlp",
+    "filters": {
+      "freq": "A",
+      "unit": "NAC"
+    },
+    "period_start": "2015",
+    "period_end": "latest",
+    "indicator_dimension": "na_item",
+    "variant": {
+      "dimension": "unit",
+      "code": "NAC",
+      "label": "National currency",
+      "unit": "National currency"
+    },
+    "indicators": [
+      {
+        "id": "nlpr-per",
+        "name": "Nominal labour productivity per person",
+        "description": "Nominal Labour productivity — Nominal labour productivity per person (NLPR_PER).",
+        "unit": "National currency",
+        "statistic": "annual_value",
+        "definition": {
+          "na_item": "NLPR_PER"
+        },
+        "code": "NLPR_PER",
+        "primary": true
+      }
+    ],
+    "opening_variant": "EUR"
+  },
+  {
+    "id": "eurostat-nama-10r-3nlp-pc-eu27-2020-meur-cp",
+    "title": "Nominal Labour productivity · Percentage of EU27 (from 2020) total (based on million euro), current prices",
+    "description": "Nominal Labour productivity, across European regions, from Eurostat table nama_10r_3nlp.",
+    "subject": "Nominal Labour productivity",
+    "category": "Economy",
+    "publisher": "Eurostat",
+    "source": "Eurostat nama_10r_3nlp",
+    "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10r_3nlp/default/table",
+    "source_type": "official",
+    "status": "official_source",
+    "licence": {
+      "id": "EC-REUSE-2011-833",
+      "name": "European Commission reuse policy (Decision 2011/833/EU)",
+      "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+      "attribution": "Source: Eurostat (nama_10r_3nlp)",
+      "commercial_use": true,
+      "attribution_required": true,
+      "share_alike": false,
+      "redistribution": true
+    },
+    "methodology": "Direct extract from Eurostat nama_10r_3nlp. The slice this dataset publishes is fixed by its filters; what varies inside it becomes the indicators, discovered from the source rather than chosen. Coverage follows the NUTS 2024 geography contract and upstream availability, not a fixed country list.",
+    "geography": {
+      "scheme": "NUTS",
+      "version": "2024",
+      "levels": [0, 1, 2, 3]
+    },
+    "geographic_coverage": ["Europe (NUTS 2024)"],
+    "temporal_frequency": "annual",
+    "semantic_hints": {
+      "aliases": [],
+      "topics": ["economy"],
+      "example_questions": [],
+      "caveats": []
+    },
+    "created_at": "2026-12-10",
+    "quality": {
+      "score": 95,
+      "methodology_documented": true,
+      "source_documented": true,
+      "reproducible": true,
+      "peer_reviews": 0,
+      "community_votes": 0
+    },
+    "dataset_code": "nama_10r_3nlp",
+    "filters": {
+      "freq": "A",
+      "unit": "PC_EU27_2020_MEUR_CP"
+    },
+    "period_start": "2015",
+    "period_end": "latest",
+    "indicator_dimension": "na_item",
+    "variant": {
+      "dimension": "unit",
+      "code": "PC_EU27_2020_MEUR_CP",
+      "label": "Percentage of EU27 (from 2020) total (based on million euro), current prices",
+      "unit": "Percentage of EU27 (from 2020) total (based on million euro), current prices"
+    },
+    "indicators": [
+      {
+        "id": "nlpr-per",
+        "name": "Nominal labour productivity per person",
+        "description": "Nominal Labour productivity — Nominal labour productivity per person (NLPR_PER).",
+        "unit": "Percentage of EU27 (from 2020) total (based on million euro), current prices",
+        "statistic": "annual_value",
+        "definition": {
+          "na_item": "NLPR_PER"
+        },
+        "code": "NLPR_PER",
+        "primary": true
+      }
+    ],
+    "opening_variant": "EUR"
+  },
+  {
     "id": "eurostat-demo-r-d3area",
     "title": "Area",
     "description": "Area, across European regions, from Eurostat table demo_r_d3area.",
