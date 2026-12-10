@@ -34642,12 +34642,255 @@
       "farmtype": "TOTAL",
       "so_eur": "TOTAL",
       "uaarea": "TOTAL",
-      "lsu": "TOTAL"
+      "lsu": "TOTAL",
+      "unit": "HD"
     },
     "period_start": "2015",
     "period_end": "latest",
     "indicator_dimension": "animals",
+    "variant": {
+      "dimension": "unit",
+      "code": "HD",
+      "label": "Head (animal)",
+      "unit": "Head (animal)"
+    },
     "indicators": [
+      {
+        "id": "a0010x1000",
+        "name": "Livestock excluding live horses, asses, mules and hinnies",
+        "description": "Main livestock indicators — Livestock excluding live horses, asses, mules and hinnies (A0010X1000).",
+        "unit": "Head (animal)",
+        "statistic": "annual_value",
+        "definition": {
+          "animals": "A0010X1000"
+        },
+        "code": "A0010X1000",
+        "primary": true
+      },
+      {
+        "id": "a2000",
+        "name": "Live bovine animals",
+        "description": "Main livestock indicators — Live bovine animals (A2000).",
+        "unit": "Head (animal)",
+        "statistic": "annual_value",
+        "definition": {
+          "animals": "A2000"
+        },
+        "code": "A2000",
+        "primary": true
+      },
+      {
+        "id": "a3100",
+        "name": "Live swine, domestic species",
+        "description": "Main livestock indicators — Live swine, domestic species (A3100).",
+        "unit": "Head (animal)",
+        "statistic": "annual_value",
+        "definition": {
+          "animals": "A3100"
+        },
+        "code": "A3100",
+        "primary": true
+      },
+      {
+        "id": "a4100",
+        "name": "Live sheep",
+        "description": "Main livestock indicators — Live sheep (A4100).",
+        "unit": "Head (animal)",
+        "statistic": "annual_value",
+        "definition": {
+          "animals": "A4100"
+        },
+        "code": "A4100",
+        "primary": true
+      },
+      {
+        "id": "a4200",
+        "name": "Live goats",
+        "description": "Main livestock indicators — Live goats (A4200).",
+        "unit": "Head (animal)",
+        "statistic": "annual_value",
+        "definition": {
+          "animals": "A4200"
+        },
+        "code": "A4200",
+        "primary": true
+      },
+      {
+        "id": "a5000",
+        "name": "Live poultry",
+        "description": "Main livestock indicators — Live poultry (A5000).",
+        "unit": "Head (animal)",
+        "statistic": "annual_value",
+        "definition": {
+          "animals": "A5000"
+        },
+        "code": "A5000",
+        "primary": true
+      },
+      {
+        "id": "a6111",
+        "name": "Rabbits, breeding females",
+        "description": "Main livestock indicators — Rabbits, breeding females (A6111).",
+        "unit": "Head (animal)",
+        "statistic": "annual_value",
+        "definition": {
+          "animals": "A6111"
+        },
+        "code": "A6111",
+        "primary": true
+      }
+    ],
+    "headline": "a0010x1000",
+    "opening_variant": "LSU"
+  },
+  {
+    "id": "eurostat-ef-lsk-main-hld",
+    "title": "Main livestock indicators · Holding",
+    "description": "Main livestock indicators, across European regions, from Eurostat table ef_lsk_main.",
+    "subject": "Main livestock indicators",
+    "category": "Agriculture",
+    "publisher": "Eurostat",
+    "source": "Eurostat ef_lsk_main",
+    "source_url": "https://ec.europa.eu/eurostat/databrowser/view/ef_lsk_main/default/table",
+    "source_type": "official",
+    "status": "official_source",
+    "licence": {
+      "id": "EC-REUSE-2011-833",
+      "name": "European Commission reuse policy (Decision 2011/833/EU)",
+      "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+      "attribution": "Source: Eurostat (ef_lsk_main)",
+      "commercial_use": true,
+      "attribution_required": true,
+      "share_alike": false,
+      "redistribution": true
+    },
+    "methodology": "Direct extract from Eurostat ef_lsk_main. The slice this dataset publishes is fixed by its filters; what varies inside it becomes the indicators, discovered from the source rather than chosen. Coverage follows the NUTS 2024 geography contract and upstream availability, not a fixed country list.",
+    "geography": {
+      "scheme": "NUTS",
+      "version": "2024",
+      "levels": [0, 2]
+    },
+    "geographic_coverage": ["Europe (NUTS 2024)"],
+    "temporal_frequency": "annual",
+    "semantic_hints": {
+      "aliases": [],
+      "topics": ["agriculture"],
+      "example_questions": [],
+      "caveats": []
+    },
+    "created_at": "2026-09-22",
+    "quality": {
+      "score": 95,
+      "methodology_documented": true,
+      "source_documented": true,
+      "reproducible": true,
+      "peer_reviews": 0,
+      "community_votes": 0
+    },
+    "dataset_code": "ef_lsk_main",
+    "filters": {
+      "freq": "A",
+      "statinfo": "TOTAL",
+      "farmtype": "TOTAL",
+      "so_eur": "TOTAL",
+      "uaarea": "TOTAL",
+      "lsu": "TOTAL",
+      "unit": "HLD"
+    },
+    "period_start": "2015",
+    "period_end": "latest",
+    "indicator_dimension": "animals",
+    "variant": {
+      "dimension": "unit",
+      "code": "HLD",
+      "label": "Holding",
+      "unit": "Holding"
+    },
+    "indicators": [
+      {
+        "id": "a0010x1000",
+        "name": "Livestock excluding live horses, asses, mules and hinnies",
+        "description": "Main livestock indicators — Livestock excluding live horses, asses, mules and hinnies (A0010X1000).",
+        "unit": "Holding",
+        "statistic": "annual_value",
+        "definition": {
+          "animals": "A0010X1000"
+        },
+        "code": "A0010X1000",
+        "primary": true
+      },
+      {
+        "id": "a2000",
+        "name": "Live bovine animals",
+        "description": "Main livestock indicators — Live bovine animals (A2000).",
+        "unit": "Holding",
+        "statistic": "annual_value",
+        "definition": {
+          "animals": "A2000"
+        },
+        "code": "A2000",
+        "primary": true
+      },
+      {
+        "id": "a3100",
+        "name": "Live swine, domestic species",
+        "description": "Main livestock indicators — Live swine, domestic species (A3100).",
+        "unit": "Holding",
+        "statistic": "annual_value",
+        "definition": {
+          "animals": "A3100"
+        },
+        "code": "A3100",
+        "primary": true
+      },
+      {
+        "id": "a4100",
+        "name": "Live sheep",
+        "description": "Main livestock indicators — Live sheep (A4100).",
+        "unit": "Holding",
+        "statistic": "annual_value",
+        "definition": {
+          "animals": "A4100"
+        },
+        "code": "A4100",
+        "primary": true
+      },
+      {
+        "id": "a4200",
+        "name": "Live goats",
+        "description": "Main livestock indicators — Live goats (A4200).",
+        "unit": "Holding",
+        "statistic": "annual_value",
+        "definition": {
+          "animals": "A4200"
+        },
+        "code": "A4200",
+        "primary": true
+      },
+      {
+        "id": "a5000",
+        "name": "Live poultry",
+        "description": "Main livestock indicators — Live poultry (A5000).",
+        "unit": "Holding",
+        "statistic": "annual_value",
+        "definition": {
+          "animals": "A5000"
+        },
+        "code": "A5000",
+        "primary": true
+      },
+      {
+        "id": "a6111",
+        "name": "Rabbits, breeding females",
+        "description": "Main livestock indicators — Rabbits, breeding females (A6111).",
+        "unit": "Holding",
+        "statistic": "annual_value",
+        "definition": {
+          "animals": "A6111"
+        },
+        "code": "A6111",
+        "primary": true
+      },
       {
         "id": "a6900a",
         "name": "Other animals excluding ostriches, rabbits, bees, insects and pet animals",
@@ -34655,13 +34898,166 @@
         "unit": "Holding",
         "statistic": "annual_value",
         "definition": {
-          "upstream_unit": "HLD",
           "animals": "A6900A"
         },
         "code": "A6900A",
         "primary": true
       }
-    ]
+    ],
+    "headline": "a0010x1000",
+    "opening_variant": "LSU"
+  },
+  {
+    "id": "eurostat-ef-lsk-main-lsu",
+    "title": "Main livestock indicators · Livestock unit (LSU)",
+    "description": "Main livestock indicators, across European regions, from Eurostat table ef_lsk_main.",
+    "subject": "Main livestock indicators",
+    "category": "Agriculture",
+    "publisher": "Eurostat",
+    "source": "Eurostat ef_lsk_main",
+    "source_url": "https://ec.europa.eu/eurostat/databrowser/view/ef_lsk_main/default/table",
+    "source_type": "official",
+    "status": "official_source",
+    "licence": {
+      "id": "EC-REUSE-2011-833",
+      "name": "European Commission reuse policy (Decision 2011/833/EU)",
+      "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+      "attribution": "Source: Eurostat (ef_lsk_main)",
+      "commercial_use": true,
+      "attribution_required": true,
+      "share_alike": false,
+      "redistribution": true
+    },
+    "methodology": "Direct extract from Eurostat ef_lsk_main. The slice this dataset publishes is fixed by its filters; what varies inside it becomes the indicators, discovered from the source rather than chosen. Coverage follows the NUTS 2024 geography contract and upstream availability, not a fixed country list.",
+    "geography": {
+      "scheme": "NUTS",
+      "version": "2024",
+      "levels": [0, 2]
+    },
+    "geographic_coverage": ["Europe (NUTS 2024)"],
+    "temporal_frequency": "annual",
+    "semantic_hints": {
+      "aliases": [],
+      "topics": ["agriculture"],
+      "example_questions": [],
+      "caveats": []
+    },
+    "created_at": "2026-09-22",
+    "quality": {
+      "score": 95,
+      "methodology_documented": true,
+      "source_documented": true,
+      "reproducible": true,
+      "peer_reviews": 0,
+      "community_votes": 0
+    },
+    "dataset_code": "ef_lsk_main",
+    "filters": {
+      "freq": "A",
+      "statinfo": "TOTAL",
+      "farmtype": "TOTAL",
+      "so_eur": "TOTAL",
+      "uaarea": "TOTAL",
+      "lsu": "TOTAL",
+      "unit": "LSU"
+    },
+    "period_start": "2015",
+    "period_end": "latest",
+    "indicator_dimension": "animals",
+    "variant": {
+      "dimension": "unit",
+      "code": "LSU",
+      "label": "Livestock unit (LSU)",
+      "unit": "Livestock unit (LSU)"
+    },
+    "indicators": [
+      {
+        "id": "a0010x1000",
+        "name": "Livestock excluding live horses, asses, mules and hinnies",
+        "description": "Main livestock indicators — Livestock excluding live horses, asses, mules and hinnies (A0010X1000).",
+        "unit": "Livestock unit (LSU)",
+        "statistic": "annual_value",
+        "definition": {
+          "animals": "A0010X1000"
+        },
+        "code": "A0010X1000",
+        "primary": true
+      },
+      {
+        "id": "a2000",
+        "name": "Live bovine animals",
+        "description": "Main livestock indicators — Live bovine animals (A2000).",
+        "unit": "Livestock unit (LSU)",
+        "statistic": "annual_value",
+        "definition": {
+          "animals": "A2000"
+        },
+        "code": "A2000",
+        "primary": true
+      },
+      {
+        "id": "a3100",
+        "name": "Live swine, domestic species",
+        "description": "Main livestock indicators — Live swine, domestic species (A3100).",
+        "unit": "Livestock unit (LSU)",
+        "statistic": "annual_value",
+        "definition": {
+          "animals": "A3100"
+        },
+        "code": "A3100",
+        "primary": true
+      },
+      {
+        "id": "a4100",
+        "name": "Live sheep",
+        "description": "Main livestock indicators — Live sheep (A4100).",
+        "unit": "Livestock unit (LSU)",
+        "statistic": "annual_value",
+        "definition": {
+          "animals": "A4100"
+        },
+        "code": "A4100",
+        "primary": true
+      },
+      {
+        "id": "a4200",
+        "name": "Live goats",
+        "description": "Main livestock indicators — Live goats (A4200).",
+        "unit": "Livestock unit (LSU)",
+        "statistic": "annual_value",
+        "definition": {
+          "animals": "A4200"
+        },
+        "code": "A4200",
+        "primary": true
+      },
+      {
+        "id": "a5000",
+        "name": "Live poultry",
+        "description": "Main livestock indicators — Live poultry (A5000).",
+        "unit": "Livestock unit (LSU)",
+        "statistic": "annual_value",
+        "definition": {
+          "animals": "A5000"
+        },
+        "code": "A5000",
+        "primary": true
+      },
+      {
+        "id": "a6111",
+        "name": "Rabbits, breeding females",
+        "description": "Main livestock indicators — Rabbits, breeding females (A6111).",
+        "unit": "Livestock unit (LSU)",
+        "statistic": "annual_value",
+        "definition": {
+          "animals": "A6111"
+        },
+        "code": "A6111",
+        "primary": true
+      }
+    ],
+    "headline": "a0010x1000",
+    "opening_variant": "LSU"
   },
   {
     "id": "eurostat-ef-lus-main",
