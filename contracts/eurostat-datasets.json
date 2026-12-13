@@ -19667,8 +19667,8 @@
     "id": "eurostat-educ-uoe-enrp03",
     "title": "Pupils enrolled in early childhood education",
     "description": "Pupils enrolled in early childhood education, across European regions, from Eurostat table educ_uoe_enrp03.",
-    "subject": "Pupils enrolled in early childhood education",
-    "breakdown": "sex",
+    "subject": "Pupils and students enrolled",
+    "breakdown": "education level",
     "category": "Education",
     "publisher": "Eurostat",
     "source": "Eurostat educ_uoe_enrp03",
@@ -19717,6 +19717,14 @@
     "period_start": "2015",
     "period_end": "latest",
     "indicator_dimension": "isced11",
+    "coordinates": {
+      "sex": {
+        "code": "T",
+        "label": "Total",
+        "total": true,
+        "scope": "macro"
+      }
+    },
     "indicators": [
       {
         "id": "ed0",
@@ -19726,6 +19734,7 @@
         "statistic": "annual_value",
         "definition": {
           "upstream_unit": "NR",
+          "sex": "T",
           "isced11": "ED0"
         },
         "code": "ED0",
@@ -19739,20 +19748,233 @@
         "statistic": "annual_value",
         "definition": {
           "upstream_unit": "NR",
+          "sex": "T",
           "isced11": "ED02"
         },
         "code": "ED02",
         "primary": true
       }
     ],
-    "headline": "ed0"
+    "headline": "ed0",
+    "dimension_labels": {
+      "sex": "Sex"
+    },
+    "subject_measure": {
+      "code": "PERSONS",
+      "label": "Persons",
+      "unit": "number"
+    }
+  },
+  {
+    "id": "eurostat-educ-uoe-enrp03-m",
+    "title": "Pupils enrolled in early childhood education · Males",
+    "description": "Pupils enrolled in early childhood education, across European regions, from Eurostat table educ_uoe_enrp03. Limited to males.",
+    "subject": "Pupils and students enrolled",
+    "breakdown": "education level",
+    "category": "Education",
+    "publisher": "Eurostat",
+    "source": "Eurostat educ_uoe_enrp03",
+    "source_url": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_enrp03/default/table",
+    "source_type": "official",
+    "status": "official_source",
+    "licence": {
+      "id": "EC-REUSE-2011-833",
+      "name": "European Commission reuse policy (Decision 2011/833/EU)",
+      "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+      "attribution": "Source: Eurostat (educ_uoe_enrp03)",
+      "commercial_use": true,
+      "attribution_required": true,
+      "share_alike": false,
+      "redistribution": true
+    },
+    "methodology": "Direct extract from Eurostat educ_uoe_enrp03. The slice this dataset publishes is fixed by its filters; what varies inside it becomes the indicators, discovered from the source rather than chosen. Coverage follows the NUTS 2024 geography contract and upstream availability, not a fixed country list. Limited to males.",
+    "geography": {
+      "scheme": "NUTS",
+      "version": "2024",
+      "levels": [0, 1, 2]
+    },
+    "geographic_coverage": ["Europe (NUTS 2024)"],
+    "temporal_frequency": "annual",
+    "semantic_hints": {
+      "aliases": [],
+      "topics": ["education"],
+      "example_questions": [],
+      "caveats": []
+    },
+    "created_at": "2026-09-20",
+    "quality": {
+      "score": 95,
+      "methodology_documented": true,
+      "source_documented": true,
+      "reproducible": true,
+      "peer_reviews": 0,
+      "community_votes": 0
+    },
+    "dataset_code": "educ_uoe_enrp03",
+    "filters": {
+      "freq": "A",
+      "unit": "NR",
+      "sex": "M"
+    },
+    "period_start": "2015",
+    "period_end": "latest",
+    "indicator_dimension": "isced11",
+    "coordinates": {
+      "sex": {
+        "code": "M",
+        "label": "Males",
+        "total": false,
+        "scope": "macro"
+      }
+    },
+    "indicators": [
+      {
+        "id": "ed0",
+        "name": "Early childhood education",
+        "description": "Pupils enrolled in early childhood education — Early childhood education (ED0).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "M",
+          "isced11": "ED0"
+        },
+        "code": "ED0",
+        "primary": true
+      },
+      {
+        "id": "ed02",
+        "name": "Pre-primary education",
+        "description": "Pupils enrolled in early childhood education — Pre-primary education (ED02).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "M",
+          "isced11": "ED02"
+        },
+        "code": "ED02",
+        "primary": true
+      }
+    ],
+    "headline": "ed0",
+    "dimension_labels": {
+      "sex": "Sex"
+    },
+    "subject_measure": {
+      "code": "PERSONS",
+      "label": "Persons",
+      "unit": "number"
+    }
+  },
+  {
+    "id": "eurostat-educ-uoe-enrp03-f",
+    "title": "Pupils enrolled in early childhood education · Females",
+    "description": "Pupils enrolled in early childhood education, across European regions, from Eurostat table educ_uoe_enrp03. Limited to females.",
+    "subject": "Pupils and students enrolled",
+    "breakdown": "education level",
+    "category": "Education",
+    "publisher": "Eurostat",
+    "source": "Eurostat educ_uoe_enrp03",
+    "source_url": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_enrp03/default/table",
+    "source_type": "official",
+    "status": "official_source",
+    "licence": {
+      "id": "EC-REUSE-2011-833",
+      "name": "European Commission reuse policy (Decision 2011/833/EU)",
+      "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+      "attribution": "Source: Eurostat (educ_uoe_enrp03)",
+      "commercial_use": true,
+      "attribution_required": true,
+      "share_alike": false,
+      "redistribution": true
+    },
+    "methodology": "Direct extract from Eurostat educ_uoe_enrp03. The slice this dataset publishes is fixed by its filters; what varies inside it becomes the indicators, discovered from the source rather than chosen. Coverage follows the NUTS 2024 geography contract and upstream availability, not a fixed country list. Limited to females.",
+    "geography": {
+      "scheme": "NUTS",
+      "version": "2024",
+      "levels": [0, 1, 2]
+    },
+    "geographic_coverage": ["Europe (NUTS 2024)"],
+    "temporal_frequency": "annual",
+    "semantic_hints": {
+      "aliases": [],
+      "topics": ["education"],
+      "example_questions": [],
+      "caveats": []
+    },
+    "created_at": "2026-09-20",
+    "quality": {
+      "score": 95,
+      "methodology_documented": true,
+      "source_documented": true,
+      "reproducible": true,
+      "peer_reviews": 0,
+      "community_votes": 0
+    },
+    "dataset_code": "educ_uoe_enrp03",
+    "filters": {
+      "freq": "A",
+      "unit": "NR",
+      "sex": "F"
+    },
+    "period_start": "2015",
+    "period_end": "latest",
+    "indicator_dimension": "isced11",
+    "coordinates": {
+      "sex": {
+        "code": "F",
+        "label": "Females",
+        "total": false,
+        "scope": "macro"
+      }
+    },
+    "indicators": [
+      {
+        "id": "ed0",
+        "name": "Early childhood education",
+        "description": "Pupils enrolled in early childhood education — Early childhood education (ED0).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "F",
+          "isced11": "ED0"
+        },
+        "code": "ED0",
+        "primary": true
+      },
+      {
+        "id": "ed02",
+        "name": "Pre-primary education",
+        "description": "Pupils enrolled in early childhood education — Pre-primary education (ED02).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "F",
+          "isced11": "ED02"
+        },
+        "code": "ED02",
+        "primary": true
+      }
+    ],
+    "headline": "ed0",
+    "dimension_labels": {
+      "sex": "Sex"
+    },
+    "subject_measure": {
+      "code": "PERSONS",
+      "label": "Persons",
+      "unit": "number"
+    }
   },
   {
     "id": "eurostat-educ-uoe-enrs03",
     "title": "Pupils enrolled in lower-secondary education",
     "description": "Pupils enrolled in lower-secondary education, across European regions, from Eurostat table educ_uoe_enrs03.",
-    "subject": "Pupils enrolled in lower-secondary education",
-    "breakdown": "programme orientation, sex",
+    "subject": "Pupils and students enrolled",
+    "breakdown": "education level",
     "category": "Education",
     "publisher": "Eurostat",
     "source": "Eurostat educ_uoe_enrs03",
@@ -19801,6 +20023,14 @@
     "period_start": "2015",
     "period_end": "latest",
     "indicator_dimension": "isced11",
+    "coordinates": {
+      "sex": {
+        "code": "T",
+        "label": "Total",
+        "total": true,
+        "scope": "macro"
+      }
+    },
     "indicators": [
       {
         "id": "ed2",
@@ -19810,6 +20040,7 @@
         "statistic": "annual_value",
         "definition": {
           "upstream_unit": "NR",
+          "sex": "T",
           "isced11": "ED2"
         },
         "code": "ED2",
@@ -19823,20 +20054,233 @@
         "statistic": "annual_value",
         "definition": {
           "upstream_unit": "NR",
+          "sex": "T",
           "isced11": "ED24"
         },
         "code": "ED24",
         "primary": true
       }
     ],
-    "headline": "ed2"
+    "headline": "ed2",
+    "dimension_labels": {
+      "sex": "Sex"
+    },
+    "subject_measure": {
+      "code": "PERSONS",
+      "label": "Persons",
+      "unit": "number"
+    }
+  },
+  {
+    "id": "eurostat-educ-uoe-enrs03-m",
+    "title": "Pupils enrolled in lower-secondary education · Males",
+    "description": "Pupils enrolled in lower-secondary education, across European regions, from Eurostat table educ_uoe_enrs03. Limited to males.",
+    "subject": "Pupils and students enrolled",
+    "breakdown": "education level",
+    "category": "Education",
+    "publisher": "Eurostat",
+    "source": "Eurostat educ_uoe_enrs03",
+    "source_url": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_enrs03/default/table",
+    "source_type": "official",
+    "status": "official_source",
+    "licence": {
+      "id": "EC-REUSE-2011-833",
+      "name": "European Commission reuse policy (Decision 2011/833/EU)",
+      "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+      "attribution": "Source: Eurostat (educ_uoe_enrs03)",
+      "commercial_use": true,
+      "attribution_required": true,
+      "share_alike": false,
+      "redistribution": true
+    },
+    "methodology": "Direct extract from Eurostat educ_uoe_enrs03. The slice this dataset publishes is fixed by its filters; what varies inside it becomes the indicators, discovered from the source rather than chosen. Coverage follows the NUTS 2024 geography contract and upstream availability, not a fixed country list. Limited to males.",
+    "geography": {
+      "scheme": "NUTS",
+      "version": "2024",
+      "levels": [0, 1, 2]
+    },
+    "geographic_coverage": ["Europe (NUTS 2024)"],
+    "temporal_frequency": "annual",
+    "semantic_hints": {
+      "aliases": [],
+      "topics": ["education"],
+      "example_questions": [],
+      "caveats": []
+    },
+    "created_at": "2026-09-20",
+    "quality": {
+      "score": 95,
+      "methodology_documented": true,
+      "source_documented": true,
+      "reproducible": true,
+      "peer_reviews": 0,
+      "community_votes": 0
+    },
+    "dataset_code": "educ_uoe_enrs03",
+    "filters": {
+      "freq": "A",
+      "unit": "NR",
+      "sex": "M"
+    },
+    "period_start": "2015",
+    "period_end": "latest",
+    "indicator_dimension": "isced11",
+    "coordinates": {
+      "sex": {
+        "code": "M",
+        "label": "Males",
+        "total": false,
+        "scope": "macro"
+      }
+    },
+    "indicators": [
+      {
+        "id": "ed2",
+        "name": "Lower secondary education",
+        "description": "Pupils enrolled in lower-secondary education — Lower secondary education (ED2).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "M",
+          "isced11": "ED2"
+        },
+        "code": "ED2",
+        "primary": true
+      },
+      {
+        "id": "ed24",
+        "name": "Lower secondary education - general",
+        "description": "Pupils enrolled in lower-secondary education — Lower secondary education - general (ED24).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "M",
+          "isced11": "ED24"
+        },
+        "code": "ED24",
+        "primary": true
+      }
+    ],
+    "headline": "ed2",
+    "dimension_labels": {
+      "sex": "Sex"
+    },
+    "subject_measure": {
+      "code": "PERSONS",
+      "label": "Persons",
+      "unit": "number"
+    }
+  },
+  {
+    "id": "eurostat-educ-uoe-enrs03-f",
+    "title": "Pupils enrolled in lower-secondary education · Females",
+    "description": "Pupils enrolled in lower-secondary education, across European regions, from Eurostat table educ_uoe_enrs03. Limited to females.",
+    "subject": "Pupils and students enrolled",
+    "breakdown": "education level",
+    "category": "Education",
+    "publisher": "Eurostat",
+    "source": "Eurostat educ_uoe_enrs03",
+    "source_url": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_enrs03/default/table",
+    "source_type": "official",
+    "status": "official_source",
+    "licence": {
+      "id": "EC-REUSE-2011-833",
+      "name": "European Commission reuse policy (Decision 2011/833/EU)",
+      "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+      "attribution": "Source: Eurostat (educ_uoe_enrs03)",
+      "commercial_use": true,
+      "attribution_required": true,
+      "share_alike": false,
+      "redistribution": true
+    },
+    "methodology": "Direct extract from Eurostat educ_uoe_enrs03. The slice this dataset publishes is fixed by its filters; what varies inside it becomes the indicators, discovered from the source rather than chosen. Coverage follows the NUTS 2024 geography contract and upstream availability, not a fixed country list. Limited to females.",
+    "geography": {
+      "scheme": "NUTS",
+      "version": "2024",
+      "levels": [0, 1, 2]
+    },
+    "geographic_coverage": ["Europe (NUTS 2024)"],
+    "temporal_frequency": "annual",
+    "semantic_hints": {
+      "aliases": [],
+      "topics": ["education"],
+      "example_questions": [],
+      "caveats": []
+    },
+    "created_at": "2026-09-20",
+    "quality": {
+      "score": 95,
+      "methodology_documented": true,
+      "source_documented": true,
+      "reproducible": true,
+      "peer_reviews": 0,
+      "community_votes": 0
+    },
+    "dataset_code": "educ_uoe_enrs03",
+    "filters": {
+      "freq": "A",
+      "unit": "NR",
+      "sex": "F"
+    },
+    "period_start": "2015",
+    "period_end": "latest",
+    "indicator_dimension": "isced11",
+    "coordinates": {
+      "sex": {
+        "code": "F",
+        "label": "Females",
+        "total": false,
+        "scope": "macro"
+      }
+    },
+    "indicators": [
+      {
+        "id": "ed2",
+        "name": "Lower secondary education",
+        "description": "Pupils enrolled in lower-secondary education — Lower secondary education (ED2).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "F",
+          "isced11": "ED2"
+        },
+        "code": "ED2",
+        "primary": true
+      },
+      {
+        "id": "ed24",
+        "name": "Lower secondary education - general",
+        "description": "Pupils enrolled in lower-secondary education — Lower secondary education - general (ED24).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "F",
+          "isced11": "ED24"
+        },
+        "code": "ED24",
+        "primary": true
+      }
+    ],
+    "headline": "ed2",
+    "dimension_labels": {
+      "sex": "Sex"
+    },
+    "subject_measure": {
+      "code": "PERSONS",
+      "label": "Persons",
+      "unit": "number"
+    }
   },
   {
     "id": "eurostat-educ-uoe-enrs06",
     "title": "Pupils enrolled in upper secondary education",
     "description": "Pupils enrolled in upper secondary education, across European regions, from Eurostat table educ_uoe_enrs06.",
-    "subject": "Pupils enrolled in upper secondary education",
-    "breakdown": "programme orientation, sex",
+    "subject": "Pupils and students enrolled",
+    "breakdown": "education level",
     "category": "Education",
     "publisher": "Eurostat",
     "source": "Eurostat educ_uoe_enrs06",
@@ -19885,6 +20329,14 @@
     "period_start": "2015",
     "period_end": "latest",
     "indicator_dimension": "isced11",
+    "coordinates": {
+      "sex": {
+        "code": "T",
+        "label": "Total",
+        "total": true,
+        "scope": "macro"
+      }
+    },
     "indicators": [
       {
         "id": "ed3",
@@ -19894,6 +20346,7 @@
         "statistic": "annual_value",
         "definition": {
           "upstream_unit": "NR",
+          "sex": "T",
           "isced11": "ED3"
         },
         "code": "ED3",
@@ -19907,6 +20360,7 @@
         "statistic": "annual_value",
         "definition": {
           "upstream_unit": "NR",
+          "sex": "T",
           "isced11": "ED34"
         },
         "code": "ED34",
@@ -19920,20 +20374,261 @@
         "statistic": "annual_value",
         "definition": {
           "upstream_unit": "NR",
+          "sex": "T",
           "isced11": "ED35"
         },
         "code": "ED35",
         "primary": true
       }
     ],
-    "headline": "ed3"
+    "headline": "ed3",
+    "dimension_labels": {
+      "sex": "Sex"
+    },
+    "subject_measure": {
+      "code": "PERSONS",
+      "label": "Persons",
+      "unit": "number"
+    }
+  },
+  {
+    "id": "eurostat-educ-uoe-enrs06-m",
+    "title": "Pupils enrolled in upper secondary education · Males",
+    "description": "Pupils enrolled in upper secondary education, across European regions, from Eurostat table educ_uoe_enrs06. Limited to males.",
+    "subject": "Pupils and students enrolled",
+    "breakdown": "education level",
+    "category": "Education",
+    "publisher": "Eurostat",
+    "source": "Eurostat educ_uoe_enrs06",
+    "source_url": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_enrs06/default/table",
+    "source_type": "official",
+    "status": "official_source",
+    "licence": {
+      "id": "EC-REUSE-2011-833",
+      "name": "European Commission reuse policy (Decision 2011/833/EU)",
+      "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+      "attribution": "Source: Eurostat (educ_uoe_enrs06)",
+      "commercial_use": true,
+      "attribution_required": true,
+      "share_alike": false,
+      "redistribution": true
+    },
+    "methodology": "Direct extract from Eurostat educ_uoe_enrs06. The slice this dataset publishes is fixed by its filters; what varies inside it becomes the indicators, discovered from the source rather than chosen. Coverage follows the NUTS 2024 geography contract and upstream availability, not a fixed country list. Limited to males.",
+    "geography": {
+      "scheme": "NUTS",
+      "version": "2024",
+      "levels": [0, 1, 2]
+    },
+    "geographic_coverage": ["Europe (NUTS 2024)"],
+    "temporal_frequency": "annual",
+    "semantic_hints": {
+      "aliases": [],
+      "topics": ["education"],
+      "example_questions": [],
+      "caveats": []
+    },
+    "created_at": "2026-09-20",
+    "quality": {
+      "score": 95,
+      "methodology_documented": true,
+      "source_documented": true,
+      "reproducible": true,
+      "peer_reviews": 0,
+      "community_votes": 0
+    },
+    "dataset_code": "educ_uoe_enrs06",
+    "filters": {
+      "freq": "A",
+      "unit": "NR",
+      "sex": "M"
+    },
+    "period_start": "2015",
+    "period_end": "latest",
+    "indicator_dimension": "isced11",
+    "coordinates": {
+      "sex": {
+        "code": "M",
+        "label": "Males",
+        "total": false,
+        "scope": "macro"
+      }
+    },
+    "indicators": [
+      {
+        "id": "ed3",
+        "name": "Upper secondary education",
+        "description": "Pupils enrolled in upper secondary education — Upper secondary education (ED3).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "M",
+          "isced11": "ED3"
+        },
+        "code": "ED3",
+        "primary": true
+      },
+      {
+        "id": "ed34",
+        "name": "Upper secondary education - general",
+        "description": "Pupils enrolled in upper secondary education — Upper secondary education - general (ED34).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "M",
+          "isced11": "ED34"
+        },
+        "code": "ED34",
+        "primary": true
+      },
+      {
+        "id": "ed35",
+        "name": "Upper secondary education - vocational",
+        "description": "Pupils enrolled in upper secondary education — Upper secondary education - vocational (ED35).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "M",
+          "isced11": "ED35"
+        },
+        "code": "ED35",
+        "primary": true
+      }
+    ],
+    "headline": "ed3",
+    "dimension_labels": {
+      "sex": "Sex"
+    },
+    "subject_measure": {
+      "code": "PERSONS",
+      "label": "Persons",
+      "unit": "number"
+    }
+  },
+  {
+    "id": "eurostat-educ-uoe-enrs06-f",
+    "title": "Pupils enrolled in upper secondary education · Females",
+    "description": "Pupils enrolled in upper secondary education, across European regions, from Eurostat table educ_uoe_enrs06. Limited to females.",
+    "subject": "Pupils and students enrolled",
+    "breakdown": "education level",
+    "category": "Education",
+    "publisher": "Eurostat",
+    "source": "Eurostat educ_uoe_enrs06",
+    "source_url": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_enrs06/default/table",
+    "source_type": "official",
+    "status": "official_source",
+    "licence": {
+      "id": "EC-REUSE-2011-833",
+      "name": "European Commission reuse policy (Decision 2011/833/EU)",
+      "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+      "attribution": "Source: Eurostat (educ_uoe_enrs06)",
+      "commercial_use": true,
+      "attribution_required": true,
+      "share_alike": false,
+      "redistribution": true
+    },
+    "methodology": "Direct extract from Eurostat educ_uoe_enrs06. The slice this dataset publishes is fixed by its filters; what varies inside it becomes the indicators, discovered from the source rather than chosen. Coverage follows the NUTS 2024 geography contract and upstream availability, not a fixed country list. Limited to females.",
+    "geography": {
+      "scheme": "NUTS",
+      "version": "2024",
+      "levels": [0, 1, 2]
+    },
+    "geographic_coverage": ["Europe (NUTS 2024)"],
+    "temporal_frequency": "annual",
+    "semantic_hints": {
+      "aliases": [],
+      "topics": ["education"],
+      "example_questions": [],
+      "caveats": []
+    },
+    "created_at": "2026-09-20",
+    "quality": {
+      "score": 95,
+      "methodology_documented": true,
+      "source_documented": true,
+      "reproducible": true,
+      "peer_reviews": 0,
+      "community_votes": 0
+    },
+    "dataset_code": "educ_uoe_enrs06",
+    "filters": {
+      "freq": "A",
+      "unit": "NR",
+      "sex": "F"
+    },
+    "period_start": "2015",
+    "period_end": "latest",
+    "indicator_dimension": "isced11",
+    "coordinates": {
+      "sex": {
+        "code": "F",
+        "label": "Females",
+        "total": false,
+        "scope": "macro"
+      }
+    },
+    "indicators": [
+      {
+        "id": "ed3",
+        "name": "Upper secondary education",
+        "description": "Pupils enrolled in upper secondary education — Upper secondary education (ED3).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "F",
+          "isced11": "ED3"
+        },
+        "code": "ED3",
+        "primary": true
+      },
+      {
+        "id": "ed34",
+        "name": "Upper secondary education - general",
+        "description": "Pupils enrolled in upper secondary education — Upper secondary education - general (ED34).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "F",
+          "isced11": "ED34"
+        },
+        "code": "ED34",
+        "primary": true
+      },
+      {
+        "id": "ed35",
+        "name": "Upper secondary education - vocational",
+        "description": "Pupils enrolled in upper secondary education — Upper secondary education - vocational (ED35).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "F",
+          "isced11": "ED35"
+        },
+        "code": "ED35",
+        "primary": true
+      }
+    ],
+    "headline": "ed3",
+    "dimension_labels": {
+      "sex": "Sex"
+    },
+    "subject_measure": {
+      "code": "PERSONS",
+      "label": "Persons",
+      "unit": "number"
+    }
   },
   {
     "id": "eurostat-educ-uoe-enrs09",
     "title": "Pupils enrolled in post-secondary non-tertiary education",
     "description": "Pupils enrolled in post-secondary non-tertiary education, across European regions, from Eurostat table educ_uoe_enrs09.",
-    "subject": "Pupils enrolled in post-secondary non-tertiary education",
-    "breakdown": "programme orientation, sex",
+    "subject": "Pupils and students enrolled",
+    "breakdown": "education level",
     "category": "Education",
     "publisher": "Eurostat",
     "source": "Eurostat educ_uoe_enrs09",
@@ -19982,6 +20677,14 @@
     "period_start": "2015",
     "period_end": "latest",
     "indicator_dimension": "isced11",
+    "coordinates": {
+      "sex": {
+        "code": "T",
+        "label": "Total",
+        "total": true,
+        "scope": "macro"
+      }
+    },
     "indicators": [
       {
         "id": "ed4",
@@ -19991,6 +20694,7 @@
         "statistic": "annual_value",
         "definition": {
           "upstream_unit": "NR",
+          "sex": "T",
           "isced11": "ED4"
         },
         "code": "ED4",
@@ -20004,13 +20708,226 @@
         "statistic": "annual_value",
         "definition": {
           "upstream_unit": "NR",
+          "sex": "T",
           "isced11": "ED45"
         },
         "code": "ED45",
         "primary": true
       }
     ],
-    "headline": "ed4"
+    "headline": "ed4",
+    "dimension_labels": {
+      "sex": "Sex"
+    },
+    "subject_measure": {
+      "code": "PERSONS",
+      "label": "Persons",
+      "unit": "number"
+    }
+  },
+  {
+    "id": "eurostat-educ-uoe-enrs09-m",
+    "title": "Pupils enrolled in post-secondary non-tertiary education · Males",
+    "description": "Pupils enrolled in post-secondary non-tertiary education, across European regions, from Eurostat table educ_uoe_enrs09. Limited to males.",
+    "subject": "Pupils and students enrolled",
+    "breakdown": "education level",
+    "category": "Education",
+    "publisher": "Eurostat",
+    "source": "Eurostat educ_uoe_enrs09",
+    "source_url": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_enrs09/default/table",
+    "source_type": "official",
+    "status": "official_source",
+    "licence": {
+      "id": "EC-REUSE-2011-833",
+      "name": "European Commission reuse policy (Decision 2011/833/EU)",
+      "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+      "attribution": "Source: Eurostat (educ_uoe_enrs09)",
+      "commercial_use": true,
+      "attribution_required": true,
+      "share_alike": false,
+      "redistribution": true
+    },
+    "methodology": "Direct extract from Eurostat educ_uoe_enrs09. The slice this dataset publishes is fixed by its filters; what varies inside it becomes the indicators, discovered from the source rather than chosen. Coverage follows the NUTS 2024 geography contract and upstream availability, not a fixed country list. Limited to males.",
+    "geography": {
+      "scheme": "NUTS",
+      "version": "2024",
+      "levels": [0, 1, 2]
+    },
+    "geographic_coverage": ["Europe (NUTS 2024)"],
+    "temporal_frequency": "annual",
+    "semantic_hints": {
+      "aliases": [],
+      "topics": ["education"],
+      "example_questions": [],
+      "caveats": []
+    },
+    "created_at": "2026-09-20",
+    "quality": {
+      "score": 95,
+      "methodology_documented": true,
+      "source_documented": true,
+      "reproducible": true,
+      "peer_reviews": 0,
+      "community_votes": 0
+    },
+    "dataset_code": "educ_uoe_enrs09",
+    "filters": {
+      "freq": "A",
+      "unit": "NR",
+      "sex": "M"
+    },
+    "period_start": "2015",
+    "period_end": "latest",
+    "indicator_dimension": "isced11",
+    "coordinates": {
+      "sex": {
+        "code": "M",
+        "label": "Males",
+        "total": false,
+        "scope": "macro"
+      }
+    },
+    "indicators": [
+      {
+        "id": "ed4",
+        "name": "Post-secondary non-tertiary education",
+        "description": "Pupils enrolled in post-secondary non-tertiary education — Post-secondary non-tertiary education (ED4).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "M",
+          "isced11": "ED4"
+        },
+        "code": "ED4",
+        "primary": true
+      },
+      {
+        "id": "ed45",
+        "name": "Post-secondary non-tertiary education - vocational",
+        "description": "Pupils enrolled in post-secondary non-tertiary education — Post-secondary non-tertiary education - vocational (ED45).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "M",
+          "isced11": "ED45"
+        },
+        "code": "ED45",
+        "primary": true
+      }
+    ],
+    "headline": "ed4",
+    "dimension_labels": {
+      "sex": "Sex"
+    },
+    "subject_measure": {
+      "code": "PERSONS",
+      "label": "Persons",
+      "unit": "number"
+    }
+  },
+  {
+    "id": "eurostat-educ-uoe-enrs09-f",
+    "title": "Pupils enrolled in post-secondary non-tertiary education · Females",
+    "description": "Pupils enrolled in post-secondary non-tertiary education, across European regions, from Eurostat table educ_uoe_enrs09. Limited to females.",
+    "subject": "Pupils and students enrolled",
+    "breakdown": "education level",
+    "category": "Education",
+    "publisher": "Eurostat",
+    "source": "Eurostat educ_uoe_enrs09",
+    "source_url": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_enrs09/default/table",
+    "source_type": "official",
+    "status": "official_source",
+    "licence": {
+      "id": "EC-REUSE-2011-833",
+      "name": "European Commission reuse policy (Decision 2011/833/EU)",
+      "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+      "attribution": "Source: Eurostat (educ_uoe_enrs09)",
+      "commercial_use": true,
+      "attribution_required": true,
+      "share_alike": false,
+      "redistribution": true
+    },
+    "methodology": "Direct extract from Eurostat educ_uoe_enrs09. The slice this dataset publishes is fixed by its filters; what varies inside it becomes the indicators, discovered from the source rather than chosen. Coverage follows the NUTS 2024 geography contract and upstream availability, not a fixed country list. Limited to females.",
+    "geography": {
+      "scheme": "NUTS",
+      "version": "2024",
+      "levels": [0, 1, 2]
+    },
+    "geographic_coverage": ["Europe (NUTS 2024)"],
+    "temporal_frequency": "annual",
+    "semantic_hints": {
+      "aliases": [],
+      "topics": ["education"],
+      "example_questions": [],
+      "caveats": []
+    },
+    "created_at": "2026-09-20",
+    "quality": {
+      "score": 95,
+      "methodology_documented": true,
+      "source_documented": true,
+      "reproducible": true,
+      "peer_reviews": 0,
+      "community_votes": 0
+    },
+    "dataset_code": "educ_uoe_enrs09",
+    "filters": {
+      "freq": "A",
+      "unit": "NR",
+      "sex": "F"
+    },
+    "period_start": "2015",
+    "period_end": "latest",
+    "indicator_dimension": "isced11",
+    "coordinates": {
+      "sex": {
+        "code": "F",
+        "label": "Females",
+        "total": false,
+        "scope": "macro"
+      }
+    },
+    "indicators": [
+      {
+        "id": "ed4",
+        "name": "Post-secondary non-tertiary education",
+        "description": "Pupils enrolled in post-secondary non-tertiary education — Post-secondary non-tertiary education (ED4).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "F",
+          "isced11": "ED4"
+        },
+        "code": "ED4",
+        "primary": true
+      },
+      {
+        "id": "ed45",
+        "name": "Post-secondary non-tertiary education - vocational",
+        "description": "Pupils enrolled in post-secondary non-tertiary education — Post-secondary non-tertiary education - vocational (ED45).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "F",
+          "isced11": "ED45"
+        },
+        "code": "ED45",
+        "primary": true
+      }
+    ],
+    "headline": "ed4",
+    "dimension_labels": {
+      "sex": "Sex"
+    },
+    "subject_measure": {
+      "code": "PERSONS",
+      "label": "Persons",
+      "unit": "number"
+    }
   },
   {
     "id": "eurostat-educ-uoe-enrt05",
@@ -20078,8 +20995,8 @@
     "id": "eurostat-educ-uoe-enrt06",
     "title": "Students enrolled in tertiary education",
     "description": "Students enrolled in tertiary education, across European regions, from Eurostat table educ_uoe_enrt06.",
-    "subject": "Students enrolled in tertiary education",
-    "breakdown": "education level, programme orientation, sex",
+    "subject": "Pupils and students enrolled",
+    "breakdown": "education level",
     "category": "Education",
     "publisher": "Eurostat",
     "source": "Eurostat educ_uoe_enrt06",
@@ -20128,6 +21045,14 @@
     "period_start": "2015",
     "period_end": "latest",
     "indicator_dimension": "isced11",
+    "coordinates": {
+      "sex": {
+        "code": "T",
+        "label": "Total",
+        "total": true,
+        "scope": "macro"
+      }
+    },
     "indicators": [
       {
         "id": "ed5-8",
@@ -20137,6 +21062,7 @@
         "statistic": "annual_value",
         "definition": {
           "upstream_unit": "NR",
+          "sex": "T",
           "isced11": "ED5-8"
         },
         "code": "ED5-8",
@@ -20150,6 +21076,7 @@
         "statistic": "annual_value",
         "definition": {
           "upstream_unit": "NR",
+          "sex": "T",
           "isced11": "ED5"
         },
         "code": "ED5",
@@ -20163,6 +21090,7 @@
         "statistic": "annual_value",
         "definition": {
           "upstream_unit": "NR",
+          "sex": "T",
           "isced11": "ED55"
         },
         "code": "ED55",
@@ -20176,6 +21104,7 @@
         "statistic": "annual_value",
         "definition": {
           "upstream_unit": "NR",
+          "sex": "T",
           "isced11": "ED6"
         },
         "code": "ED6",
@@ -20189,6 +21118,7 @@
         "statistic": "annual_value",
         "definition": {
           "upstream_unit": "NR",
+          "sex": "T",
           "isced11": "ED7"
         },
         "code": "ED7",
@@ -20202,13 +21132,338 @@
         "statistic": "annual_value",
         "definition": {
           "upstream_unit": "NR",
+          "sex": "T",
           "isced11": "ED8"
         },
         "code": "ED8",
         "primary": true
       }
     ],
-    "headline": "ed5-8"
+    "headline": "ed5-8",
+    "dimension_labels": {
+      "sex": "Sex"
+    },
+    "subject_measure": {
+      "code": "PERSONS",
+      "label": "Persons",
+      "unit": "number"
+    }
+  },
+  {
+    "id": "eurostat-educ-uoe-enrt06-m",
+    "title": "Students enrolled in tertiary education · Males",
+    "description": "Students enrolled in tertiary education, across European regions, from Eurostat table educ_uoe_enrt06. Limited to males.",
+    "subject": "Pupils and students enrolled",
+    "breakdown": "education level",
+    "category": "Education",
+    "publisher": "Eurostat",
+    "source": "Eurostat educ_uoe_enrt06",
+    "source_url": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_enrt06/default/table",
+    "source_type": "official",
+    "status": "official_source",
+    "licence": {
+      "id": "EC-REUSE-2011-833",
+      "name": "European Commission reuse policy (Decision 2011/833/EU)",
+      "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+      "attribution": "Source: Eurostat (educ_uoe_enrt06)",
+      "commercial_use": true,
+      "attribution_required": true,
+      "share_alike": false,
+      "redistribution": true
+    },
+    "methodology": "Direct extract from Eurostat educ_uoe_enrt06. The slice this dataset publishes is fixed by its filters; what varies inside it becomes the indicators, discovered from the source rather than chosen. Coverage follows the NUTS 2024 geography contract and upstream availability, not a fixed country list. Limited to males.",
+    "geography": {
+      "scheme": "NUTS",
+      "version": "2024",
+      "levels": [0, 1, 2]
+    },
+    "geographic_coverage": ["Europe (NUTS 2024)"],
+    "temporal_frequency": "annual",
+    "semantic_hints": {
+      "aliases": [],
+      "topics": ["education"],
+      "example_questions": [],
+      "caveats": []
+    },
+    "created_at": "2026-09-20",
+    "quality": {
+      "score": 95,
+      "methodology_documented": true,
+      "source_documented": true,
+      "reproducible": true,
+      "peer_reviews": 0,
+      "community_votes": 0
+    },
+    "dataset_code": "educ_uoe_enrt06",
+    "filters": {
+      "freq": "A",
+      "unit": "NR",
+      "sex": "M"
+    },
+    "period_start": "2015",
+    "period_end": "latest",
+    "indicator_dimension": "isced11",
+    "coordinates": {
+      "sex": {
+        "code": "M",
+        "label": "Males",
+        "total": false,
+        "scope": "macro"
+      }
+    },
+    "indicators": [
+      {
+        "id": "ed5-8",
+        "name": "Tertiary education (levels 5-8)",
+        "description": "Students enrolled in tertiary education — Tertiary education (levels 5-8) (ED5-8).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "M",
+          "isced11": "ED5-8"
+        },
+        "code": "ED5-8",
+        "primary": true
+      },
+      {
+        "id": "ed5",
+        "name": "Short-cycle tertiary education",
+        "description": "Students enrolled in tertiary education — Short-cycle tertiary education (ED5).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "M",
+          "isced11": "ED5"
+        },
+        "code": "ED5",
+        "primary": true
+      },
+      {
+        "id": "ed55",
+        "name": "Short-cycle tertiary education - vocational/professional",
+        "description": "Students enrolled in tertiary education — Short-cycle tertiary education - vocational/professional (ED55).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "M",
+          "isced11": "ED55"
+        },
+        "code": "ED55",
+        "primary": true
+      },
+      {
+        "id": "ed6",
+        "name": "Bachelor's or equivalent level",
+        "description": "Students enrolled in tertiary education — Bachelor's or equivalent level (ED6).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "M",
+          "isced11": "ED6"
+        },
+        "code": "ED6",
+        "primary": true
+      },
+      {
+        "id": "ed7",
+        "name": "Master's or equivalent level",
+        "description": "Students enrolled in tertiary education — Master's or equivalent level (ED7).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "M",
+          "isced11": "ED7"
+        },
+        "code": "ED7",
+        "primary": true
+      },
+      {
+        "id": "ed8",
+        "name": "Doctoral or equivalent level",
+        "description": "Students enrolled in tertiary education — Doctoral or equivalent level (ED8).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "M",
+          "isced11": "ED8"
+        },
+        "code": "ED8",
+        "primary": true
+      }
+    ],
+    "headline": "ed5-8",
+    "dimension_labels": {
+      "sex": "Sex"
+    },
+    "subject_measure": {
+      "code": "PERSONS",
+      "label": "Persons",
+      "unit": "number"
+    }
+  },
+  {
+    "id": "eurostat-educ-uoe-enrt06-f",
+    "title": "Students enrolled in tertiary education · Females",
+    "description": "Students enrolled in tertiary education, across European regions, from Eurostat table educ_uoe_enrt06. Limited to females.",
+    "subject": "Pupils and students enrolled",
+    "breakdown": "education level",
+    "category": "Education",
+    "publisher": "Eurostat",
+    "source": "Eurostat educ_uoe_enrt06",
+    "source_url": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_enrt06/default/table",
+    "source_type": "official",
+    "status": "official_source",
+    "licence": {
+      "id": "EC-REUSE-2011-833",
+      "name": "European Commission reuse policy (Decision 2011/833/EU)",
+      "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+      "attribution": "Source: Eurostat (educ_uoe_enrt06)",
+      "commercial_use": true,
+      "attribution_required": true,
+      "share_alike": false,
+      "redistribution": true
+    },
+    "methodology": "Direct extract from Eurostat educ_uoe_enrt06. The slice this dataset publishes is fixed by its filters; what varies inside it becomes the indicators, discovered from the source rather than chosen. Coverage follows the NUTS 2024 geography contract and upstream availability, not a fixed country list. Limited to females.",
+    "geography": {
+      "scheme": "NUTS",
+      "version": "2024",
+      "levels": [0, 1, 2]
+    },
+    "geographic_coverage": ["Europe (NUTS 2024)"],
+    "temporal_frequency": "annual",
+    "semantic_hints": {
+      "aliases": [],
+      "topics": ["education"],
+      "example_questions": [],
+      "caveats": []
+    },
+    "created_at": "2026-09-20",
+    "quality": {
+      "score": 95,
+      "methodology_documented": true,
+      "source_documented": true,
+      "reproducible": true,
+      "peer_reviews": 0,
+      "community_votes": 0
+    },
+    "dataset_code": "educ_uoe_enrt06",
+    "filters": {
+      "freq": "A",
+      "unit": "NR",
+      "sex": "F"
+    },
+    "period_start": "2015",
+    "period_end": "latest",
+    "indicator_dimension": "isced11",
+    "coordinates": {
+      "sex": {
+        "code": "F",
+        "label": "Females",
+        "total": false,
+        "scope": "macro"
+      }
+    },
+    "indicators": [
+      {
+        "id": "ed5-8",
+        "name": "Tertiary education (levels 5-8)",
+        "description": "Students enrolled in tertiary education — Tertiary education (levels 5-8) (ED5-8).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "F",
+          "isced11": "ED5-8"
+        },
+        "code": "ED5-8",
+        "primary": true
+      },
+      {
+        "id": "ed5",
+        "name": "Short-cycle tertiary education",
+        "description": "Students enrolled in tertiary education — Short-cycle tertiary education (ED5).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "F",
+          "isced11": "ED5"
+        },
+        "code": "ED5",
+        "primary": true
+      },
+      {
+        "id": "ed55",
+        "name": "Short-cycle tertiary education - vocational/professional",
+        "description": "Students enrolled in tertiary education — Short-cycle tertiary education - vocational/professional (ED55).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "F",
+          "isced11": "ED55"
+        },
+        "code": "ED55",
+        "primary": true
+      },
+      {
+        "id": "ed6",
+        "name": "Bachelor's or equivalent level",
+        "description": "Students enrolled in tertiary education — Bachelor's or equivalent level (ED6).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "F",
+          "isced11": "ED6"
+        },
+        "code": "ED6",
+        "primary": true
+      },
+      {
+        "id": "ed7",
+        "name": "Master's or equivalent level",
+        "description": "Students enrolled in tertiary education — Master's or equivalent level (ED7).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "F",
+          "isced11": "ED7"
+        },
+        "code": "ED7",
+        "primary": true
+      },
+      {
+        "id": "ed8",
+        "name": "Doctoral or equivalent level",
+        "description": "Students enrolled in tertiary education — Doctoral or equivalent level (ED8).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "F",
+          "isced11": "ED8"
+        },
+        "code": "ED8",
+        "primary": true
+      }
+    ],
+    "headline": "ed5-8",
+    "dimension_labels": {
+      "sex": "Sex"
+    },
+    "subject_measure": {
+      "code": "PERSONS",
+      "label": "Persons",
+      "unit": "number"
+    }
   },
   {
     "id": "eurostat-hlth-silc-08-r",
@@ -34421,7 +35676,7 @@
     "title": "Pupils and students enrolled",
     "description": "Pupils and students enrolled, across European regions, from Eurostat table educ_uoe_enra11.",
     "subject": "Pupils and students enrolled",
-    "breakdown": "education level, sex",
+    "breakdown": "education level",
     "category": "Education",
     "publisher": "Eurostat",
     "source": "Eurostat educ_uoe_enra11",
@@ -34638,14 +35893,19 @@
     "dimension_labels": {
       "sex": "Sex"
     },
-    "opens_subject": true
+    "opens_subject": true,
+    "subject_measure": {
+      "code": "PERSONS",
+      "label": "Persons",
+      "unit": "number"
+    }
   },
   {
     "id": "eurostat-educ-uoe-enra11-m",
     "title": "Pupils and students enrolled · Males",
     "description": "Pupils and students enrolled, across European regions, from Eurostat table educ_uoe_enra11. Limited to males.",
     "subject": "Pupils and students enrolled",
-    "breakdown": "education level, sex",
+    "breakdown": "education level",
     "category": "Education",
     "publisher": "Eurostat",
     "source": "Eurostat educ_uoe_enra11",
@@ -34862,14 +36122,19 @@
     "dimension_labels": {
       "sex": "Sex"
     },
-    "opens_subject": true
+    "opens_subject": true,
+    "subject_measure": {
+      "code": "PERSONS",
+      "label": "Persons",
+      "unit": "number"
+    }
   },
   {
     "id": "eurostat-educ-uoe-enra11-f",
     "title": "Pupils and students enrolled · Females",
     "description": "Pupils and students enrolled, across European regions, from Eurostat table educ_uoe_enra11. Limited to females.",
     "subject": "Pupils and students enrolled",
-    "breakdown": "education level, sex",
+    "breakdown": "education level",
     "category": "Education",
     "publisher": "Eurostat",
     "source": "Eurostat educ_uoe_enra11",
@@ -35086,14 +36351,19 @@
     "dimension_labels": {
       "sex": "Sex"
     },
-    "opens_subject": true
+    "opens_subject": true,
+    "subject_measure": {
+      "code": "PERSONS",
+      "label": "Persons",
+      "unit": "number"
+    }
   },
   {
     "id": "eurostat-educ-uoe-enra12",
     "title": "Pupils and students enrolled",
     "description": "Pupils and students enrolled, across European regions, from Eurostat table educ_uoe_enra12.",
     "subject": "Pupils and students enrolled",
-    "breakdown": "sex, age",
+    "breakdown": "age",
     "category": "Education",
     "publisher": "Eurostat",
     "source": "Eurostat educ_uoe_enra12",
@@ -35142,6 +36412,14 @@
     "period_start": "2015",
     "period_end": "latest",
     "indicator_dimension": "age",
+    "coordinates": {
+      "sex": {
+        "code": "T",
+        "label": "Total",
+        "total": true,
+        "scope": "macro"
+      }
+    },
     "indicators": [
       {
         "id": "y-lt3",
@@ -35151,6 +36429,7 @@
         "statistic": "annual_value",
         "definition": {
           "upstream_unit": "NR",
+          "sex": "T",
           "age": "Y_LT3"
         },
         "code": "Y_LT3",
@@ -35164,6 +36443,7 @@
         "statistic": "annual_value",
         "definition": {
           "upstream_unit": "NR",
+          "sex": "T",
           "age": "Y3"
         },
         "code": "Y3",
@@ -35177,6 +36457,7 @@
         "statistic": "annual_value",
         "definition": {
           "upstream_unit": "NR",
+          "sex": "T",
           "age": "Y4"
         },
         "code": "Y4",
@@ -35190,6 +36471,7 @@
         "statistic": "annual_value",
         "definition": {
           "upstream_unit": "NR",
+          "sex": "T",
           "age": "Y5"
         },
         "code": "Y5",
@@ -35203,6 +36485,7 @@
         "statistic": "annual_value",
         "definition": {
           "upstream_unit": "NR",
+          "sex": "T",
           "age": "Y6"
         },
         "code": "Y6",
@@ -35216,6 +36499,7 @@
         "statistic": "annual_value",
         "definition": {
           "upstream_unit": "NR",
+          "sex": "T",
           "age": "Y7"
         },
         "code": "Y7",
@@ -35229,6 +36513,7 @@
         "statistic": "annual_value",
         "definition": {
           "upstream_unit": "NR",
+          "sex": "T",
           "age": "Y8"
         },
         "code": "Y8",
@@ -35242,6 +36527,7 @@
         "statistic": "annual_value",
         "definition": {
           "upstream_unit": "NR",
+          "sex": "T",
           "age": "Y9"
         },
         "code": "Y9",
@@ -35255,6 +36541,7 @@
         "statistic": "annual_value",
         "definition": {
           "upstream_unit": "NR",
+          "sex": "T",
           "age": "Y10"
         },
         "code": "Y10",
@@ -35268,6 +36555,7 @@
         "statistic": "annual_value",
         "definition": {
           "upstream_unit": "NR",
+          "sex": "T",
           "age": "Y11"
         },
         "code": "Y11",
@@ -35281,6 +36569,7 @@
         "statistic": "annual_value",
         "definition": {
           "upstream_unit": "NR",
+          "sex": "T",
           "age": "Y12"
         },
         "code": "Y12",
@@ -35294,6 +36583,7 @@
         "statistic": "annual_value",
         "definition": {
           "upstream_unit": "NR",
+          "sex": "T",
           "age": "Y13"
         },
         "code": "Y13",
@@ -35307,6 +36597,7 @@
         "statistic": "annual_value",
         "definition": {
           "upstream_unit": "NR",
+          "sex": "T",
           "age": "Y14"
         },
         "code": "Y14",
@@ -35320,6 +36611,7 @@
         "statistic": "annual_value",
         "definition": {
           "upstream_unit": "NR",
+          "sex": "T",
           "age": "Y15"
         },
         "code": "Y15",
@@ -35333,6 +36625,7 @@
         "statistic": "annual_value",
         "definition": {
           "upstream_unit": "NR",
+          "sex": "T",
           "age": "Y16"
         },
         "code": "Y16",
@@ -35346,6 +36639,7 @@
         "statistic": "annual_value",
         "definition": {
           "upstream_unit": "NR",
+          "sex": "T",
           "age": "Y17"
         },
         "code": "Y17",
@@ -35359,6 +36653,7 @@
         "statistic": "annual_value",
         "definition": {
           "upstream_unit": "NR",
+          "sex": "T",
           "age": "Y18"
         },
         "code": "Y18",
@@ -35372,6 +36667,7 @@
         "statistic": "annual_value",
         "definition": {
           "upstream_unit": "NR",
+          "sex": "T",
           "age": "Y19"
         },
         "code": "Y19",
@@ -35385,6 +36681,7 @@
         "statistic": "annual_value",
         "definition": {
           "upstream_unit": "NR",
+          "sex": "T",
           "age": "Y20"
         },
         "code": "Y20",
@@ -35398,6 +36695,7 @@
         "statistic": "annual_value",
         "definition": {
           "upstream_unit": "NR",
+          "sex": "T",
           "age": "Y20-24"
         },
         "code": "Y20-24",
@@ -35411,6 +36709,7 @@
         "statistic": "annual_value",
         "definition": {
           "upstream_unit": "NR",
+          "sex": "T",
           "age": "Y21"
         },
         "code": "Y21",
@@ -35424,6 +36723,7 @@
         "statistic": "annual_value",
         "definition": {
           "upstream_unit": "NR",
+          "sex": "T",
           "age": "Y22"
         },
         "code": "Y22",
@@ -35437,6 +36737,7 @@
         "statistic": "annual_value",
         "definition": {
           "upstream_unit": "NR",
+          "sex": "T",
           "age": "Y23"
         },
         "code": "Y23",
@@ -35450,6 +36751,7 @@
         "statistic": "annual_value",
         "definition": {
           "upstream_unit": "NR",
+          "sex": "T",
           "age": "Y24"
         },
         "code": "Y24",
@@ -35463,6 +36765,7 @@
         "statistic": "annual_value",
         "definition": {
           "upstream_unit": "NR",
+          "sex": "T",
           "age": "Y25"
         },
         "code": "Y25",
@@ -35476,6 +36779,7 @@
         "statistic": "annual_value",
         "definition": {
           "upstream_unit": "NR",
+          "sex": "T",
           "age": "Y25-29"
         },
         "code": "Y25-29",
@@ -35489,6 +36793,7 @@
         "statistic": "annual_value",
         "definition": {
           "upstream_unit": "NR",
+          "sex": "T",
           "age": "Y26"
         },
         "code": "Y26",
@@ -35502,6 +36807,7 @@
         "statistic": "annual_value",
         "definition": {
           "upstream_unit": "NR",
+          "sex": "T",
           "age": "Y27"
         },
         "code": "Y27",
@@ -35515,6 +36821,7 @@
         "statistic": "annual_value",
         "definition": {
           "upstream_unit": "NR",
+          "sex": "T",
           "age": "Y28"
         },
         "code": "Y28",
@@ -35528,6 +36835,7 @@
         "statistic": "annual_value",
         "definition": {
           "upstream_unit": "NR",
+          "sex": "T",
           "age": "Y29"
         },
         "code": "Y29",
@@ -35541,6 +36849,7 @@
         "statistic": "annual_value",
         "definition": {
           "upstream_unit": "NR",
+          "sex": "T",
           "age": "Y30-34"
         },
         "code": "Y30-34",
@@ -35554,6 +36863,7 @@
         "statistic": "annual_value",
         "definition": {
           "upstream_unit": "NR",
+          "sex": "T",
           "age": "Y35-39"
         },
         "code": "Y35-39",
@@ -35567,6 +36877,7 @@
         "statistic": "annual_value",
         "definition": {
           "upstream_unit": "NR",
+          "sex": "T",
           "age": "Y_GE40"
         },
         "code": "Y_GE40",
@@ -35580,13 +36891,1107 @@
         "statistic": "annual_value",
         "definition": {
           "upstream_unit": "NR",
+          "sex": "T",
           "age": "UNK"
         },
         "code": "UNK",
         "primary": true
       }
     ],
-    "headline": "y20-24"
+    "headline": "y20-24",
+    "dimension_labels": {
+      "sex": "Sex"
+    }
+  },
+  {
+    "id": "eurostat-educ-uoe-enra12-m",
+    "title": "Pupils and students enrolled · Males",
+    "description": "Pupils and students enrolled, across European regions, from Eurostat table educ_uoe_enra12. Limited to males.",
+    "subject": "Pupils and students enrolled",
+    "breakdown": "age",
+    "category": "Education",
+    "publisher": "Eurostat",
+    "source": "Eurostat educ_uoe_enra12",
+    "source_url": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_enra12/default/table",
+    "source_type": "official",
+    "status": "official_source",
+    "licence": {
+      "id": "EC-REUSE-2011-833",
+      "name": "European Commission reuse policy (Decision 2011/833/EU)",
+      "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+      "attribution": "Source: Eurostat (educ_uoe_enra12)",
+      "commercial_use": true,
+      "attribution_required": true,
+      "share_alike": false,
+      "redistribution": true
+    },
+    "methodology": "Direct extract from Eurostat educ_uoe_enra12. The slice this dataset publishes is fixed by its filters; what varies inside it becomes the indicators, discovered from the source rather than chosen. Coverage follows the NUTS 2024 geography contract and upstream availability, not a fixed country list. Limited to males.",
+    "geography": {
+      "scheme": "NUTS",
+      "version": "2024",
+      "levels": [0, 1, 2]
+    },
+    "geographic_coverage": ["Europe (NUTS 2024)"],
+    "temporal_frequency": "annual",
+    "semantic_hints": {
+      "aliases": [],
+      "topics": ["education"],
+      "example_questions": [],
+      "caveats": []
+    },
+    "created_at": "2026-09-22",
+    "quality": {
+      "score": 95,
+      "methodology_documented": true,
+      "source_documented": true,
+      "reproducible": true,
+      "peer_reviews": 0,
+      "community_votes": 0
+    },
+    "dataset_code": "educ_uoe_enra12",
+    "filters": {
+      "freq": "A",
+      "unit": "NR",
+      "sex": "M"
+    },
+    "period_start": "2015",
+    "period_end": "latest",
+    "indicator_dimension": "age",
+    "coordinates": {
+      "sex": {
+        "code": "M",
+        "label": "Males",
+        "total": false,
+        "scope": "macro"
+      }
+    },
+    "indicators": [
+      {
+        "id": "y-lt3",
+        "name": "Less than 3 years",
+        "description": "Pupils and students enrolled — Less than 3 years (Y_LT3).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "M",
+          "age": "Y_LT3"
+        },
+        "code": "Y_LT3",
+        "primary": true
+      },
+      {
+        "id": "y3",
+        "name": "3 years",
+        "description": "Pupils and students enrolled — 3 years (Y3).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "M",
+          "age": "Y3"
+        },
+        "code": "Y3",
+        "primary": true
+      },
+      {
+        "id": "y4",
+        "name": "4 years",
+        "description": "Pupils and students enrolled — 4 years (Y4).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "M",
+          "age": "Y4"
+        },
+        "code": "Y4",
+        "primary": true
+      },
+      {
+        "id": "y5",
+        "name": "5 years",
+        "description": "Pupils and students enrolled — 5 years (Y5).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "M",
+          "age": "Y5"
+        },
+        "code": "Y5",
+        "primary": true
+      },
+      {
+        "id": "y6",
+        "name": "6 years",
+        "description": "Pupils and students enrolled — 6 years (Y6).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "M",
+          "age": "Y6"
+        },
+        "code": "Y6",
+        "primary": true
+      },
+      {
+        "id": "y7",
+        "name": "7 years",
+        "description": "Pupils and students enrolled — 7 years (Y7).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "M",
+          "age": "Y7"
+        },
+        "code": "Y7",
+        "primary": true
+      },
+      {
+        "id": "y8",
+        "name": "8 years",
+        "description": "Pupils and students enrolled — 8 years (Y8).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "M",
+          "age": "Y8"
+        },
+        "code": "Y8",
+        "primary": true
+      },
+      {
+        "id": "y9",
+        "name": "9 years",
+        "description": "Pupils and students enrolled — 9 years (Y9).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "M",
+          "age": "Y9"
+        },
+        "code": "Y9",
+        "primary": true
+      },
+      {
+        "id": "y10",
+        "name": "10 years",
+        "description": "Pupils and students enrolled — 10 years (Y10).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "M",
+          "age": "Y10"
+        },
+        "code": "Y10",
+        "primary": true
+      },
+      {
+        "id": "y11",
+        "name": "11 years",
+        "description": "Pupils and students enrolled — 11 years (Y11).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "M",
+          "age": "Y11"
+        },
+        "code": "Y11",
+        "primary": true
+      },
+      {
+        "id": "y12",
+        "name": "12 years",
+        "description": "Pupils and students enrolled — 12 years (Y12).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "M",
+          "age": "Y12"
+        },
+        "code": "Y12",
+        "primary": true
+      },
+      {
+        "id": "y13",
+        "name": "13 years",
+        "description": "Pupils and students enrolled — 13 years (Y13).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "M",
+          "age": "Y13"
+        },
+        "code": "Y13",
+        "primary": true
+      },
+      {
+        "id": "y14",
+        "name": "14 years",
+        "description": "Pupils and students enrolled — 14 years (Y14).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "M",
+          "age": "Y14"
+        },
+        "code": "Y14",
+        "primary": true
+      },
+      {
+        "id": "y15",
+        "name": "15 years",
+        "description": "Pupils and students enrolled — 15 years (Y15).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "M",
+          "age": "Y15"
+        },
+        "code": "Y15",
+        "primary": true
+      },
+      {
+        "id": "y16",
+        "name": "16 years",
+        "description": "Pupils and students enrolled — 16 years (Y16).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "M",
+          "age": "Y16"
+        },
+        "code": "Y16",
+        "primary": true
+      },
+      {
+        "id": "y17",
+        "name": "17 years",
+        "description": "Pupils and students enrolled — 17 years (Y17).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "M",
+          "age": "Y17"
+        },
+        "code": "Y17",
+        "primary": true
+      },
+      {
+        "id": "y18",
+        "name": "18 years",
+        "description": "Pupils and students enrolled — 18 years (Y18).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "M",
+          "age": "Y18"
+        },
+        "code": "Y18",
+        "primary": true
+      },
+      {
+        "id": "y19",
+        "name": "19 years",
+        "description": "Pupils and students enrolled — 19 years (Y19).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "M",
+          "age": "Y19"
+        },
+        "code": "Y19",
+        "primary": true
+      },
+      {
+        "id": "y20",
+        "name": "20 years",
+        "description": "Pupils and students enrolled — 20 years (Y20).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "M",
+          "age": "Y20"
+        },
+        "code": "Y20",
+        "primary": true
+      },
+      {
+        "id": "y20-24",
+        "name": "From 20 to 24 years",
+        "description": "Pupils and students enrolled — From 20 to 24 years (Y20-24).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "M",
+          "age": "Y20-24"
+        },
+        "code": "Y20-24",
+        "primary": true
+      },
+      {
+        "id": "y21",
+        "name": "21 years",
+        "description": "Pupils and students enrolled — 21 years (Y21).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "M",
+          "age": "Y21"
+        },
+        "code": "Y21",
+        "primary": true
+      },
+      {
+        "id": "y22",
+        "name": "22 years",
+        "description": "Pupils and students enrolled — 22 years (Y22).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "M",
+          "age": "Y22"
+        },
+        "code": "Y22",
+        "primary": true
+      },
+      {
+        "id": "y23",
+        "name": "23 years",
+        "description": "Pupils and students enrolled — 23 years (Y23).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "M",
+          "age": "Y23"
+        },
+        "code": "Y23",
+        "primary": true
+      },
+      {
+        "id": "y24",
+        "name": "24 years",
+        "description": "Pupils and students enrolled — 24 years (Y24).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "M",
+          "age": "Y24"
+        },
+        "code": "Y24",
+        "primary": true
+      },
+      {
+        "id": "y25",
+        "name": "25 years",
+        "description": "Pupils and students enrolled — 25 years (Y25).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "M",
+          "age": "Y25"
+        },
+        "code": "Y25",
+        "primary": true
+      },
+      {
+        "id": "y25-29",
+        "name": "From 25 to 29 years",
+        "description": "Pupils and students enrolled — From 25 to 29 years (Y25-29).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "M",
+          "age": "Y25-29"
+        },
+        "code": "Y25-29",
+        "primary": true
+      },
+      {
+        "id": "y26",
+        "name": "26 years",
+        "description": "Pupils and students enrolled — 26 years (Y26).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "M",
+          "age": "Y26"
+        },
+        "code": "Y26",
+        "primary": true
+      },
+      {
+        "id": "y27",
+        "name": "27 years",
+        "description": "Pupils and students enrolled — 27 years (Y27).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "M",
+          "age": "Y27"
+        },
+        "code": "Y27",
+        "primary": true
+      },
+      {
+        "id": "y28",
+        "name": "28 years",
+        "description": "Pupils and students enrolled — 28 years (Y28).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "M",
+          "age": "Y28"
+        },
+        "code": "Y28",
+        "primary": true
+      },
+      {
+        "id": "y29",
+        "name": "29 years",
+        "description": "Pupils and students enrolled — 29 years (Y29).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "M",
+          "age": "Y29"
+        },
+        "code": "Y29",
+        "primary": true
+      },
+      {
+        "id": "y30-34",
+        "name": "From 30 to 34 years",
+        "description": "Pupils and students enrolled — From 30 to 34 years (Y30-34).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "M",
+          "age": "Y30-34"
+        },
+        "code": "Y30-34",
+        "primary": true
+      },
+      {
+        "id": "y35-39",
+        "name": "From 35 to 39 years",
+        "description": "Pupils and students enrolled — From 35 to 39 years (Y35-39).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "M",
+          "age": "Y35-39"
+        },
+        "code": "Y35-39",
+        "primary": true
+      },
+      {
+        "id": "y-ge40",
+        "name": "40 years or over",
+        "description": "Pupils and students enrolled — 40 years or over (Y_GE40).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "M",
+          "age": "Y_GE40"
+        },
+        "code": "Y_GE40",
+        "primary": true
+      },
+      {
+        "id": "unk",
+        "name": "Unknown",
+        "description": "Pupils and students enrolled — Unknown (UNK).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "M",
+          "age": "UNK"
+        },
+        "code": "UNK",
+        "primary": true
+      }
+    ],
+    "headline": "y20-24",
+    "dimension_labels": {
+      "sex": "Sex"
+    }
+  },
+  {
+    "id": "eurostat-educ-uoe-enra12-f",
+    "title": "Pupils and students enrolled · Females",
+    "description": "Pupils and students enrolled, across European regions, from Eurostat table educ_uoe_enra12. Limited to females.",
+    "subject": "Pupils and students enrolled",
+    "breakdown": "age",
+    "category": "Education",
+    "publisher": "Eurostat",
+    "source": "Eurostat educ_uoe_enra12",
+    "source_url": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_enra12/default/table",
+    "source_type": "official",
+    "status": "official_source",
+    "licence": {
+      "id": "EC-REUSE-2011-833",
+      "name": "European Commission reuse policy (Decision 2011/833/EU)",
+      "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+      "attribution": "Source: Eurostat (educ_uoe_enra12)",
+      "commercial_use": true,
+      "attribution_required": true,
+      "share_alike": false,
+      "redistribution": true
+    },
+    "methodology": "Direct extract from Eurostat educ_uoe_enra12. The slice this dataset publishes is fixed by its filters; what varies inside it becomes the indicators, discovered from the source rather than chosen. Coverage follows the NUTS 2024 geography contract and upstream availability, not a fixed country list. Limited to females.",
+    "geography": {
+      "scheme": "NUTS",
+      "version": "2024",
+      "levels": [0, 1, 2]
+    },
+    "geographic_coverage": ["Europe (NUTS 2024)"],
+    "temporal_frequency": "annual",
+    "semantic_hints": {
+      "aliases": [],
+      "topics": ["education"],
+      "example_questions": [],
+      "caveats": []
+    },
+    "created_at": "2026-09-22",
+    "quality": {
+      "score": 95,
+      "methodology_documented": true,
+      "source_documented": true,
+      "reproducible": true,
+      "peer_reviews": 0,
+      "community_votes": 0
+    },
+    "dataset_code": "educ_uoe_enra12",
+    "filters": {
+      "freq": "A",
+      "unit": "NR",
+      "sex": "F"
+    },
+    "period_start": "2015",
+    "period_end": "latest",
+    "indicator_dimension": "age",
+    "coordinates": {
+      "sex": {
+        "code": "F",
+        "label": "Females",
+        "total": false,
+        "scope": "macro"
+      }
+    },
+    "indicators": [
+      {
+        "id": "y-lt3",
+        "name": "Less than 3 years",
+        "description": "Pupils and students enrolled — Less than 3 years (Y_LT3).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "F",
+          "age": "Y_LT3"
+        },
+        "code": "Y_LT3",
+        "primary": true
+      },
+      {
+        "id": "y3",
+        "name": "3 years",
+        "description": "Pupils and students enrolled — 3 years (Y3).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "F",
+          "age": "Y3"
+        },
+        "code": "Y3",
+        "primary": true
+      },
+      {
+        "id": "y4",
+        "name": "4 years",
+        "description": "Pupils and students enrolled — 4 years (Y4).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "F",
+          "age": "Y4"
+        },
+        "code": "Y4",
+        "primary": true
+      },
+      {
+        "id": "y5",
+        "name": "5 years",
+        "description": "Pupils and students enrolled — 5 years (Y5).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "F",
+          "age": "Y5"
+        },
+        "code": "Y5",
+        "primary": true
+      },
+      {
+        "id": "y6",
+        "name": "6 years",
+        "description": "Pupils and students enrolled — 6 years (Y6).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "F",
+          "age": "Y6"
+        },
+        "code": "Y6",
+        "primary": true
+      },
+      {
+        "id": "y7",
+        "name": "7 years",
+        "description": "Pupils and students enrolled — 7 years (Y7).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "F",
+          "age": "Y7"
+        },
+        "code": "Y7",
+        "primary": true
+      },
+      {
+        "id": "y8",
+        "name": "8 years",
+        "description": "Pupils and students enrolled — 8 years (Y8).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "F",
+          "age": "Y8"
+        },
+        "code": "Y8",
+        "primary": true
+      },
+      {
+        "id": "y9",
+        "name": "9 years",
+        "description": "Pupils and students enrolled — 9 years (Y9).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "F",
+          "age": "Y9"
+        },
+        "code": "Y9",
+        "primary": true
+      },
+      {
+        "id": "y10",
+        "name": "10 years",
+        "description": "Pupils and students enrolled — 10 years (Y10).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "F",
+          "age": "Y10"
+        },
+        "code": "Y10",
+        "primary": true
+      },
+      {
+        "id": "y11",
+        "name": "11 years",
+        "description": "Pupils and students enrolled — 11 years (Y11).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "F",
+          "age": "Y11"
+        },
+        "code": "Y11",
+        "primary": true
+      },
+      {
+        "id": "y12",
+        "name": "12 years",
+        "description": "Pupils and students enrolled — 12 years (Y12).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "F",
+          "age": "Y12"
+        },
+        "code": "Y12",
+        "primary": true
+      },
+      {
+        "id": "y13",
+        "name": "13 years",
+        "description": "Pupils and students enrolled — 13 years (Y13).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "F",
+          "age": "Y13"
+        },
+        "code": "Y13",
+        "primary": true
+      },
+      {
+        "id": "y14",
+        "name": "14 years",
+        "description": "Pupils and students enrolled — 14 years (Y14).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "F",
+          "age": "Y14"
+        },
+        "code": "Y14",
+        "primary": true
+      },
+      {
+        "id": "y15",
+        "name": "15 years",
+        "description": "Pupils and students enrolled — 15 years (Y15).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "F",
+          "age": "Y15"
+        },
+        "code": "Y15",
+        "primary": true
+      },
+      {
+        "id": "y16",
+        "name": "16 years",
+        "description": "Pupils and students enrolled — 16 years (Y16).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "F",
+          "age": "Y16"
+        },
+        "code": "Y16",
+        "primary": true
+      },
+      {
+        "id": "y17",
+        "name": "17 years",
+        "description": "Pupils and students enrolled — 17 years (Y17).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "F",
+          "age": "Y17"
+        },
+        "code": "Y17",
+        "primary": true
+      },
+      {
+        "id": "y18",
+        "name": "18 years",
+        "description": "Pupils and students enrolled — 18 years (Y18).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "F",
+          "age": "Y18"
+        },
+        "code": "Y18",
+        "primary": true
+      },
+      {
+        "id": "y19",
+        "name": "19 years",
+        "description": "Pupils and students enrolled — 19 years (Y19).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "F",
+          "age": "Y19"
+        },
+        "code": "Y19",
+        "primary": true
+      },
+      {
+        "id": "y20",
+        "name": "20 years",
+        "description": "Pupils and students enrolled — 20 years (Y20).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "F",
+          "age": "Y20"
+        },
+        "code": "Y20",
+        "primary": true
+      },
+      {
+        "id": "y20-24",
+        "name": "From 20 to 24 years",
+        "description": "Pupils and students enrolled — From 20 to 24 years (Y20-24).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "F",
+          "age": "Y20-24"
+        },
+        "code": "Y20-24",
+        "primary": true
+      },
+      {
+        "id": "y21",
+        "name": "21 years",
+        "description": "Pupils and students enrolled — 21 years (Y21).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "F",
+          "age": "Y21"
+        },
+        "code": "Y21",
+        "primary": true
+      },
+      {
+        "id": "y22",
+        "name": "22 years",
+        "description": "Pupils and students enrolled — 22 years (Y22).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "F",
+          "age": "Y22"
+        },
+        "code": "Y22",
+        "primary": true
+      },
+      {
+        "id": "y23",
+        "name": "23 years",
+        "description": "Pupils and students enrolled — 23 years (Y23).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "F",
+          "age": "Y23"
+        },
+        "code": "Y23",
+        "primary": true
+      },
+      {
+        "id": "y24",
+        "name": "24 years",
+        "description": "Pupils and students enrolled — 24 years (Y24).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "F",
+          "age": "Y24"
+        },
+        "code": "Y24",
+        "primary": true
+      },
+      {
+        "id": "y25",
+        "name": "25 years",
+        "description": "Pupils and students enrolled — 25 years (Y25).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "F",
+          "age": "Y25"
+        },
+        "code": "Y25",
+        "primary": true
+      },
+      {
+        "id": "y25-29",
+        "name": "From 25 to 29 years",
+        "description": "Pupils and students enrolled — From 25 to 29 years (Y25-29).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "F",
+          "age": "Y25-29"
+        },
+        "code": "Y25-29",
+        "primary": true
+      },
+      {
+        "id": "y26",
+        "name": "26 years",
+        "description": "Pupils and students enrolled — 26 years (Y26).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "F",
+          "age": "Y26"
+        },
+        "code": "Y26",
+        "primary": true
+      },
+      {
+        "id": "y27",
+        "name": "27 years",
+        "description": "Pupils and students enrolled — 27 years (Y27).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "F",
+          "age": "Y27"
+        },
+        "code": "Y27",
+        "primary": true
+      },
+      {
+        "id": "y28",
+        "name": "28 years",
+        "description": "Pupils and students enrolled — 28 years (Y28).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "F",
+          "age": "Y28"
+        },
+        "code": "Y28",
+        "primary": true
+      },
+      {
+        "id": "y29",
+        "name": "29 years",
+        "description": "Pupils and students enrolled — 29 years (Y29).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "F",
+          "age": "Y29"
+        },
+        "code": "Y29",
+        "primary": true
+      },
+      {
+        "id": "y30-34",
+        "name": "From 30 to 34 years",
+        "description": "Pupils and students enrolled — From 30 to 34 years (Y30-34).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "F",
+          "age": "Y30-34"
+        },
+        "code": "Y30-34",
+        "primary": true
+      },
+      {
+        "id": "y35-39",
+        "name": "From 35 to 39 years",
+        "description": "Pupils and students enrolled — From 35 to 39 years (Y35-39).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "F",
+          "age": "Y35-39"
+        },
+        "code": "Y35-39",
+        "primary": true
+      },
+      {
+        "id": "y-ge40",
+        "name": "40 years or over",
+        "description": "Pupils and students enrolled — 40 years or over (Y_GE40).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "F",
+          "age": "Y_GE40"
+        },
+        "code": "Y_GE40",
+        "primary": true
+      },
+      {
+        "id": "unk",
+        "name": "Unknown",
+        "description": "Pupils and students enrolled — Unknown (UNK).",
+        "unit": "number",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "NR",
+          "sex": "F",
+          "age": "UNK"
+        },
+        "code": "UNK",
+        "primary": true
+      }
+    ],
+    "headline": "y20-24",
+    "dimension_labels": {
+      "sex": "Sex"
+    }
   },
   {
     "id": "eurostat-educ-uoe-enra14",
