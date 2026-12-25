@@ -17136,25 +17136,25 @@
   {
     "id": "eurostat-agr-r-milkpr",
     "title": "Production of cow's milk on farms",
-    "description": "Production of cow's milk on farms, across European regions, from Eurostat table agr_r_milkpr.",
+    "description": "Production of cow's milk on farms, across European regions, from Eurostat table apro_mk_farm_r.",
     "subject": "Production of cow's milk on farms",
     "category": "Agriculture",
     "publisher": "Eurostat",
-    "source": "Eurostat agr_r_milkpr",
-    "source_url": "https://ec.europa.eu/eurostat/databrowser/view/agr_r_milkpr/default/table",
+    "source": "Eurostat apro_mk_farm_r",
+    "source_url": "https://ec.europa.eu/eurostat/databrowser/view/apro_mk_farm_r/default/table",
     "source_type": "official",
     "status": "official_source",
     "licence": {
       "id": "EC-REUSE-2011-833",
       "name": "European Commission reuse policy (Decision 2011/833/EU)",
       "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
-      "attribution": "Source: Eurostat (agr_r_milkpr)",
+      "attribution": "Source: Eurostat (apro_mk_farm_r)",
       "commercial_use": true,
       "attribution_required": true,
       "share_alike": false,
       "redistribution": true
     },
-    "methodology": "Direct extract from Eurostat agr_r_milkpr. The slice this dataset publishes is fixed by its filters; what varies inside it becomes the indicators, discovered from the source rather than chosen. Coverage follows the NUTS 2024 geography contract and upstream availability, not a fixed country list.",
+    "methodology": "Direct extract from Eurostat apro_mk_farm_r. The slice this dataset publishes is fixed by its filters; what varies inside it becomes the indicators, discovered from the source rather than chosen. Coverage follows the NUTS 2024 geography contract and upstream availability, not a fixed country list. Eurostat published the same series as agr_r_milkpr until it replaced that table with this one.",
     "geography": {
       "scheme": "NUTS",
       "version": "2024",
@@ -17177,21 +17177,24 @@
       "peer_reviews": 0,
       "community_votes": 0
     },
-    "dataset_code": "agr_r_milkpr",
+    "dataset_code": "apro_mk_farm_r",
     "filters": {
       "freq": "A",
-      "milkitem": "PRO",
-      "dairyprod": "D1110A"
+      "milkitem": "PRD",
+      "dairyprod": "D1110A",
+      "unit": "THS_T"
     },
     "period_start": "2015",
     "period_end": "latest",
     "indicator": {
       "id": "agr-r-milkpr",
       "name": "Production of cow's milk on farms",
-      "description": "Production of cow's milk on farms, across European regions, from Eurostat table agr_r_milkpr.",
-      "unit": "",
+      "description": "Production of cow's milk on farms, across European regions, from Eurostat table apro_mk_farm_r.",
+      "unit": "thousand tonnes",
       "statistic": "annual_value",
-      "definition": {}
+      "definition": {
+        "upstream_unit": "THS_T"
+      }
     }
   },
   {
