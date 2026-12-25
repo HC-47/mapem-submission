@@ -442832,18 +442832,20 @@
     "semantic_hints": {
       "aliases": {
         "en": ["agricultural machinery", "farm equipment"],
-        "it": ["macchine agricole", "mietitrebbie"]
+        "it": ["macchine agricole", "mietitrebbia", "mietitrebbie"]
       },
       "topics": ["agriculture"],
       "example_questions": {
         "it": ["Quante aziende agricole usano la mietitrebbia?"]
       },
       "caveats": [
-        "Counted by the farm structure survey in 2023; the years between 2013 and 2023 have no figures.",
-        "2023 has no figures for Bulgaria, Greece, Spain, Iceland, Italy, Lithuania, Poland, Slovenia and the European Union.",
+        "One year only, 2023: the farm structure surveys of 2016 and 2020 have no figures on machines, so there is no change over time to read.",
+        "No figures for Bulgaria, Greece, Spain, Iceland, Italy, Lithuania, Poland, Slovenia, Switzerland, the United Kingdom and the European Union.",
+        "Ireland is left out: its figures do not match the farms counted in the same year, with 13,900 farms of 100 hectares or more using machinery against 7,850 farms of that size.",
         "The total is the farms that use machinery, not all farms: in 2023 they are 71% of the farms in Romania and 68% in Slovakia, against 99% in Austria.",
         "A farm can use its own machines and others': the two kinds of ownership add up to more than the total.",
-        "Tractors by power, seeders, spreaders and sprayers are counted only where the farm owns the machine."
+        "Tractors by power, and tillage machinery, seeders, spreaders and sprayers one by one, are counted only where the farm owns the machine.",
+        "Farm sizes in Serbia do not match the farms counted in the same year: from 5 to 30 hectares 6% more farms use machinery than there are farms. Read them with care."
       ]
     },
     "filters": {
@@ -442856,6 +442858,13 @@
     },
     "period_start": "2015",
     "period_end": "latest",
+    "omitted_cells": [
+      {
+        "geo": "IE",
+        "periods": ["2023"],
+        "reason": "Wrong at the source by farm size, as in the other tables of the same survey: 13,900 farms of 100 hectares or more using machinery against 7,850 farms of that size in ef_m_farmleg, and 54,040 against 42,560 from 30 to 99.9 hectares (26 December 2026)."
+      }
+    ],
     "indicator_dimension": "agr_inp",
     "coordinates": {
       "owner": {
@@ -442933,7 +442942,7 @@
           "agr_inp": "MAC_CHVT"
         },
         "aliases": {
-          "it": ["mietitrebbie"]
+          "it": ["mietitrebbia", "mietitrebbie"]
         },
         "code": "MAC_CHVT",
         "primary": true,
@@ -443005,18 +443014,20 @@
     "semantic_hints": {
       "aliases": {
         "en": ["agricultural machinery", "farm equipment"],
-        "it": ["macchine agricole", "mietitrebbie"]
+        "it": ["macchine agricole", "mietitrebbia", "mietitrebbie"]
       },
       "topics": ["agriculture"],
       "example_questions": {
         "it": ["Quante aziende agricole usano la mietitrebbia?"]
       },
       "caveats": [
-        "Counted by the farm structure survey in 2023; the years between 2013 and 2023 have no figures.",
-        "2023 has no figures for Bulgaria, Greece, Spain, Iceland, Italy, Lithuania, Poland, Slovenia and the European Union.",
+        "One year only, 2023: the farm structure surveys of 2016 and 2020 have no figures on machines, so there is no change over time to read.",
+        "No figures for Bulgaria, Greece, Spain, Iceland, Italy, Lithuania, Poland, Slovenia, Switzerland, the United Kingdom and the European Union.",
+        "Ireland is left out: its figures do not match the farms counted in the same year, with 13,900 farms of 100 hectares or more using machinery against 7,850 farms of that size.",
         "The total is the farms that use machinery, not all farms: in 2023 they are 71% of the farms in Romania and 68% in Slovakia, against 99% in Austria.",
         "A farm can use its own machines and others': the two kinds of ownership add up to more than the total.",
-        "Tractors by power, seeders, spreaders and sprayers are counted only where the farm owns the machine."
+        "Tractors by power, and tillage machinery, seeders, spreaders and sprayers one by one, are counted only where the farm owns the machine.",
+        "Farm sizes in Serbia do not match the farms counted in the same year: from 5 to 30 hectares 6% more farms use machinery than there are farms. Read them with care."
       ]
     },
     "filters": {
@@ -443029,6 +443040,13 @@
     },
     "period_start": "2015",
     "period_end": "latest",
+    "omitted_cells": [
+      {
+        "geo": "IE",
+        "periods": ["2023"],
+        "reason": "Wrong at the source by farm size, as in the other tables of the same survey: 13,900 farms of 100 hectares or more using machinery against 7,850 farms of that size in ef_m_farmleg, and 54,040 against 42,560 from 30 to 99.9 hectares (26 December 2026)."
+      }
+    ],
     "indicator_dimension": "agr_inp",
     "coordinates": {
       "owner": {
@@ -443144,18 +443162,20 @@
     "semantic_hints": {
       "aliases": {
         "en": ["agricultural machinery", "farm equipment"],
-        "it": ["macchine agricole", "mietitrebbie"]
+        "it": ["macchine agricole", "mietitrebbia", "mietitrebbie"]
       },
       "topics": ["agriculture"],
       "example_questions": {
         "it": ["Quante aziende agricole usano la mietitrebbia?"]
       },
       "caveats": [
-        "Counted by the farm structure survey in 2023; the years between 2013 and 2023 have no figures.",
-        "2023 has no figures for Bulgaria, Greece, Spain, Iceland, Italy, Lithuania, Poland, Slovenia and the European Union.",
+        "One year only, 2023: the farm structure surveys of 2016 and 2020 have no figures on machines, so there is no change over time to read.",
+        "No figures for Bulgaria, Greece, Spain, Iceland, Italy, Lithuania, Poland, Slovenia, Switzerland, the United Kingdom and the European Union.",
+        "Ireland is left out: its figures do not match the farms counted in the same year, with 13,900 farms of 100 hectares or more using machinery against 7,850 farms of that size.",
         "The total is the farms that use machinery, not all farms: in 2023 they are 71% of the farms in Romania and 68% in Slovakia, against 99% in Austria.",
         "A farm can use its own machines and others': the two kinds of ownership add up to more than the total.",
-        "Tractors by power, seeders, spreaders and sprayers are counted only where the farm owns the machine."
+        "Tractors by power, and tillage machinery, seeders, spreaders and sprayers one by one, are counted only where the farm owns the machine.",
+        "Farm sizes in Serbia do not match the farms counted in the same year: from 5 to 30 hectares 6% more farms use machinery than there are farms. Read them with care."
       ]
     },
     "filters": {
@@ -443168,6 +443188,13 @@
     },
     "period_start": "2015",
     "period_end": "latest",
+    "omitted_cells": [
+      {
+        "geo": "IE",
+        "periods": ["2023"],
+        "reason": "Wrong at the source by farm size, as in the other tables of the same survey: 13,900 farms of 100 hectares or more using machinery against 7,850 farms of that size in ef_m_farmleg, and 54,040 against 42,560 from 30 to 99.9 hectares (26 December 2026)."
+      }
+    ],
     "indicator_dimension": "agr_inp",
     "coordinates": {
       "owner": {
@@ -443245,7 +443272,7 @@
           "agr_inp": "MAC_CHVT"
         },
         "aliases": {
-          "it": ["mietitrebbie"]
+          "it": ["mietitrebbia", "mietitrebbie"]
         },
         "code": "MAC_CHVT",
         "primary": true,
@@ -443317,18 +443344,20 @@
     "semantic_hints": {
       "aliases": {
         "en": ["agricultural machinery", "farm equipment"],
-        "it": ["macchine agricole", "mietitrebbie"]
+        "it": ["macchine agricole", "mietitrebbia", "mietitrebbie"]
       },
       "topics": ["agriculture"],
       "example_questions": {
         "it": ["Quante aziende agricole usano la mietitrebbia?"]
       },
       "caveats": [
-        "Counted by the farm structure survey in 2023; the years between 2013 and 2023 have no figures.",
-        "2023 has no figures for Bulgaria, Greece, Spain, Iceland, Italy, Lithuania, Poland, Slovenia and the European Union.",
+        "One year only, 2023: the farm structure surveys of 2016 and 2020 have no figures on machines, so there is no change over time to read.",
+        "No figures for Bulgaria, Greece, Spain, Iceland, Italy, Lithuania, Poland, Slovenia, Switzerland, the United Kingdom and the European Union.",
+        "Ireland is left out: its figures do not match the farms counted in the same year, with 13,900 farms of 100 hectares or more using machinery against 7,850 farms of that size.",
         "The total is the farms that use machinery, not all farms: in 2023 they are 71% of the farms in Romania and 68% in Slovakia, against 99% in Austria.",
         "A farm can use its own machines and others': the two kinds of ownership add up to more than the total.",
-        "Tractors by power, seeders, spreaders and sprayers are counted only where the farm owns the machine."
+        "Tractors by power, and tillage machinery, seeders, spreaders and sprayers one by one, are counted only where the farm owns the machine.",
+        "Farm sizes in Serbia do not match the farms counted in the same year: from 5 to 30 hectares 6% more farms use machinery than there are farms. Read them with care."
       ]
     },
     "filters": {
@@ -443341,6 +443370,13 @@
     },
     "period_start": "2015",
     "period_end": "latest",
+    "omitted_cells": [
+      {
+        "geo": "IE",
+        "periods": ["2023"],
+        "reason": "Wrong at the source by farm size, as in the other tables of the same survey: 13,900 farms of 100 hectares or more using machinery against 7,850 farms of that size in ef_m_farmleg, and 54,040 against 42,560 from 30 to 99.9 hectares (26 December 2026)."
+      }
+    ],
     "indicator_dimension": "agr_inp",
     "coordinates": {
       "owner": {
@@ -443418,7 +443454,7 @@
           "agr_inp": "MAC_CHVT"
         },
         "aliases": {
-          "it": ["mietitrebbie"]
+          "it": ["mietitrebbia", "mietitrebbie"]
         },
         "code": "MAC_CHVT",
         "primary": true,
@@ -443490,18 +443526,20 @@
     "semantic_hints": {
       "aliases": {
         "en": ["agricultural machinery", "farm equipment"],
-        "it": ["macchine agricole", "mietitrebbie"]
+        "it": ["macchine agricole", "mietitrebbia", "mietitrebbie"]
       },
       "topics": ["agriculture"],
       "example_questions": {
         "it": ["Quante aziende agricole usano la mietitrebbia?"]
       },
       "caveats": [
-        "Counted by the farm structure survey in 2023; the years between 2013 and 2023 have no figures.",
-        "2023 has no figures for Bulgaria, Greece, Spain, Iceland, Italy, Lithuania, Poland, Slovenia and the European Union.",
+        "One year only, 2023: the farm structure surveys of 2016 and 2020 have no figures on machines, so there is no change over time to read.",
+        "No figures for Bulgaria, Greece, Spain, Iceland, Italy, Lithuania, Poland, Slovenia, Switzerland, the United Kingdom and the European Union.",
+        "Ireland is left out: its figures do not match the farms counted in the same year, with 13,900 farms of 100 hectares or more using machinery against 7,850 farms of that size.",
         "The total is the farms that use machinery, not all farms: in 2023 they are 71% of the farms in Romania and 68% in Slovakia, against 99% in Austria.",
         "A farm can use its own machines and others': the two kinds of ownership add up to more than the total.",
-        "Tractors by power, seeders, spreaders and sprayers are counted only where the farm owns the machine."
+        "Tractors by power, and tillage machinery, seeders, spreaders and sprayers one by one, are counted only where the farm owns the machine.",
+        "Farm sizes in Serbia do not match the farms counted in the same year: from 5 to 30 hectares 6% more farms use machinery than there are farms. Read them with care."
       ]
     },
     "filters": {
@@ -443514,6 +443552,13 @@
     },
     "period_start": "2015",
     "period_end": "latest",
+    "omitted_cells": [
+      {
+        "geo": "IE",
+        "periods": ["2023"],
+        "reason": "Wrong at the source by farm size, as in the other tables of the same survey: 13,900 farms of 100 hectares or more using machinery against 7,850 farms of that size in ef_m_farmleg, and 54,040 against 42,560 from 30 to 99.9 hectares (26 December 2026)."
+      }
+    ],
     "indicator_dimension": "agr_inp",
     "coordinates": {
       "owner": {
@@ -443591,7 +443636,7 @@
           "agr_inp": "MAC_CHVT"
         },
         "aliases": {
-          "it": ["mietitrebbie"]
+          "it": ["mietitrebbia", "mietitrebbie"]
         },
         "code": "MAC_CHVT",
         "primary": true,
@@ -443663,18 +443708,20 @@
     "semantic_hints": {
       "aliases": {
         "en": ["agricultural machinery", "farm equipment"],
-        "it": ["macchine agricole", "mietitrebbie"]
+        "it": ["macchine agricole", "mietitrebbia", "mietitrebbie"]
       },
       "topics": ["agriculture"],
       "example_questions": {
         "it": ["Quante aziende agricole usano la mietitrebbia?"]
       },
       "caveats": [
-        "Counted by the farm structure survey in 2023; the years between 2013 and 2023 have no figures.",
-        "2023 has no figures for Bulgaria, Greece, Spain, Iceland, Italy, Lithuania, Poland, Slovenia and the European Union.",
+        "One year only, 2023: the farm structure surveys of 2016 and 2020 have no figures on machines, so there is no change over time to read.",
+        "No figures for Bulgaria, Greece, Spain, Iceland, Italy, Lithuania, Poland, Slovenia, Switzerland, the United Kingdom and the European Union.",
+        "Ireland is left out: its figures do not match the farms counted in the same year, with 13,900 farms of 100 hectares or more using machinery against 7,850 farms of that size.",
         "The total is the farms that use machinery, not all farms: in 2023 they are 71% of the farms in Romania and 68% in Slovakia, against 99% in Austria.",
         "A farm can use its own machines and others': the two kinds of ownership add up to more than the total.",
-        "Tractors by power, seeders, spreaders and sprayers are counted only where the farm owns the machine."
+        "Tractors by power, and tillage machinery, seeders, spreaders and sprayers one by one, are counted only where the farm owns the machine.",
+        "Farm sizes in Serbia do not match the farms counted in the same year: from 5 to 30 hectares 6% more farms use machinery than there are farms. Read them with care."
       ]
     },
     "filters": {
@@ -443687,6 +443734,13 @@
     },
     "period_start": "2015",
     "period_end": "latest",
+    "omitted_cells": [
+      {
+        "geo": "IE",
+        "periods": ["2023"],
+        "reason": "Wrong at the source by farm size, as in the other tables of the same survey: 13,900 farms of 100 hectares or more using machinery against 7,850 farms of that size in ef_m_farmleg, and 54,040 against 42,560 from 30 to 99.9 hectares (26 December 2026)."
+      }
+    ],
     "indicator_dimension": "agr_inp",
     "coordinates": {
       "owner": {
@@ -443764,7 +443818,7 @@
           "agr_inp": "MAC_CHVT"
         },
         "aliases": {
-          "it": ["mietitrebbie"]
+          "it": ["mietitrebbia", "mietitrebbie"]
         },
         "code": "MAC_CHVT",
         "primary": true,
@@ -443836,18 +443890,20 @@
     "semantic_hints": {
       "aliases": {
         "en": ["agricultural machinery", "farm equipment"],
-        "it": ["macchine agricole", "mietitrebbie"]
+        "it": ["macchine agricole", "mietitrebbia", "mietitrebbie"]
       },
       "topics": ["agriculture"],
       "example_questions": {
         "it": ["Quante aziende agricole usano la mietitrebbia?"]
       },
       "caveats": [
-        "Counted by the farm structure survey in 2023; the years between 2013 and 2023 have no figures.",
-        "2023 has no figures for Bulgaria, Greece, Spain, Iceland, Italy, Lithuania, Poland, Slovenia and the European Union.",
+        "One year only, 2023: the farm structure surveys of 2016 and 2020 have no figures on machines, so there is no change over time to read.",
+        "No figures for Bulgaria, Greece, Spain, Iceland, Italy, Lithuania, Poland, Slovenia, Switzerland, the United Kingdom and the European Union.",
+        "Ireland is left out: its figures do not match the farms counted in the same year, with 13,900 farms of 100 hectares or more using machinery against 7,850 farms of that size.",
         "The total is the farms that use machinery, not all farms: in 2023 they are 71% of the farms in Romania and 68% in Slovakia, against 99% in Austria.",
         "A farm can use its own machines and others': the two kinds of ownership add up to more than the total.",
-        "Tractors by power, seeders, spreaders and sprayers are counted only where the farm owns the machine."
+        "Tractors by power, and tillage machinery, seeders, spreaders and sprayers one by one, are counted only where the farm owns the machine.",
+        "Farm sizes in Serbia do not match the farms counted in the same year: from 5 to 30 hectares 6% more farms use machinery than there are farms. Read them with care."
       ]
     },
     "filters": {
@@ -443860,6 +443916,13 @@
     },
     "period_start": "2015",
     "period_end": "latest",
+    "omitted_cells": [
+      {
+        "geo": "IE",
+        "periods": ["2023"],
+        "reason": "Wrong at the source by farm size, as in the other tables of the same survey: 13,900 farms of 100 hectares or more using machinery against 7,850 farms of that size in ef_m_farmleg, and 54,040 against 42,560 from 30 to 99.9 hectares (26 December 2026)."
+      }
+    ],
     "indicator_dimension": "agr_inp",
     "coordinates": {
       "owner": {
@@ -444057,7 +444120,7 @@
           "agr_inp": "MAC_CHVT"
         },
         "aliases": {
-          "it": ["mietitrebbie"]
+          "it": ["mietitrebbia", "mietitrebbie"]
         },
         "code": "MAC_CHVT",
         "primary": true,
@@ -444129,18 +444192,20 @@
     "semantic_hints": {
       "aliases": {
         "en": ["agricultural machinery", "farm equipment"],
-        "it": ["macchine agricole", "mietitrebbie"]
+        "it": ["macchine agricole", "mietitrebbia", "mietitrebbie"]
       },
       "topics": ["agriculture"],
       "example_questions": {
         "it": ["Quante aziende agricole usano la mietitrebbia?"]
       },
       "caveats": [
-        "Counted by the farm structure survey in 2023; the years between 2013 and 2023 have no figures.",
-        "2023 has no figures for Bulgaria, Greece, Spain, Iceland, Italy, Lithuania, Poland, Slovenia and the European Union.",
+        "One year only, 2023: the farm structure surveys of 2016 and 2020 have no figures on machines, so there is no change over time to read.",
+        "No figures for Bulgaria, Greece, Spain, Iceland, Italy, Lithuania, Poland, Slovenia, Switzerland, the United Kingdom and the European Union.",
+        "Ireland is left out: its figures do not match the farms counted in the same year, with 13,900 farms of 100 hectares or more using machinery against 7,850 farms of that size.",
         "The total is the farms that use machinery, not all farms: in 2023 they are 71% of the farms in Romania and 68% in Slovakia, against 99% in Austria.",
         "A farm can use its own machines and others': the two kinds of ownership add up to more than the total.",
-        "Tractors by power, seeders, spreaders and sprayers are counted only where the farm owns the machine."
+        "Tractors by power, and tillage machinery, seeders, spreaders and sprayers one by one, are counted only where the farm owns the machine.",
+        "Farm sizes in Serbia do not match the farms counted in the same year: from 5 to 30 hectares 6% more farms use machinery than there are farms. Read them with care."
       ]
     },
     "filters": {
@@ -444153,6 +444218,13 @@
     },
     "period_start": "2015",
     "period_end": "latest",
+    "omitted_cells": [
+      {
+        "geo": "IE",
+        "periods": ["2023"],
+        "reason": "Wrong at the source by farm size, as in the other tables of the same survey: 13,900 farms of 100 hectares or more using machinery against 7,850 farms of that size in ef_m_farmleg, and 54,040 against 42,560 from 30 to 99.9 hectares (26 December 2026)."
+      }
+    ],
     "indicator_dimension": "agr_inp",
     "coordinates": {
       "owner": {
@@ -444230,7 +444302,7 @@
           "agr_inp": "MAC_CHVT"
         },
         "aliases": {
-          "it": ["mietitrebbie"]
+          "it": ["mietitrebbia", "mietitrebbie"]
         },
         "code": "MAC_CHVT",
         "primary": true,
@@ -444264,7 +444336,7 @@
     "title": "Tractors owned by farms",
     "description": "Number of tractors owned by farms in each European region, by engine power and farm size.",
     "subject": "Tractors owned by farms",
-    "breakdown": "engine power, farm size",
+    "breakdown": "engine power and farm size",
     "category": "Agriculture",
     "publisher": "Eurostat",
     "source": "Eurostat ef_mp_mach",
@@ -444309,9 +444381,11 @@
         "it": ["Quanti trattori hanno le aziende agricole?"]
       },
       "caveats": [
-        "Counted by the farm structure survey in 2023; the years between 2013 and 2023 have no figures.",
-        "2023 has no figures for Bulgaria, Greece, Spain, Iceland, Italy, Lithuania, Poland, Slovenia and the European Union.",
-        "Only tractors the farm itself owns: those used or owned by several farms are not in this count."
+        "One year only, 2023: the farm structure surveys of 2016 and 2020 have no figures on machines, so there is no change over time to read.",
+        "No figures for Bulgaria, Greece, Spain, Iceland, Italy, Lithuania, Poland, Slovenia, Switzerland, the United Kingdom and the European Union.",
+        "Ireland is left out: its figures do not match the farms counted in the same year, with 13,900 farms of 100 hectares or more using machinery against 7,850 farms of that size.",
+        "Only tractors the farm itself owns: those used or owned by several farms are not in this count.",
+        "Farm sizes in Serbia do not match the farms counted in the same year: from 5 to 30 hectares 6% more farms use machinery than there are farms. Read them with care."
       ]
     },
     "filters": {
@@ -444324,6 +444398,13 @@
     },
     "period_start": "2015",
     "period_end": "latest",
+    "omitted_cells": [
+      {
+        "geo": "IE",
+        "periods": ["2023"],
+        "reason": "Wrong at the source by farm size, as in the other tables of the same survey: 13,900 farms of 100 hectares or more using machinery against 7,850 farms of that size in ef_m_farmleg, and 54,040 against 42,560 from 30 to 99.9 hectares (26 December 2026)."
+      }
+    ],
     "indicator_dimension": "agr_inp",
     "coordinates": {
       "uaarea": {
@@ -444415,7 +444496,7 @@
     "title": "Tractors owned by farms · Zero ha",
     "description": "Number of tractors owned by farms in each European region, by engine power and farm size. Limited to zero ha.",
     "subject": "Tractors owned by farms",
-    "breakdown": "engine power, farm size",
+    "breakdown": "engine power and farm size",
     "category": "Agriculture",
     "publisher": "Eurostat",
     "source": "Eurostat ef_mp_mach",
@@ -444460,9 +444541,11 @@
         "it": ["Quanti trattori hanno le aziende agricole?"]
       },
       "caveats": [
-        "Counted by the farm structure survey in 2023; the years between 2013 and 2023 have no figures.",
-        "2023 has no figures for Bulgaria, Greece, Spain, Iceland, Italy, Lithuania, Poland, Slovenia and the European Union.",
-        "Only tractors the farm itself owns: those used or owned by several farms are not in this count."
+        "One year only, 2023: the farm structure surveys of 2016 and 2020 have no figures on machines, so there is no change over time to read.",
+        "No figures for Bulgaria, Greece, Spain, Iceland, Italy, Lithuania, Poland, Slovenia, Switzerland, the United Kingdom and the European Union.",
+        "Ireland is left out: its figures do not match the farms counted in the same year, with 13,900 farms of 100 hectares or more using machinery against 7,850 farms of that size.",
+        "Only tractors the farm itself owns: those used or owned by several farms are not in this count.",
+        "Farm sizes in Serbia do not match the farms counted in the same year: from 5 to 30 hectares 6% more farms use machinery than there are farms. Read them with care."
       ]
     },
     "filters": {
@@ -444475,6 +444558,13 @@
     },
     "period_start": "2015",
     "period_end": "latest",
+    "omitted_cells": [
+      {
+        "geo": "IE",
+        "periods": ["2023"],
+        "reason": "Wrong at the source by farm size, as in the other tables of the same survey: 13,900 farms of 100 hectares or more using machinery against 7,850 farms of that size in ef_m_farmleg, and 54,040 against 42,560 from 30 to 99.9 hectares (26 December 2026)."
+      }
+    ],
     "indicator_dimension": "agr_inp",
     "coordinates": {
       "uaarea": {
@@ -444538,7 +444628,7 @@
     "title": "Tractors owned by farms · Over 0 ha to less than 5 ha",
     "description": "Number of tractors owned by farms in each European region, by engine power and farm size. Limited to over 0 ha to less than 5 ha.",
     "subject": "Tractors owned by farms",
-    "breakdown": "engine power, farm size",
+    "breakdown": "engine power and farm size",
     "category": "Agriculture",
     "publisher": "Eurostat",
     "source": "Eurostat ef_mp_mach",
@@ -444583,9 +444673,11 @@
         "it": ["Quanti trattori hanno le aziende agricole?"]
       },
       "caveats": [
-        "Counted by the farm structure survey in 2023; the years between 2013 and 2023 have no figures.",
-        "2023 has no figures for Bulgaria, Greece, Spain, Iceland, Italy, Lithuania, Poland, Slovenia and the European Union.",
-        "Only tractors the farm itself owns: those used or owned by several farms are not in this count."
+        "One year only, 2023: the farm structure surveys of 2016 and 2020 have no figures on machines, so there is no change over time to read.",
+        "No figures for Bulgaria, Greece, Spain, Iceland, Italy, Lithuania, Poland, Slovenia, Switzerland, the United Kingdom and the European Union.",
+        "Ireland is left out: its figures do not match the farms counted in the same year, with 13,900 farms of 100 hectares or more using machinery against 7,850 farms of that size.",
+        "Only tractors the farm itself owns: those used or owned by several farms are not in this count.",
+        "Farm sizes in Serbia do not match the farms counted in the same year: from 5 to 30 hectares 6% more farms use machinery than there are farms. Read them with care."
       ]
     },
     "filters": {
@@ -444598,6 +444690,13 @@
     },
     "period_start": "2015",
     "period_end": "latest",
+    "omitted_cells": [
+      {
+        "geo": "IE",
+        "periods": ["2023"],
+        "reason": "Wrong at the source by farm size, as in the other tables of the same survey: 13,900 farms of 100 hectares or more using machinery against 7,850 farms of that size in ef_m_farmleg, and 54,040 against 42,560 from 30 to 99.9 hectares (26 December 2026)."
+      }
+    ],
     "indicator_dimension": "agr_inp",
     "coordinates": {
       "uaarea": {
@@ -444675,7 +444774,7 @@
     "title": "Tractors owned by farms · From 5 to 29.9 ha",
     "description": "Number of tractors owned by farms in each European region, by engine power and farm size. Limited to from 5 to 29.9 ha.",
     "subject": "Tractors owned by farms",
-    "breakdown": "engine power, farm size",
+    "breakdown": "engine power and farm size",
     "category": "Agriculture",
     "publisher": "Eurostat",
     "source": "Eurostat ef_mp_mach",
@@ -444720,9 +444819,11 @@
         "it": ["Quanti trattori hanno le aziende agricole?"]
       },
       "caveats": [
-        "Counted by the farm structure survey in 2023; the years between 2013 and 2023 have no figures.",
-        "2023 has no figures for Bulgaria, Greece, Spain, Iceland, Italy, Lithuania, Poland, Slovenia and the European Union.",
-        "Only tractors the farm itself owns: those used or owned by several farms are not in this count."
+        "One year only, 2023: the farm structure surveys of 2016 and 2020 have no figures on machines, so there is no change over time to read.",
+        "No figures for Bulgaria, Greece, Spain, Iceland, Italy, Lithuania, Poland, Slovenia, Switzerland, the United Kingdom and the European Union.",
+        "Ireland is left out: its figures do not match the farms counted in the same year, with 13,900 farms of 100 hectares or more using machinery against 7,850 farms of that size.",
+        "Only tractors the farm itself owns: those used or owned by several farms are not in this count.",
+        "Farm sizes in Serbia do not match the farms counted in the same year: from 5 to 30 hectares 6% more farms use machinery than there are farms. Read them with care."
       ]
     },
     "filters": {
@@ -444735,6 +444836,13 @@
     },
     "period_start": "2015",
     "period_end": "latest",
+    "omitted_cells": [
+      {
+        "geo": "IE",
+        "periods": ["2023"],
+        "reason": "Wrong at the source by farm size, as in the other tables of the same survey: 13,900 farms of 100 hectares or more using machinery against 7,850 farms of that size in ef_m_farmleg, and 54,040 against 42,560 from 30 to 99.9 hectares (26 December 2026)."
+      }
+    ],
     "indicator_dimension": "agr_inp",
     "coordinates": {
       "uaarea": {
@@ -444826,7 +444934,7 @@
     "title": "Tractors owned by farms · From 30 to 99.9 ha",
     "description": "Number of tractors owned by farms in each European region, by engine power and farm size. Limited to from 30 to 99.9 ha.",
     "subject": "Tractors owned by farms",
-    "breakdown": "engine power, farm size",
+    "breakdown": "engine power and farm size",
     "category": "Agriculture",
     "publisher": "Eurostat",
     "source": "Eurostat ef_mp_mach",
@@ -444871,9 +444979,11 @@
         "it": ["Quanti trattori hanno le aziende agricole?"]
       },
       "caveats": [
-        "Counted by the farm structure survey in 2023; the years between 2013 and 2023 have no figures.",
-        "2023 has no figures for Bulgaria, Greece, Spain, Iceland, Italy, Lithuania, Poland, Slovenia and the European Union.",
-        "Only tractors the farm itself owns: those used or owned by several farms are not in this count."
+        "One year only, 2023: the farm structure surveys of 2016 and 2020 have no figures on machines, so there is no change over time to read.",
+        "No figures for Bulgaria, Greece, Spain, Iceland, Italy, Lithuania, Poland, Slovenia, Switzerland, the United Kingdom and the European Union.",
+        "Ireland is left out: its figures do not match the farms counted in the same year, with 13,900 farms of 100 hectares or more using machinery against 7,850 farms of that size.",
+        "Only tractors the farm itself owns: those used or owned by several farms are not in this count.",
+        "Farm sizes in Serbia do not match the farms counted in the same year: from 5 to 30 hectares 6% more farms use machinery than there are farms. Read them with care."
       ]
     },
     "filters": {
@@ -444886,6 +444996,13 @@
     },
     "period_start": "2015",
     "period_end": "latest",
+    "omitted_cells": [
+      {
+        "geo": "IE",
+        "periods": ["2023"],
+        "reason": "Wrong at the source by farm size, as in the other tables of the same survey: 13,900 farms of 100 hectares or more using machinery against 7,850 farms of that size in ef_m_farmleg, and 54,040 against 42,560 from 30 to 99.9 hectares (26 December 2026)."
+      }
+    ],
     "indicator_dimension": "agr_inp",
     "coordinates": {
       "uaarea": {
@@ -444977,7 +445094,7 @@
     "title": "Tractors owned by farms · 100 ha or over",
     "description": "Number of tractors owned by farms in each European region, by engine power and farm size. Limited to 100 ha or over.",
     "subject": "Tractors owned by farms",
-    "breakdown": "engine power, farm size",
+    "breakdown": "engine power and farm size",
     "category": "Agriculture",
     "publisher": "Eurostat",
     "source": "Eurostat ef_mp_mach",
@@ -445022,9 +445139,11 @@
         "it": ["Quanti trattori hanno le aziende agricole?"]
       },
       "caveats": [
-        "Counted by the farm structure survey in 2023; the years between 2013 and 2023 have no figures.",
-        "2023 has no figures for Bulgaria, Greece, Spain, Iceland, Italy, Lithuania, Poland, Slovenia and the European Union.",
-        "Only tractors the farm itself owns: those used or owned by several farms are not in this count."
+        "One year only, 2023: the farm structure surveys of 2016 and 2020 have no figures on machines, so there is no change over time to read.",
+        "No figures for Bulgaria, Greece, Spain, Iceland, Italy, Lithuania, Poland, Slovenia, Switzerland, the United Kingdom and the European Union.",
+        "Ireland is left out: its figures do not match the farms counted in the same year, with 13,900 farms of 100 hectares or more using machinery against 7,850 farms of that size.",
+        "Only tractors the farm itself owns: those used or owned by several farms are not in this count.",
+        "Farm sizes in Serbia do not match the farms counted in the same year: from 5 to 30 hectares 6% more farms use machinery than there are farms. Read them with care."
       ]
     },
     "filters": {
@@ -445037,6 +445156,13 @@
     },
     "period_start": "2015",
     "period_end": "latest",
+    "omitted_cells": [
+      {
+        "geo": "IE",
+        "periods": ["2023"],
+        "reason": "Wrong at the source by farm size, as in the other tables of the same survey: 13,900 farms of 100 hectares or more using machinery against 7,850 farms of that size in ef_m_farmleg, and 54,040 against 42,560 from 30 to 99.9 hectares (26 December 2026)."
+      }
+    ],
     "indicator_dimension": "agr_inp",
     "coordinates": {
       "uaarea": {
