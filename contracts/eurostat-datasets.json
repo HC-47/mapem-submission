@@ -33414,8 +33414,19 @@
     "temporal_frequency": "annual",
     "semantic_hints": {
       "aliases": {
-        "en": ["business births and deaths"],
-        "it": ["nati-mortalità delle imprese", "demografia d'impresa"]
+        "en": [
+          "business births and deaths",
+          "enterprise births",
+          "enterprise deaths",
+          "enterprise survival"
+        ],
+        "it": [
+          "nati-mortalità delle imprese",
+          "demografia d'impresa",
+          "nascita delle imprese",
+          "cessazione delle imprese",
+          "sopravvivenza delle imprese"
+        ]
       },
       "topics": ["economy"],
       "example_questions": [],
@@ -33884,8 +33895,19 @@
     "temporal_frequency": "annual",
     "semantic_hints": {
       "aliases": {
-        "en": ["business births and deaths"],
-        "it": ["nati-mortalità delle imprese", "demografia d'impresa"]
+        "en": [
+          "business births and deaths",
+          "enterprise births",
+          "enterprise deaths",
+          "enterprise survival"
+        ],
+        "it": [
+          "nati-mortalità delle imprese",
+          "demografia d'impresa",
+          "nascita delle imprese",
+          "cessazione delle imprese",
+          "sopravvivenza delle imprese"
+        ]
       },
       "topics": ["economy"],
       "example_questions": [],
@@ -34354,8 +34376,19 @@
     "temporal_frequency": "annual",
     "semantic_hints": {
       "aliases": {
-        "en": ["business births and deaths"],
-        "it": ["nati-mortalità delle imprese", "demografia d'impresa"]
+        "en": [
+          "business births and deaths",
+          "enterprise births",
+          "enterprise deaths",
+          "enterprise survival"
+        ],
+        "it": [
+          "nati-mortalità delle imprese",
+          "demografia d'impresa",
+          "nascita delle imprese",
+          "cessazione delle imprese",
+          "sopravvivenza delle imprese"
+        ]
       },
       "topics": ["economy"],
       "example_questions": [],
@@ -34824,8 +34857,19 @@
     "temporal_frequency": "annual",
     "semantic_hints": {
       "aliases": {
-        "en": ["business births and deaths"],
-        "it": ["nati-mortalità delle imprese", "demografia d'impresa"]
+        "en": [
+          "business births and deaths",
+          "enterprise births",
+          "enterprise deaths",
+          "enterprise survival"
+        ],
+        "it": [
+          "nati-mortalità delle imprese",
+          "demografia d'impresa",
+          "nascita delle imprese",
+          "cessazione delle imprese",
+          "sopravvivenza delle imprese"
+        ]
       },
       "topics": ["economy"],
       "example_questions": [],
