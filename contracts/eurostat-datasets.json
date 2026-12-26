@@ -27539,6 +27539,7 @@
     "period_start": "2015",
     "period_end": "latest",
     "indicator_dimension": "animals",
+    "breakdown": "species",
     "indicators": [
       {
         "id": "a2000",
@@ -28152,7 +28153,131 @@
         "primary": true
       }
     ],
-    "headline": "a2000"
+    "headline": "a2000",
+    "opens_subject": true
+  },
+  {
+    "id": "eurostat-apro-mt-lsavch-r",
+    "title": "Chickens, average over the year",
+    "description": "Broilers and laying hens kept on average over the year in each European region, in thousands.",
+    "subject": "Animal populations",
+    "breakdown": "chickens, average over the year",
+    "category": "Agriculture",
+    "publisher": "Eurostat",
+    "source_type": "official",
+    "status": "official_source",
+    "licence": {
+      "id": "EC-REUSE-2011-833",
+      "name": "European Commission reuse policy (Decision 2011/833/EU)",
+      "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+      "attribution": "Source: Eurostat (apro_mt_lsavch_r)",
+      "commercial_use": true,
+      "attribution_required": true,
+      "share_alike": false,
+      "redistribution": true
+    },
+    "geography": {
+      "scheme": "NUTS",
+      "version": "2024",
+      "levels": [0, 1, 2]
+    },
+    "geographic_coverage": ["Europe (NUTS 2024)"],
+    "temporal_frequency": "annual",
+    "quality": {
+      "score": 95,
+      "methodology_documented": true,
+      "source_documented": true,
+      "reproducible": true,
+      "peer_reviews": 0,
+      "community_votes": 0
+    },
+    "methodology": "Direct extract from Eurostat apro_mt_lsavch_r. The slice this dataset publishes is fixed by its filters; what varies inside it becomes the indicators, discovered from the source rather than chosen. Coverage follows the NUTS 2024 geography contract and upstream availability, not a fixed country list.",
+    "source": "Eurostat apro_mt_lsavch_r",
+    "source_url": "https://ec.europa.eu/eurostat/databrowser/view/apro_mt_lsavch_r/default/table",
+    "semantic_hints": {
+      "topics": ["agriculture"],
+      "example_questions": {
+        "en": ["Where are the most laying hens kept?"],
+        "it": ["Quali regioni allevano più galline ovaiole?"]
+      },
+      "caveats": [
+        "The average over the year, not a count on one day: do not compare it with «Livestock on farms», which counts the birds present on the day of the survey.",
+        "One year only, 2025.",
+        "No figures for Croatia, Estonia, Italy, Latvia, Luxembourg, Malta, Slovakia, Slovenia, Switzerland, Norway, the United Kingdom and the European Union; Czechia and Ireland have broilers only.",
+        "The broilers of Cyprus are left out: 26.8 million on average, against 14.5 million slaughtered in the whole year.",
+        "Read the broilers of Albania with care: 12.2 million on average, against 7.8 million slaughtered in its slaughterhouses in the whole year.",
+        "Greece, Romania, Sweden and Türkiye report under a definition of their own, and Spain's figures are provisional.",
+        "Laying hens include those that lay eggs for hatching; the hens laying eggs for consumption are a part of them."
+      ]
+    },
+    "created_at": "2026-12-26",
+    "dataset_code": "apro_mt_lsavch_r",
+    "filters": {
+      "freq": "A",
+      "month": "M01-M12",
+      "unit": "THS_HD"
+    },
+    "period_start": "2015",
+    "period_end": "latest",
+    "indicator_dimension": "animals",
+    "omitted_cells": [
+      {
+        "geo": "CY",
+        "periods": ["2025"],
+        "indicators": ["a5140"],
+        "reason": "Wrong at the source: 26,760 thousand broilers on average over 2025, against 14,450 thousand slaughtered in the whole year (apro_mt_pann) and 3,801 thousand on farms in the farm structure survey. In the other countries of the Union 5 to 14 broilers are slaughtered in the year for each one kept (26 December 2026)."
+      }
+    ],
+    "indicators": [
+      {
+        "id": "a5110o",
+        "name": "Laying hens",
+        "description": "Chickens, average over the year — Laying hens (A5110O).",
+        "unit": "Thousand heads (animals)",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "THS_HD",
+          "animals": "A5110O"
+        },
+        "aliases": {
+          "it": ["galline ovaiole"]
+        },
+        "code": "A5110O",
+        "primary": true
+      },
+      {
+        "id": "a5110oh",
+        "name": "Laying hens (producing eggs for consumption)",
+        "description": "Chickens, average over the year — Laying hens (producing eggs for consumption) (A5110OH).",
+        "unit": "Thousand heads (animals)",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "THS_HD",
+          "animals": "A5110OH"
+        },
+        "code": "A5110OH",
+        "parent": "a5110o",
+        "short_name": "Laying hens, eggs for consumption"
+      },
+      {
+        "id": "a5140",
+        "name": "Broilers",
+        "description": "Chickens, average over the year — Broilers (A5140).",
+        "unit": "Thousand heads (animals)",
+        "statistic": "annual_value",
+        "definition": {
+          "upstream_unit": "THS_HD",
+          "animals": "A5140"
+        },
+        "aliases": {
+          "it": ["polli da carne"]
+        },
+        "code": "A5140",
+        "primary": true
+      }
+    ],
+    "headline": "a5110o",
+    "headline_note": "Opens on laying hens; broilers, kept for meat, are counted apart and there is no total of the two."
   },
   {
     "id": "eurostat-bd-salge1-size-r",
@@ -105550,6 +105675,2688 @@
       "so_eur": "Economic size (euro)",
       "statinfo": "Farms counted",
       "uaarea": "Farm size (hectares)"
+    },
+    "opening_variant": "HA"
+  },
+  {
+    "id": "eurostat-ef-lus-orchpome",
+    "title": "Apple and pear trees",
+    "description": "Hectares and farms with apple and pear orchards in each European region, by age and planting density.",
+    "subject": "Main farm land use",
+    "breakdown": "age and density of orchards",
+    "category": "Agriculture",
+    "publisher": "Eurostat",
+    "source_type": "official",
+    "status": "official_source",
+    "licence": {
+      "id": "EC-REUSE-2011-833",
+      "name": "European Commission reuse policy (Decision 2011/833/EU)",
+      "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+      "attribution": "Source: Eurostat (ef_lus_orchpome)",
+      "commercial_use": true,
+      "attribution_required": true,
+      "share_alike": false,
+      "redistribution": true
+    },
+    "geography": {
+      "scheme": "NUTS",
+      "version": "2024",
+      "levels": [0, 2]
+    },
+    "geographic_coverage": ["Europe (NUTS 2024)"],
+    "temporal_frequency": "annual",
+    "quality": {
+      "score": 95,
+      "methodology_documented": true,
+      "source_documented": true,
+      "reproducible": true,
+      "peer_reviews": 0,
+      "community_votes": 0
+    },
+    "methodology": "Direct extract from Eurostat ef_lus_orchpome. The slice this dataset publishes is fixed by its filters; what varies inside it becomes the indicators, discovered from the source rather than chosen. Coverage follows the NUTS 2024 geography contract and upstream availability, not a fixed country list.",
+    "source": "Eurostat ef_lus_orchpome",
+    "source_url": "https://ec.europa.eu/eurostat/databrowser/view/ef_lus_orchpome/default/table",
+    "semantic_hints": {
+      "topics": ["agriculture"],
+      "example_questions": {
+        "en": ["Which regions have the oldest apple orchards?"],
+        "it": ["Quali regioni hanno più meleti?"]
+      },
+      "caveats": [
+        "Only the farms above the survey threshold, a minimum size in land or in animals: seven countries, Italy, Poland and Spain among them, have no figures on all their farms.",
+        "One year only, 2023, so there is no change over time to read.",
+        "The survey of orchards reaches fewer farms than «Crops on farms», so its hectares are lower than the pome fruits there: 7,510 against 8,600 in Austria, 3,430 against 7,900 in Lithuania.",
+        "No figures for Cyprus, Estonia, Finland, Ireland, Luxembourg, Malta, Switzerland, Norway and the United Kingdom.",
+        "A farm can have trees of several ages and densities: the farms of each class add up to more than the total.",
+        "Eurostat keeps some figures confidential, so the parts may not add up to the whole."
+      ]
+    },
+    "created_at": "2026-12-26",
+    "dataset_code": "ef_lus_orchpome",
+    "filters": {
+      "freq": "A",
+      "statinfo": "ABVTH",
+      "age": "TOTAL",
+      "density": "TOTAL",
+      "unit": "HA"
+    },
+    "period_start": "2015",
+    "period_end": "latest",
+    "indicator_dimension": "crops",
+    "coordinates": {
+      "age": {
+        "code": "TOTAL",
+        "label": "Total",
+        "total": true,
+        "scope": "macro"
+      },
+      "density": {
+        "code": "TOTAL",
+        "label": "Total",
+        "total": true,
+        "scope": "micro"
+      }
+    },
+    "variant": {
+      "dimension": "unit",
+      "code": "HA",
+      "label": "Hectare",
+      "unit": "hectares"
+    },
+    "indicators": [
+      {
+        "id": "f1110-1120",
+        "name": "Apples and pears",
+        "description": "Apple and pear trees — Apples and pears (F1110_1120).",
+        "unit": "hectares",
+        "statistic": "annual_value",
+        "definition": {
+          "age": "TOTAL",
+          "density": "TOTAL",
+          "crops": "F1110_1120"
+        },
+        "code": "F1110_1120",
+        "short_name": "Apple and pear trees"
+      },
+      {
+        "id": "f1110",
+        "name": "Apples",
+        "description": "Apple and pear trees — Apples (F1110).",
+        "unit": "hectares",
+        "statistic": "annual_value",
+        "definition": {
+          "age": "TOTAL",
+          "density": "TOTAL",
+          "crops": "F1110"
+        },
+        "aliases": {
+          "en": ["apple orchards"],
+          "it": ["meleti", "alberi di mele"]
+        },
+        "code": "F1110",
+        "primary": true,
+        "parent": "f1110-1120",
+        "short_name": "Apple trees"
+      },
+      {
+        "id": "f1120",
+        "name": "Pears",
+        "description": "Apple and pear trees — Pears (F1120).",
+        "unit": "hectares",
+        "statistic": "annual_value",
+        "definition": {
+          "age": "TOTAL",
+          "density": "TOTAL",
+          "crops": "F1120"
+        },
+        "aliases": {
+          "en": ["pear orchards"],
+          "it": ["pereti", "alberi di pere"]
+        },
+        "code": "F1120",
+        "primary": true,
+        "parent": "f1110-1120",
+        "short_name": "Pear trees"
+      }
+    ],
+    "headline": "f1110",
+    "headline_note": "Opens on apples, more than three quarters of the hectares; apples and pears together are the root of the tree.",
+    "dimension_labels": {
+      "age": "Age of the trees",
+      "density": "Trees per hectare"
+    },
+    "opening_variant": "HA"
+  },
+  {
+    "id": "eurostat-ef-lus-orchpome-hld",
+    "title": "Apple and pear trees · Holding",
+    "description": "Hectares and farms with apple and pear orchards in each European region, by age and planting density.",
+    "subject": "Main farm land use",
+    "breakdown": "age and density of orchards",
+    "category": "Agriculture",
+    "publisher": "Eurostat",
+    "source_type": "official",
+    "status": "official_source",
+    "licence": {
+      "id": "EC-REUSE-2011-833",
+      "name": "European Commission reuse policy (Decision 2011/833/EU)",
+      "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+      "attribution": "Source: Eurostat (ef_lus_orchpome)",
+      "commercial_use": true,
+      "attribution_required": true,
+      "share_alike": false,
+      "redistribution": true
+    },
+    "geography": {
+      "scheme": "NUTS",
+      "version": "2024",
+      "levels": [0, 2]
+    },
+    "geographic_coverage": ["Europe (NUTS 2024)"],
+    "temporal_frequency": "annual",
+    "quality": {
+      "score": 95,
+      "methodology_documented": true,
+      "source_documented": true,
+      "reproducible": true,
+      "peer_reviews": 0,
+      "community_votes": 0
+    },
+    "methodology": "Direct extract from Eurostat ef_lus_orchpome. The slice this dataset publishes is fixed by its filters; what varies inside it becomes the indicators, discovered from the source rather than chosen. Coverage follows the NUTS 2024 geography contract and upstream availability, not a fixed country list.",
+    "source": "Eurostat ef_lus_orchpome",
+    "source_url": "https://ec.europa.eu/eurostat/databrowser/view/ef_lus_orchpome/default/table",
+    "semantic_hints": {
+      "topics": ["agriculture"],
+      "example_questions": {
+        "en": ["Which regions have the oldest apple orchards?"],
+        "it": ["Quali regioni hanno più meleti?"]
+      },
+      "caveats": [
+        "Only the farms above the survey threshold, a minimum size in land or in animals: seven countries, Italy, Poland and Spain among them, have no figures on all their farms.",
+        "One year only, 2023, so there is no change over time to read.",
+        "The survey of orchards reaches fewer farms than «Crops on farms», so its hectares are lower than the pome fruits there: 7,510 against 8,600 in Austria, 3,430 against 7,900 in Lithuania.",
+        "No figures for Cyprus, Estonia, Finland, Ireland, Luxembourg, Malta, Switzerland, Norway and the United Kingdom.",
+        "A farm can have trees of several ages and densities: the farms of each class add up to more than the total.",
+        "Eurostat keeps some figures confidential, so the parts may not add up to the whole."
+      ]
+    },
+    "created_at": "2026-12-26",
+    "dataset_code": "ef_lus_orchpome",
+    "filters": {
+      "freq": "A",
+      "statinfo": "ABVTH",
+      "age": "TOTAL",
+      "density": "TOTAL",
+      "unit": "HLD"
+    },
+    "period_start": "2015",
+    "period_end": "latest",
+    "indicator_dimension": "crops",
+    "coordinates": {
+      "age": {
+        "code": "TOTAL",
+        "label": "Total",
+        "total": true,
+        "scope": "macro"
+      },
+      "density": {
+        "code": "TOTAL",
+        "label": "Total",
+        "total": true,
+        "scope": "micro"
+      }
+    },
+    "variant": {
+      "dimension": "unit",
+      "code": "HLD",
+      "label": "Holding",
+      "unit": "Holding"
+    },
+    "indicators": [
+      {
+        "id": "f1110-1120",
+        "name": "Apples and pears",
+        "description": "Apple and pear trees — Apples and pears (F1110_1120).",
+        "unit": "Holding",
+        "statistic": "annual_value",
+        "definition": {
+          "age": "TOTAL",
+          "density": "TOTAL",
+          "crops": "F1110_1120"
+        },
+        "code": "F1110_1120",
+        "short_name": "Apple and pear trees"
+      },
+      {
+        "id": "f1110",
+        "name": "Apples",
+        "description": "Apple and pear trees — Apples (F1110).",
+        "unit": "Holding",
+        "statistic": "annual_value",
+        "definition": {
+          "age": "TOTAL",
+          "density": "TOTAL",
+          "crops": "F1110"
+        },
+        "aliases": {
+          "en": ["apple orchards"],
+          "it": ["meleti", "alberi di mele"]
+        },
+        "code": "F1110",
+        "primary": true,
+        "parent": "f1110-1120",
+        "short_name": "Apple trees"
+      },
+      {
+        "id": "f1120",
+        "name": "Pears",
+        "description": "Apple and pear trees — Pears (F1120).",
+        "unit": "Holding",
+        "statistic": "annual_value",
+        "definition": {
+          "age": "TOTAL",
+          "density": "TOTAL",
+          "crops": "F1120"
+        },
+        "aliases": {
+          "en": ["pear orchards"],
+          "it": ["pereti", "alberi di pere"]
+        },
+        "code": "F1120",
+        "primary": true,
+        "parent": "f1110-1120",
+        "short_name": "Pear trees"
+      }
+    ],
+    "headline": "f1110",
+    "headline_note": "Opens on apples, more than three quarters of the hectares; apples and pears together are the root of the tree.",
+    "dimension_labels": {
+      "age": "Age of the trees",
+      "density": "Trees per hectare"
+    },
+    "opening_variant": "HA"
+  },
+  {
+    "id": "eurostat-ef-lus-orchpome-total-lt400",
+    "title": "Apple and pear trees · Less than 400 trees per hectare",
+    "description": "Hectares and farms with apple and pear orchards in each European region, by age and planting density. Limited to less than 400 trees per hectare.",
+    "subject": "Main farm land use",
+    "breakdown": "age and density of orchards",
+    "category": "Agriculture",
+    "publisher": "Eurostat",
+    "source_type": "official",
+    "status": "official_source",
+    "licence": {
+      "id": "EC-REUSE-2011-833",
+      "name": "European Commission reuse policy (Decision 2011/833/EU)",
+      "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+      "attribution": "Source: Eurostat (ef_lus_orchpome)",
+      "commercial_use": true,
+      "attribution_required": true,
+      "share_alike": false,
+      "redistribution": true
+    },
+    "geography": {
+      "scheme": "NUTS",
+      "version": "2024",
+      "levels": [0, 2]
+    },
+    "geographic_coverage": ["Europe (NUTS 2024)"],
+    "temporal_frequency": "annual",
+    "quality": {
+      "score": 95,
+      "methodology_documented": true,
+      "source_documented": true,
+      "reproducible": true,
+      "peer_reviews": 0,
+      "community_votes": 0
+    },
+    "methodology": "Direct extract from Eurostat ef_lus_orchpome. The slice this dataset publishes is fixed by its filters; what varies inside it becomes the indicators, discovered from the source rather than chosen. Coverage follows the NUTS 2024 geography contract and upstream availability, not a fixed country list. Limited to less than 400 trees per hectare.",
+    "source": "Eurostat ef_lus_orchpome",
+    "source_url": "https://ec.europa.eu/eurostat/databrowser/view/ef_lus_orchpome/default/table",
+    "semantic_hints": {
+      "topics": ["agriculture"],
+      "example_questions": {
+        "en": ["Which regions have the oldest apple orchards?"],
+        "it": ["Quali regioni hanno più meleti?"]
+      },
+      "caveats": [
+        "Only the farms above the survey threshold, a minimum size in land or in animals: seven countries, Italy, Poland and Spain among them, have no figures on all their farms.",
+        "One year only, 2023, so there is no change over time to read.",
+        "The survey of orchards reaches fewer farms than «Crops on farms», so its hectares are lower than the pome fruits there: 7,510 against 8,600 in Austria, 3,430 against 7,900 in Lithuania.",
+        "No figures for Cyprus, Estonia, Finland, Ireland, Luxembourg, Malta, Switzerland, Norway and the United Kingdom.",
+        "A farm can have trees of several ages and densities: the farms of each class add up to more than the total.",
+        "Eurostat keeps some figures confidential, so the parts may not add up to the whole."
+      ]
+    },
+    "created_at": "2026-12-26",
+    "dataset_code": "ef_lus_orchpome",
+    "filters": {
+      "freq": "A",
+      "statinfo": "ABVTH",
+      "age": "TOTAL",
+      "density": "LT400",
+      "unit": "HA"
+    },
+    "period_start": "2015",
+    "period_end": "latest",
+    "indicator_dimension": "crops",
+    "coordinates": {
+      "age": {
+        "code": "TOTAL",
+        "label": "Total",
+        "total": true,
+        "scope": "macro"
+      },
+      "density": {
+        "code": "LT400",
+        "label": "Less than 400 trees per hectare",
+        "total": false,
+        "scope": "micro"
+      }
+    },
+    "variant": {
+      "dimension": "unit",
+      "code": "HA",
+      "label": "Hectare",
+      "unit": "hectares"
+    },
+    "indicators": [
+      {
+        "id": "f1110-1120",
+        "name": "Apples and pears",
+        "description": "Apple and pear trees — Apples and pears (F1110_1120).",
+        "unit": "hectares",
+        "statistic": "annual_value",
+        "definition": {
+          "age": "TOTAL",
+          "density": "LT400",
+          "crops": "F1110_1120"
+        },
+        "code": "F1110_1120",
+        "short_name": "Apple and pear trees"
+      },
+      {
+        "id": "f1110",
+        "name": "Apples",
+        "description": "Apple and pear trees — Apples (F1110).",
+        "unit": "hectares",
+        "statistic": "annual_value",
+        "definition": {
+          "age": "TOTAL",
+          "density": "LT400",
+          "crops": "F1110"
+        },
+        "aliases": {
+          "en": ["apple orchards"],
+          "it": ["meleti", "alberi di mele"]
+        },
+        "code": "F1110",
+        "primary": true,
+        "parent": "f1110-1120",
+        "short_name": "Apple trees"
+      },
+      {
+        "id": "f1120",
+        "name": "Pears",
+        "description": "Apple and pear trees — Pears (F1120).",
+        "unit": "hectares",
+        "statistic": "annual_value",
+        "definition": {
+          "age": "TOTAL",
+          "density": "LT400",
+          "crops": "F1120"
+        },
+        "aliases": {
+          "en": ["pear orchards"],
+          "it": ["pereti", "alberi di pere"]
+        },
+        "code": "F1120",
+        "primary": true,
+        "parent": "f1110-1120",
+        "short_name": "Pear trees"
+      }
+    ],
+    "headline": "f1110",
+    "headline_note": "Opens on apples, more than three quarters of the hectares; apples and pears together are the root of the tree.",
+    "dimension_labels": {
+      "age": "Age of the trees",
+      "density": "Trees per hectare"
+    },
+    "opening_variant": "HA"
+  },
+  {
+    "id": "eurostat-ef-lus-orchpome-total-lt400-hld",
+    "title": "Apple and pear trees · Less than 400 trees per hectare · Holding",
+    "description": "Hectares and farms with apple and pear orchards in each European region, by age and planting density. Limited to less than 400 trees per hectare.",
+    "subject": "Main farm land use",
+    "breakdown": "age and density of orchards",
+    "category": "Agriculture",
+    "publisher": "Eurostat",
+    "source_type": "official",
+    "status": "official_source",
+    "licence": {
+      "id": "EC-REUSE-2011-833",
+      "name": "European Commission reuse policy (Decision 2011/833/EU)",
+      "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+      "attribution": "Source: Eurostat (ef_lus_orchpome)",
+      "commercial_use": true,
+      "attribution_required": true,
+      "share_alike": false,
+      "redistribution": true
+    },
+    "geography": {
+      "scheme": "NUTS",
+      "version": "2024",
+      "levels": [0, 2]
+    },
+    "geographic_coverage": ["Europe (NUTS 2024)"],
+    "temporal_frequency": "annual",
+    "quality": {
+      "score": 95,
+      "methodology_documented": true,
+      "source_documented": true,
+      "reproducible": true,
+      "peer_reviews": 0,
+      "community_votes": 0
+    },
+    "methodology": "Direct extract from Eurostat ef_lus_orchpome. The slice this dataset publishes is fixed by its filters; what varies inside it becomes the indicators, discovered from the source rather than chosen. Coverage follows the NUTS 2024 geography contract and upstream availability, not a fixed country list. Limited to less than 400 trees per hectare.",
+    "source": "Eurostat ef_lus_orchpome",
+    "source_url": "https://ec.europa.eu/eurostat/databrowser/view/ef_lus_orchpome/default/table",
+    "semantic_hints": {
+      "topics": ["agriculture"],
+      "example_questions": {
+        "en": ["Which regions have the oldest apple orchards?"],
+        "it": ["Quali regioni hanno più meleti?"]
+      },
+      "caveats": [
+        "Only the farms above the survey threshold, a minimum size in land or in animals: seven countries, Italy, Poland and Spain among them, have no figures on all their farms.",
+        "One year only, 2023, so there is no change over time to read.",
+        "The survey of orchards reaches fewer farms than «Crops on farms», so its hectares are lower than the pome fruits there: 7,510 against 8,600 in Austria, 3,430 against 7,900 in Lithuania.",
+        "No figures for Cyprus, Estonia, Finland, Ireland, Luxembourg, Malta, Switzerland, Norway and the United Kingdom.",
+        "A farm can have trees of several ages and densities: the farms of each class add up to more than the total.",
+        "Eurostat keeps some figures confidential, so the parts may not add up to the whole."
+      ]
+    },
+    "created_at": "2026-12-26",
+    "dataset_code": "ef_lus_orchpome",
+    "filters": {
+      "freq": "A",
+      "statinfo": "ABVTH",
+      "age": "TOTAL",
+      "density": "LT400",
+      "unit": "HLD"
+    },
+    "period_start": "2015",
+    "period_end": "latest",
+    "indicator_dimension": "crops",
+    "coordinates": {
+      "age": {
+        "code": "TOTAL",
+        "label": "Total",
+        "total": true,
+        "scope": "macro"
+      },
+      "density": {
+        "code": "LT400",
+        "label": "Less than 400 trees per hectare",
+        "total": false,
+        "scope": "micro"
+      }
+    },
+    "variant": {
+      "dimension": "unit",
+      "code": "HLD",
+      "label": "Holding",
+      "unit": "Holding"
+    },
+    "indicators": [
+      {
+        "id": "f1110-1120",
+        "name": "Apples and pears",
+        "description": "Apple and pear trees — Apples and pears (F1110_1120).",
+        "unit": "Holding",
+        "statistic": "annual_value",
+        "definition": {
+          "age": "TOTAL",
+          "density": "LT400",
+          "crops": "F1110_1120"
+        },
+        "code": "F1110_1120",
+        "short_name": "Apple and pear trees"
+      },
+      {
+        "id": "f1110",
+        "name": "Apples",
+        "description": "Apple and pear trees — Apples (F1110).",
+        "unit": "Holding",
+        "statistic": "annual_value",
+        "definition": {
+          "age": "TOTAL",
+          "density": "LT400",
+          "crops": "F1110"
+        },
+        "aliases": {
+          "en": ["apple orchards"],
+          "it": ["meleti", "alberi di mele"]
+        },
+        "code": "F1110",
+        "primary": true,
+        "parent": "f1110-1120",
+        "short_name": "Apple trees"
+      },
+      {
+        "id": "f1120",
+        "name": "Pears",
+        "description": "Apple and pear trees — Pears (F1120).",
+        "unit": "Holding",
+        "statistic": "annual_value",
+        "definition": {
+          "age": "TOTAL",
+          "density": "LT400",
+          "crops": "F1120"
+        },
+        "aliases": {
+          "en": ["pear orchards"],
+          "it": ["pereti", "alberi di pere"]
+        },
+        "code": "F1120",
+        "primary": true,
+        "parent": "f1110-1120",
+        "short_name": "Pear trees"
+      }
+    ],
+    "headline": "f1110",
+    "headline_note": "Opens on apples, more than three quarters of the hectares; apples and pears together are the root of the tree.",
+    "dimension_labels": {
+      "age": "Age of the trees",
+      "density": "Trees per hectare"
+    },
+    "opening_variant": "HA"
+  },
+  {
+    "id": "eurostat-ef-lus-orchpome-total-400-1599",
+    "title": "Apple and pear trees · From 400 to 1 599 trees per hectare",
+    "description": "Hectares and farms with apple and pear orchards in each European region, by age and planting density. Limited to from 400 to 1 599 trees per hectare.",
+    "subject": "Main farm land use",
+    "breakdown": "age and density of orchards",
+    "category": "Agriculture",
+    "publisher": "Eurostat",
+    "source_type": "official",
+    "status": "official_source",
+    "licence": {
+      "id": "EC-REUSE-2011-833",
+      "name": "European Commission reuse policy (Decision 2011/833/EU)",
+      "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+      "attribution": "Source: Eurostat (ef_lus_orchpome)",
+      "commercial_use": true,
+      "attribution_required": true,
+      "share_alike": false,
+      "redistribution": true
+    },
+    "geography": {
+      "scheme": "NUTS",
+      "version": "2024",
+      "levels": [0, 2]
+    },
+    "geographic_coverage": ["Europe (NUTS 2024)"],
+    "temporal_frequency": "annual",
+    "quality": {
+      "score": 95,
+      "methodology_documented": true,
+      "source_documented": true,
+      "reproducible": true,
+      "peer_reviews": 0,
+      "community_votes": 0
+    },
+    "methodology": "Direct extract from Eurostat ef_lus_orchpome. The slice this dataset publishes is fixed by its filters; what varies inside it becomes the indicators, discovered from the source rather than chosen. Coverage follows the NUTS 2024 geography contract and upstream availability, not a fixed country list. Limited to from 400 to 1 599 trees per hectare.",
+    "source": "Eurostat ef_lus_orchpome",
+    "source_url": "https://ec.europa.eu/eurostat/databrowser/view/ef_lus_orchpome/default/table",
+    "semantic_hints": {
+      "topics": ["agriculture"],
+      "example_questions": {
+        "en": ["Which regions have the oldest apple orchards?"],
+        "it": ["Quali regioni hanno più meleti?"]
+      },
+      "caveats": [
+        "Only the farms above the survey threshold, a minimum size in land or in animals: seven countries, Italy, Poland and Spain among them, have no figures on all their farms.",
+        "One year only, 2023, so there is no change over time to read.",
+        "The survey of orchards reaches fewer farms than «Crops on farms», so its hectares are lower than the pome fruits there: 7,510 against 8,600 in Austria, 3,430 against 7,900 in Lithuania.",
+        "No figures for Cyprus, Estonia, Finland, Ireland, Luxembourg, Malta, Switzerland, Norway and the United Kingdom.",
+        "A farm can have trees of several ages and densities: the farms of each class add up to more than the total.",
+        "Eurostat keeps some figures confidential, so the parts may not add up to the whole."
+      ]
+    },
+    "created_at": "2026-12-26",
+    "dataset_code": "ef_lus_orchpome",
+    "filters": {
+      "freq": "A",
+      "statinfo": "ABVTH",
+      "age": "TOTAL",
+      "density": "400-1599",
+      "unit": "HA"
+    },
+    "period_start": "2015",
+    "period_end": "latest",
+    "indicator_dimension": "crops",
+    "coordinates": {
+      "age": {
+        "code": "TOTAL",
+        "label": "Total",
+        "total": true,
+        "scope": "macro"
+      },
+      "density": {
+        "code": "400-1599",
+        "label": "From 400 to 1 599 trees per hectare",
+        "total": false,
+        "scope": "micro"
+      }
+    },
+    "variant": {
+      "dimension": "unit",
+      "code": "HA",
+      "label": "Hectare",
+      "unit": "hectares"
+    },
+    "indicators": [
+      {
+        "id": "f1110-1120",
+        "name": "Apples and pears",
+        "description": "Apple and pear trees — Apples and pears (F1110_1120).",
+        "unit": "hectares",
+        "statistic": "annual_value",
+        "definition": {
+          "age": "TOTAL",
+          "density": "400-1599",
+          "crops": "F1110_1120"
+        },
+        "code": "F1110_1120",
+        "short_name": "Apple and pear trees"
+      },
+      {
+        "id": "f1110",
+        "name": "Apples",
+        "description": "Apple and pear trees — Apples (F1110).",
+        "unit": "hectares",
+        "statistic": "annual_value",
+        "definition": {
+          "age": "TOTAL",
+          "density": "400-1599",
+          "crops": "F1110"
+        },
+        "aliases": {
+          "en": ["apple orchards"],
+          "it": ["meleti", "alberi di mele"]
+        },
+        "code": "F1110",
+        "primary": true,
+        "parent": "f1110-1120",
+        "short_name": "Apple trees"
+      },
+      {
+        "id": "f1120",
+        "name": "Pears",
+        "description": "Apple and pear trees — Pears (F1120).",
+        "unit": "hectares",
+        "statistic": "annual_value",
+        "definition": {
+          "age": "TOTAL",
+          "density": "400-1599",
+          "crops": "F1120"
+        },
+        "aliases": {
+          "en": ["pear orchards"],
+          "it": ["pereti", "alberi di pere"]
+        },
+        "code": "F1120",
+        "primary": true,
+        "parent": "f1110-1120",
+        "short_name": "Pear trees"
+      }
+    ],
+    "headline": "f1110",
+    "headline_note": "Opens on apples, more than three quarters of the hectares; apples and pears together are the root of the tree.",
+    "dimension_labels": {
+      "age": "Age of the trees",
+      "density": "Trees per hectare"
+    },
+    "opening_variant": "HA"
+  },
+  {
+    "id": "eurostat-ef-lus-orchpome-total-400-1599-hld",
+    "title": "Apple and pear trees · From 400 to 1 599 trees per hectare · Holding",
+    "description": "Hectares and farms with apple and pear orchards in each European region, by age and planting density. Limited to from 400 to 1 599 trees per hectare.",
+    "subject": "Main farm land use",
+    "breakdown": "age and density of orchards",
+    "category": "Agriculture",
+    "publisher": "Eurostat",
+    "source_type": "official",
+    "status": "official_source",
+    "licence": {
+      "id": "EC-REUSE-2011-833",
+      "name": "European Commission reuse policy (Decision 2011/833/EU)",
+      "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+      "attribution": "Source: Eurostat (ef_lus_orchpome)",
+      "commercial_use": true,
+      "attribution_required": true,
+      "share_alike": false,
+      "redistribution": true
+    },
+    "geography": {
+      "scheme": "NUTS",
+      "version": "2024",
+      "levels": [0, 2]
+    },
+    "geographic_coverage": ["Europe (NUTS 2024)"],
+    "temporal_frequency": "annual",
+    "quality": {
+      "score": 95,
+      "methodology_documented": true,
+      "source_documented": true,
+      "reproducible": true,
+      "peer_reviews": 0,
+      "community_votes": 0
+    },
+    "methodology": "Direct extract from Eurostat ef_lus_orchpome. The slice this dataset publishes is fixed by its filters; what varies inside it becomes the indicators, discovered from the source rather than chosen. Coverage follows the NUTS 2024 geography contract and upstream availability, not a fixed country list. Limited to from 400 to 1 599 trees per hectare.",
+    "source": "Eurostat ef_lus_orchpome",
+    "source_url": "https://ec.europa.eu/eurostat/databrowser/view/ef_lus_orchpome/default/table",
+    "semantic_hints": {
+      "topics": ["agriculture"],
+      "example_questions": {
+        "en": ["Which regions have the oldest apple orchards?"],
+        "it": ["Quali regioni hanno più meleti?"]
+      },
+      "caveats": [
+        "Only the farms above the survey threshold, a minimum size in land or in animals: seven countries, Italy, Poland and Spain among them, have no figures on all their farms.",
+        "One year only, 2023, so there is no change over time to read.",
+        "The survey of orchards reaches fewer farms than «Crops on farms», so its hectares are lower than the pome fruits there: 7,510 against 8,600 in Austria, 3,430 against 7,900 in Lithuania.",
+        "No figures for Cyprus, Estonia, Finland, Ireland, Luxembourg, Malta, Switzerland, Norway and the United Kingdom.",
+        "A farm can have trees of several ages and densities: the farms of each class add up to more than the total.",
+        "Eurostat keeps some figures confidential, so the parts may not add up to the whole."
+      ]
+    },
+    "created_at": "2026-12-26",
+    "dataset_code": "ef_lus_orchpome",
+    "filters": {
+      "freq": "A",
+      "statinfo": "ABVTH",
+      "age": "TOTAL",
+      "density": "400-1599",
+      "unit": "HLD"
+    },
+    "period_start": "2015",
+    "period_end": "latest",
+    "indicator_dimension": "crops",
+    "coordinates": {
+      "age": {
+        "code": "TOTAL",
+        "label": "Total",
+        "total": true,
+        "scope": "macro"
+      },
+      "density": {
+        "code": "400-1599",
+        "label": "From 400 to 1 599 trees per hectare",
+        "total": false,
+        "scope": "micro"
+      }
+    },
+    "variant": {
+      "dimension": "unit",
+      "code": "HLD",
+      "label": "Holding",
+      "unit": "Holding"
+    },
+    "indicators": [
+      {
+        "id": "f1110-1120",
+        "name": "Apples and pears",
+        "description": "Apple and pear trees — Apples and pears (F1110_1120).",
+        "unit": "Holding",
+        "statistic": "annual_value",
+        "definition": {
+          "age": "TOTAL",
+          "density": "400-1599",
+          "crops": "F1110_1120"
+        },
+        "code": "F1110_1120",
+        "short_name": "Apple and pear trees"
+      },
+      {
+        "id": "f1110",
+        "name": "Apples",
+        "description": "Apple and pear trees — Apples (F1110).",
+        "unit": "Holding",
+        "statistic": "annual_value",
+        "definition": {
+          "age": "TOTAL",
+          "density": "400-1599",
+          "crops": "F1110"
+        },
+        "aliases": {
+          "en": ["apple orchards"],
+          "it": ["meleti", "alberi di mele"]
+        },
+        "code": "F1110",
+        "primary": true,
+        "parent": "f1110-1120",
+        "short_name": "Apple trees"
+      },
+      {
+        "id": "f1120",
+        "name": "Pears",
+        "description": "Apple and pear trees — Pears (F1120).",
+        "unit": "Holding",
+        "statistic": "annual_value",
+        "definition": {
+          "age": "TOTAL",
+          "density": "400-1599",
+          "crops": "F1120"
+        },
+        "aliases": {
+          "en": ["pear orchards"],
+          "it": ["pereti", "alberi di pere"]
+        },
+        "code": "F1120",
+        "primary": true,
+        "parent": "f1110-1120",
+        "short_name": "Pear trees"
+      }
+    ],
+    "headline": "f1110",
+    "headline_note": "Opens on apples, more than three quarters of the hectares; apples and pears together are the root of the tree.",
+    "dimension_labels": {
+      "age": "Age of the trees",
+      "density": "Trees per hectare"
+    },
+    "opening_variant": "HA"
+  },
+  {
+    "id": "eurostat-ef-lus-orchpome-total-1600-3199",
+    "title": "Apple and pear trees · From 1 600 to 3 199 trees per hectare",
+    "description": "Hectares and farms with apple and pear orchards in each European region, by age and planting density. Limited to from 1 600 to 3 199 trees per hectare.",
+    "subject": "Main farm land use",
+    "breakdown": "age and density of orchards",
+    "category": "Agriculture",
+    "publisher": "Eurostat",
+    "source_type": "official",
+    "status": "official_source",
+    "licence": {
+      "id": "EC-REUSE-2011-833",
+      "name": "European Commission reuse policy (Decision 2011/833/EU)",
+      "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+      "attribution": "Source: Eurostat (ef_lus_orchpome)",
+      "commercial_use": true,
+      "attribution_required": true,
+      "share_alike": false,
+      "redistribution": true
+    },
+    "geography": {
+      "scheme": "NUTS",
+      "version": "2024",
+      "levels": [0, 2]
+    },
+    "geographic_coverage": ["Europe (NUTS 2024)"],
+    "temporal_frequency": "annual",
+    "quality": {
+      "score": 95,
+      "methodology_documented": true,
+      "source_documented": true,
+      "reproducible": true,
+      "peer_reviews": 0,
+      "community_votes": 0
+    },
+    "methodology": "Direct extract from Eurostat ef_lus_orchpome. The slice this dataset publishes is fixed by its filters; what varies inside it becomes the indicators, discovered from the source rather than chosen. Coverage follows the NUTS 2024 geography contract and upstream availability, not a fixed country list. Limited to from 1 600 to 3 199 trees per hectare.",
+    "source": "Eurostat ef_lus_orchpome",
+    "source_url": "https://ec.europa.eu/eurostat/databrowser/view/ef_lus_orchpome/default/table",
+    "semantic_hints": {
+      "topics": ["agriculture"],
+      "example_questions": {
+        "en": ["Which regions have the oldest apple orchards?"],
+        "it": ["Quali regioni hanno più meleti?"]
+      },
+      "caveats": [
+        "Only the farms above the survey threshold, a minimum size in land or in animals: seven countries, Italy, Poland and Spain among them, have no figures on all their farms.",
+        "One year only, 2023, so there is no change over time to read.",
+        "The survey of orchards reaches fewer farms than «Crops on farms», so its hectares are lower than the pome fruits there: 7,510 against 8,600 in Austria, 3,430 against 7,900 in Lithuania.",
+        "No figures for Cyprus, Estonia, Finland, Ireland, Luxembourg, Malta, Switzerland, Norway and the United Kingdom.",
+        "A farm can have trees of several ages and densities: the farms of each class add up to more than the total.",
+        "Eurostat keeps some figures confidential, so the parts may not add up to the whole."
+      ]
+    },
+    "created_at": "2026-12-26",
+    "dataset_code": "ef_lus_orchpome",
+    "filters": {
+      "freq": "A",
+      "statinfo": "ABVTH",
+      "age": "TOTAL",
+      "density": "1600-3199",
+      "unit": "HA"
+    },
+    "period_start": "2015",
+    "period_end": "latest",
+    "indicator_dimension": "crops",
+    "coordinates": {
+      "age": {
+        "code": "TOTAL",
+        "label": "Total",
+        "total": true,
+        "scope": "macro"
+      },
+      "density": {
+        "code": "1600-3199",
+        "label": "From 1 600 to 3 199 trees per hectare",
+        "total": false,
+        "scope": "micro"
+      }
+    },
+    "variant": {
+      "dimension": "unit",
+      "code": "HA",
+      "label": "Hectare",
+      "unit": "hectares"
+    },
+    "indicators": [
+      {
+        "id": "f1110-1120",
+        "name": "Apples and pears",
+        "description": "Apple and pear trees — Apples and pears (F1110_1120).",
+        "unit": "hectares",
+        "statistic": "annual_value",
+        "definition": {
+          "age": "TOTAL",
+          "density": "1600-3199",
+          "crops": "F1110_1120"
+        },
+        "code": "F1110_1120",
+        "short_name": "Apple and pear trees"
+      },
+      {
+        "id": "f1110",
+        "name": "Apples",
+        "description": "Apple and pear trees — Apples (F1110).",
+        "unit": "hectares",
+        "statistic": "annual_value",
+        "definition": {
+          "age": "TOTAL",
+          "density": "1600-3199",
+          "crops": "F1110"
+        },
+        "aliases": {
+          "en": ["apple orchards"],
+          "it": ["meleti", "alberi di mele"]
+        },
+        "code": "F1110",
+        "primary": true,
+        "parent": "f1110-1120",
+        "short_name": "Apple trees"
+      },
+      {
+        "id": "f1120",
+        "name": "Pears",
+        "description": "Apple and pear trees — Pears (F1120).",
+        "unit": "hectares",
+        "statistic": "annual_value",
+        "definition": {
+          "age": "TOTAL",
+          "density": "1600-3199",
+          "crops": "F1120"
+        },
+        "aliases": {
+          "en": ["pear orchards"],
+          "it": ["pereti", "alberi di pere"]
+        },
+        "code": "F1120",
+        "primary": true,
+        "parent": "f1110-1120",
+        "short_name": "Pear trees"
+      }
+    ],
+    "headline": "f1110",
+    "headline_note": "Opens on apples, more than three quarters of the hectares; apples and pears together are the root of the tree.",
+    "dimension_labels": {
+      "age": "Age of the trees",
+      "density": "Trees per hectare"
+    },
+    "opening_variant": "HA"
+  },
+  {
+    "id": "eurostat-ef-lus-orchpome-total-1600-3199-hld",
+    "title": "Apple and pear trees · From 1 600 to 3 199 trees per hectare · Holding",
+    "description": "Hectares and farms with apple and pear orchards in each European region, by age and planting density. Limited to from 1 600 to 3 199 trees per hectare.",
+    "subject": "Main farm land use",
+    "breakdown": "age and density of orchards",
+    "category": "Agriculture",
+    "publisher": "Eurostat",
+    "source_type": "official",
+    "status": "official_source",
+    "licence": {
+      "id": "EC-REUSE-2011-833",
+      "name": "European Commission reuse policy (Decision 2011/833/EU)",
+      "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+      "attribution": "Source: Eurostat (ef_lus_orchpome)",
+      "commercial_use": true,
+      "attribution_required": true,
+      "share_alike": false,
+      "redistribution": true
+    },
+    "geography": {
+      "scheme": "NUTS",
+      "version": "2024",
+      "levels": [0, 2]
+    },
+    "geographic_coverage": ["Europe (NUTS 2024)"],
+    "temporal_frequency": "annual",
+    "quality": {
+      "score": 95,
+      "methodology_documented": true,
+      "source_documented": true,
+      "reproducible": true,
+      "peer_reviews": 0,
+      "community_votes": 0
+    },
+    "methodology": "Direct extract from Eurostat ef_lus_orchpome. The slice this dataset publishes is fixed by its filters; what varies inside it becomes the indicators, discovered from the source rather than chosen. Coverage follows the NUTS 2024 geography contract and upstream availability, not a fixed country list. Limited to from 1 600 to 3 199 trees per hectare.",
+    "source": "Eurostat ef_lus_orchpome",
+    "source_url": "https://ec.europa.eu/eurostat/databrowser/view/ef_lus_orchpome/default/table",
+    "semantic_hints": {
+      "topics": ["agriculture"],
+      "example_questions": {
+        "en": ["Which regions have the oldest apple orchards?"],
+        "it": ["Quali regioni hanno più meleti?"]
+      },
+      "caveats": [
+        "Only the farms above the survey threshold, a minimum size in land or in animals: seven countries, Italy, Poland and Spain among them, have no figures on all their farms.",
+        "One year only, 2023, so there is no change over time to read.",
+        "The survey of orchards reaches fewer farms than «Crops on farms», so its hectares are lower than the pome fruits there: 7,510 against 8,600 in Austria, 3,430 against 7,900 in Lithuania.",
+        "No figures for Cyprus, Estonia, Finland, Ireland, Luxembourg, Malta, Switzerland, Norway and the United Kingdom.",
+        "A farm can have trees of several ages and densities: the farms of each class add up to more than the total.",
+        "Eurostat keeps some figures confidential, so the parts may not add up to the whole."
+      ]
+    },
+    "created_at": "2026-12-26",
+    "dataset_code": "ef_lus_orchpome",
+    "filters": {
+      "freq": "A",
+      "statinfo": "ABVTH",
+      "age": "TOTAL",
+      "density": "1600-3199",
+      "unit": "HLD"
+    },
+    "period_start": "2015",
+    "period_end": "latest",
+    "indicator_dimension": "crops",
+    "coordinates": {
+      "age": {
+        "code": "TOTAL",
+        "label": "Total",
+        "total": true,
+        "scope": "macro"
+      },
+      "density": {
+        "code": "1600-3199",
+        "label": "From 1 600 to 3 199 trees per hectare",
+        "total": false,
+        "scope": "micro"
+      }
+    },
+    "variant": {
+      "dimension": "unit",
+      "code": "HLD",
+      "label": "Holding",
+      "unit": "Holding"
+    },
+    "indicators": [
+      {
+        "id": "f1110-1120",
+        "name": "Apples and pears",
+        "description": "Apple and pear trees — Apples and pears (F1110_1120).",
+        "unit": "Holding",
+        "statistic": "annual_value",
+        "definition": {
+          "age": "TOTAL",
+          "density": "1600-3199",
+          "crops": "F1110_1120"
+        },
+        "code": "F1110_1120",
+        "short_name": "Apple and pear trees"
+      },
+      {
+        "id": "f1110",
+        "name": "Apples",
+        "description": "Apple and pear trees — Apples (F1110).",
+        "unit": "Holding",
+        "statistic": "annual_value",
+        "definition": {
+          "age": "TOTAL",
+          "density": "1600-3199",
+          "crops": "F1110"
+        },
+        "aliases": {
+          "en": ["apple orchards"],
+          "it": ["meleti", "alberi di mele"]
+        },
+        "code": "F1110",
+        "primary": true,
+        "parent": "f1110-1120",
+        "short_name": "Apple trees"
+      },
+      {
+        "id": "f1120",
+        "name": "Pears",
+        "description": "Apple and pear trees — Pears (F1120).",
+        "unit": "Holding",
+        "statistic": "annual_value",
+        "definition": {
+          "age": "TOTAL",
+          "density": "1600-3199",
+          "crops": "F1120"
+        },
+        "aliases": {
+          "en": ["pear orchards"],
+          "it": ["pereti", "alberi di pere"]
+        },
+        "code": "F1120",
+        "primary": true,
+        "parent": "f1110-1120",
+        "short_name": "Pear trees"
+      }
+    ],
+    "headline": "f1110",
+    "headline_note": "Opens on apples, more than three quarters of the hectares; apples and pears together are the root of the tree.",
+    "dimension_labels": {
+      "age": "Age of the trees",
+      "density": "Trees per hectare"
+    },
+    "opening_variant": "HA"
+  },
+  {
+    "id": "eurostat-ef-lus-orchpome-total-ge3200",
+    "title": "Apple and pear trees · 3 200 trees per hectare or over",
+    "description": "Hectares and farms with apple and pear orchards in each European region, by age and planting density. Limited to 3 200 trees per hectare or over.",
+    "subject": "Main farm land use",
+    "breakdown": "age and density of orchards",
+    "category": "Agriculture",
+    "publisher": "Eurostat",
+    "source_type": "official",
+    "status": "official_source",
+    "licence": {
+      "id": "EC-REUSE-2011-833",
+      "name": "European Commission reuse policy (Decision 2011/833/EU)",
+      "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+      "attribution": "Source: Eurostat (ef_lus_orchpome)",
+      "commercial_use": true,
+      "attribution_required": true,
+      "share_alike": false,
+      "redistribution": true
+    },
+    "geography": {
+      "scheme": "NUTS",
+      "version": "2024",
+      "levels": [0, 2]
+    },
+    "geographic_coverage": ["Europe (NUTS 2024)"],
+    "temporal_frequency": "annual",
+    "quality": {
+      "score": 95,
+      "methodology_documented": true,
+      "source_documented": true,
+      "reproducible": true,
+      "peer_reviews": 0,
+      "community_votes": 0
+    },
+    "methodology": "Direct extract from Eurostat ef_lus_orchpome. The slice this dataset publishes is fixed by its filters; what varies inside it becomes the indicators, discovered from the source rather than chosen. Coverage follows the NUTS 2024 geography contract and upstream availability, not a fixed country list. Limited to 3 200 trees per hectare or over.",
+    "source": "Eurostat ef_lus_orchpome",
+    "source_url": "https://ec.europa.eu/eurostat/databrowser/view/ef_lus_orchpome/default/table",
+    "semantic_hints": {
+      "topics": ["agriculture"],
+      "example_questions": {
+        "en": ["Which regions have the oldest apple orchards?"],
+        "it": ["Quali regioni hanno più meleti?"]
+      },
+      "caveats": [
+        "Only the farms above the survey threshold, a minimum size in land or in animals: seven countries, Italy, Poland and Spain among them, have no figures on all their farms.",
+        "One year only, 2023, so there is no change over time to read.",
+        "The survey of orchards reaches fewer farms than «Crops on farms», so its hectares are lower than the pome fruits there: 7,510 against 8,600 in Austria, 3,430 against 7,900 in Lithuania.",
+        "No figures for Cyprus, Estonia, Finland, Ireland, Luxembourg, Malta, Switzerland, Norway and the United Kingdom.",
+        "A farm can have trees of several ages and densities: the farms of each class add up to more than the total.",
+        "Eurostat keeps some figures confidential, so the parts may not add up to the whole."
+      ]
+    },
+    "created_at": "2026-12-26",
+    "dataset_code": "ef_lus_orchpome",
+    "filters": {
+      "freq": "A",
+      "statinfo": "ABVTH",
+      "age": "TOTAL",
+      "density": "GE3200",
+      "unit": "HA"
+    },
+    "period_start": "2015",
+    "period_end": "latest",
+    "indicator_dimension": "crops",
+    "coordinates": {
+      "age": {
+        "code": "TOTAL",
+        "label": "Total",
+        "total": true,
+        "scope": "macro"
+      },
+      "density": {
+        "code": "GE3200",
+        "label": "3 200 trees per hectare or over",
+        "total": false,
+        "scope": "micro"
+      }
+    },
+    "variant": {
+      "dimension": "unit",
+      "code": "HA",
+      "label": "Hectare",
+      "unit": "hectares"
+    },
+    "indicators": [
+      {
+        "id": "f1110-1120",
+        "name": "Apples and pears",
+        "description": "Apple and pear trees — Apples and pears (F1110_1120).",
+        "unit": "hectares",
+        "statistic": "annual_value",
+        "definition": {
+          "age": "TOTAL",
+          "density": "GE3200",
+          "crops": "F1110_1120"
+        },
+        "code": "F1110_1120",
+        "short_name": "Apple and pear trees"
+      },
+      {
+        "id": "f1110",
+        "name": "Apples",
+        "description": "Apple and pear trees — Apples (F1110).",
+        "unit": "hectares",
+        "statistic": "annual_value",
+        "definition": {
+          "age": "TOTAL",
+          "density": "GE3200",
+          "crops": "F1110"
+        },
+        "aliases": {
+          "en": ["apple orchards"],
+          "it": ["meleti", "alberi di mele"]
+        },
+        "code": "F1110",
+        "primary": true,
+        "parent": "f1110-1120",
+        "short_name": "Apple trees"
+      },
+      {
+        "id": "f1120",
+        "name": "Pears",
+        "description": "Apple and pear trees — Pears (F1120).",
+        "unit": "hectares",
+        "statistic": "annual_value",
+        "definition": {
+          "age": "TOTAL",
+          "density": "GE3200",
+          "crops": "F1120"
+        },
+        "aliases": {
+          "en": ["pear orchards"],
+          "it": ["pereti", "alberi di pere"]
+        },
+        "code": "F1120",
+        "primary": true,
+        "parent": "f1110-1120",
+        "short_name": "Pear trees"
+      }
+    ],
+    "headline": "f1110",
+    "headline_note": "Opens on apples, more than three quarters of the hectares; apples and pears together are the root of the tree.",
+    "dimension_labels": {
+      "age": "Age of the trees",
+      "density": "Trees per hectare"
+    },
+    "opening_variant": "HA"
+  },
+  {
+    "id": "eurostat-ef-lus-orchpome-total-ge3200-hld",
+    "title": "Apple and pear trees · 3 200 trees per hectare or over · Holding",
+    "description": "Hectares and farms with apple and pear orchards in each European region, by age and planting density. Limited to 3 200 trees per hectare or over.",
+    "subject": "Main farm land use",
+    "breakdown": "age and density of orchards",
+    "category": "Agriculture",
+    "publisher": "Eurostat",
+    "source_type": "official",
+    "status": "official_source",
+    "licence": {
+      "id": "EC-REUSE-2011-833",
+      "name": "European Commission reuse policy (Decision 2011/833/EU)",
+      "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+      "attribution": "Source: Eurostat (ef_lus_orchpome)",
+      "commercial_use": true,
+      "attribution_required": true,
+      "share_alike": false,
+      "redistribution": true
+    },
+    "geography": {
+      "scheme": "NUTS",
+      "version": "2024",
+      "levels": [0, 2]
+    },
+    "geographic_coverage": ["Europe (NUTS 2024)"],
+    "temporal_frequency": "annual",
+    "quality": {
+      "score": 95,
+      "methodology_documented": true,
+      "source_documented": true,
+      "reproducible": true,
+      "peer_reviews": 0,
+      "community_votes": 0
+    },
+    "methodology": "Direct extract from Eurostat ef_lus_orchpome. The slice this dataset publishes is fixed by its filters; what varies inside it becomes the indicators, discovered from the source rather than chosen. Coverage follows the NUTS 2024 geography contract and upstream availability, not a fixed country list. Limited to 3 200 trees per hectare or over.",
+    "source": "Eurostat ef_lus_orchpome",
+    "source_url": "https://ec.europa.eu/eurostat/databrowser/view/ef_lus_orchpome/default/table",
+    "semantic_hints": {
+      "topics": ["agriculture"],
+      "example_questions": {
+        "en": ["Which regions have the oldest apple orchards?"],
+        "it": ["Quali regioni hanno più meleti?"]
+      },
+      "caveats": [
+        "Only the farms above the survey threshold, a minimum size in land or in animals: seven countries, Italy, Poland and Spain among them, have no figures on all their farms.",
+        "One year only, 2023, so there is no change over time to read.",
+        "The survey of orchards reaches fewer farms than «Crops on farms», so its hectares are lower than the pome fruits there: 7,510 against 8,600 in Austria, 3,430 against 7,900 in Lithuania.",
+        "No figures for Cyprus, Estonia, Finland, Ireland, Luxembourg, Malta, Switzerland, Norway and the United Kingdom.",
+        "A farm can have trees of several ages and densities: the farms of each class add up to more than the total.",
+        "Eurostat keeps some figures confidential, so the parts may not add up to the whole."
+      ]
+    },
+    "created_at": "2026-12-26",
+    "dataset_code": "ef_lus_orchpome",
+    "filters": {
+      "freq": "A",
+      "statinfo": "ABVTH",
+      "age": "TOTAL",
+      "density": "GE3200",
+      "unit": "HLD"
+    },
+    "period_start": "2015",
+    "period_end": "latest",
+    "indicator_dimension": "crops",
+    "coordinates": {
+      "age": {
+        "code": "TOTAL",
+        "label": "Total",
+        "total": true,
+        "scope": "macro"
+      },
+      "density": {
+        "code": "GE3200",
+        "label": "3 200 trees per hectare or over",
+        "total": false,
+        "scope": "micro"
+      }
+    },
+    "variant": {
+      "dimension": "unit",
+      "code": "HLD",
+      "label": "Holding",
+      "unit": "Holding"
+    },
+    "indicators": [
+      {
+        "id": "f1110-1120",
+        "name": "Apples and pears",
+        "description": "Apple and pear trees — Apples and pears (F1110_1120).",
+        "unit": "Holding",
+        "statistic": "annual_value",
+        "definition": {
+          "age": "TOTAL",
+          "density": "GE3200",
+          "crops": "F1110_1120"
+        },
+        "code": "F1110_1120",
+        "short_name": "Apple and pear trees"
+      },
+      {
+        "id": "f1110",
+        "name": "Apples",
+        "description": "Apple and pear trees — Apples (F1110).",
+        "unit": "Holding",
+        "statistic": "annual_value",
+        "definition": {
+          "age": "TOTAL",
+          "density": "GE3200",
+          "crops": "F1110"
+        },
+        "aliases": {
+          "en": ["apple orchards"],
+          "it": ["meleti", "alberi di mele"]
+        },
+        "code": "F1110",
+        "primary": true,
+        "parent": "f1110-1120",
+        "short_name": "Apple trees"
+      },
+      {
+        "id": "f1120",
+        "name": "Pears",
+        "description": "Apple and pear trees — Pears (F1120).",
+        "unit": "Holding",
+        "statistic": "annual_value",
+        "definition": {
+          "age": "TOTAL",
+          "density": "GE3200",
+          "crops": "F1120"
+        },
+        "aliases": {
+          "en": ["pear orchards"],
+          "it": ["pereti", "alberi di pere"]
+        },
+        "code": "F1120",
+        "primary": true,
+        "parent": "f1110-1120",
+        "short_name": "Pear trees"
+      }
+    ],
+    "headline": "f1110",
+    "headline_note": "Opens on apples, more than three quarters of the hectares; apples and pears together are the root of the tree.",
+    "dimension_labels": {
+      "age": "Age of the trees",
+      "density": "Trees per hectare"
+    },
+    "opening_variant": "HA"
+  },
+  {
+    "id": "eurostat-ef-lus-orchpome-y-lt5-total",
+    "title": "Apple and pear trees · Less than 5 years",
+    "description": "Hectares and farms with apple and pear orchards in each European region, by age and planting density. Limited to less than 5 years.",
+    "subject": "Main farm land use",
+    "breakdown": "age and density of orchards",
+    "category": "Agriculture",
+    "publisher": "Eurostat",
+    "source_type": "official",
+    "status": "official_source",
+    "licence": {
+      "id": "EC-REUSE-2011-833",
+      "name": "European Commission reuse policy (Decision 2011/833/EU)",
+      "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+      "attribution": "Source: Eurostat (ef_lus_orchpome)",
+      "commercial_use": true,
+      "attribution_required": true,
+      "share_alike": false,
+      "redistribution": true
+    },
+    "geography": {
+      "scheme": "NUTS",
+      "version": "2024",
+      "levels": [0, 2]
+    },
+    "geographic_coverage": ["Europe (NUTS 2024)"],
+    "temporal_frequency": "annual",
+    "quality": {
+      "score": 95,
+      "methodology_documented": true,
+      "source_documented": true,
+      "reproducible": true,
+      "peer_reviews": 0,
+      "community_votes": 0
+    },
+    "methodology": "Direct extract from Eurostat ef_lus_orchpome. The slice this dataset publishes is fixed by its filters; what varies inside it becomes the indicators, discovered from the source rather than chosen. Coverage follows the NUTS 2024 geography contract and upstream availability, not a fixed country list. Limited to less than 5 years.",
+    "source": "Eurostat ef_lus_orchpome",
+    "source_url": "https://ec.europa.eu/eurostat/databrowser/view/ef_lus_orchpome/default/table",
+    "semantic_hints": {
+      "topics": ["agriculture"],
+      "example_questions": {
+        "en": ["Which regions have the oldest apple orchards?"],
+        "it": ["Quali regioni hanno più meleti?"]
+      },
+      "caveats": [
+        "Only the farms above the survey threshold, a minimum size in land or in animals: seven countries, Italy, Poland and Spain among them, have no figures on all their farms.",
+        "One year only, 2023, so there is no change over time to read.",
+        "The survey of orchards reaches fewer farms than «Crops on farms», so its hectares are lower than the pome fruits there: 7,510 against 8,600 in Austria, 3,430 against 7,900 in Lithuania.",
+        "No figures for Cyprus, Estonia, Finland, Ireland, Luxembourg, Malta, Switzerland, Norway and the United Kingdom.",
+        "A farm can have trees of several ages and densities: the farms of each class add up to more than the total.",
+        "Eurostat keeps some figures confidential, so the parts may not add up to the whole."
+      ]
+    },
+    "created_at": "2026-12-26",
+    "dataset_code": "ef_lus_orchpome",
+    "filters": {
+      "freq": "A",
+      "statinfo": "ABVTH",
+      "age": "Y_LT5",
+      "density": "TOTAL",
+      "unit": "HA"
+    },
+    "period_start": "2015",
+    "period_end": "latest",
+    "indicator_dimension": "crops",
+    "coordinates": {
+      "age": {
+        "code": "Y_LT5",
+        "label": "Less than 5 years",
+        "total": false,
+        "scope": "macro"
+      },
+      "density": {
+        "code": "TOTAL",
+        "label": "Total",
+        "total": true,
+        "scope": "micro"
+      }
+    },
+    "variant": {
+      "dimension": "unit",
+      "code": "HA",
+      "label": "Hectare",
+      "unit": "hectares"
+    },
+    "indicators": [
+      {
+        "id": "f1110-1120",
+        "name": "Apples and pears",
+        "description": "Apple and pear trees — Apples and pears (F1110_1120).",
+        "unit": "hectares",
+        "statistic": "annual_value",
+        "definition": {
+          "age": "Y_LT5",
+          "density": "TOTAL",
+          "crops": "F1110_1120"
+        },
+        "code": "F1110_1120",
+        "short_name": "Apple and pear trees"
+      },
+      {
+        "id": "f1110",
+        "name": "Apples",
+        "description": "Apple and pear trees — Apples (F1110).",
+        "unit": "hectares",
+        "statistic": "annual_value",
+        "definition": {
+          "age": "Y_LT5",
+          "density": "TOTAL",
+          "crops": "F1110"
+        },
+        "aliases": {
+          "en": ["apple orchards"],
+          "it": ["meleti", "alberi di mele"]
+        },
+        "code": "F1110",
+        "primary": true,
+        "parent": "f1110-1120",
+        "short_name": "Apple trees"
+      },
+      {
+        "id": "f1120",
+        "name": "Pears",
+        "description": "Apple and pear trees — Pears (F1120).",
+        "unit": "hectares",
+        "statistic": "annual_value",
+        "definition": {
+          "age": "Y_LT5",
+          "density": "TOTAL",
+          "crops": "F1120"
+        },
+        "aliases": {
+          "en": ["pear orchards"],
+          "it": ["pereti", "alberi di pere"]
+        },
+        "code": "F1120",
+        "primary": true,
+        "parent": "f1110-1120",
+        "short_name": "Pear trees"
+      }
+    ],
+    "headline": "f1110",
+    "headline_note": "Opens on apples, more than three quarters of the hectares; apples and pears together are the root of the tree.",
+    "dimension_labels": {
+      "age": "Age of the trees",
+      "density": "Trees per hectare"
+    },
+    "opening_variant": "HA"
+  },
+  {
+    "id": "eurostat-ef-lus-orchpome-y-lt5-total-hld",
+    "title": "Apple and pear trees · Less than 5 years · Holding",
+    "description": "Hectares and farms with apple and pear orchards in each European region, by age and planting density. Limited to less than 5 years.",
+    "subject": "Main farm land use",
+    "breakdown": "age and density of orchards",
+    "category": "Agriculture",
+    "publisher": "Eurostat",
+    "source_type": "official",
+    "status": "official_source",
+    "licence": {
+      "id": "EC-REUSE-2011-833",
+      "name": "European Commission reuse policy (Decision 2011/833/EU)",
+      "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+      "attribution": "Source: Eurostat (ef_lus_orchpome)",
+      "commercial_use": true,
+      "attribution_required": true,
+      "share_alike": false,
+      "redistribution": true
+    },
+    "geography": {
+      "scheme": "NUTS",
+      "version": "2024",
+      "levels": [0, 2]
+    },
+    "geographic_coverage": ["Europe (NUTS 2024)"],
+    "temporal_frequency": "annual",
+    "quality": {
+      "score": 95,
+      "methodology_documented": true,
+      "source_documented": true,
+      "reproducible": true,
+      "peer_reviews": 0,
+      "community_votes": 0
+    },
+    "methodology": "Direct extract from Eurostat ef_lus_orchpome. The slice this dataset publishes is fixed by its filters; what varies inside it becomes the indicators, discovered from the source rather than chosen. Coverage follows the NUTS 2024 geography contract and upstream availability, not a fixed country list. Limited to less than 5 years.",
+    "source": "Eurostat ef_lus_orchpome",
+    "source_url": "https://ec.europa.eu/eurostat/databrowser/view/ef_lus_orchpome/default/table",
+    "semantic_hints": {
+      "topics": ["agriculture"],
+      "example_questions": {
+        "en": ["Which regions have the oldest apple orchards?"],
+        "it": ["Quali regioni hanno più meleti?"]
+      },
+      "caveats": [
+        "Only the farms above the survey threshold, a minimum size in land or in animals: seven countries, Italy, Poland and Spain among them, have no figures on all their farms.",
+        "One year only, 2023, so there is no change over time to read.",
+        "The survey of orchards reaches fewer farms than «Crops on farms», so its hectares are lower than the pome fruits there: 7,510 against 8,600 in Austria, 3,430 against 7,900 in Lithuania.",
+        "No figures for Cyprus, Estonia, Finland, Ireland, Luxembourg, Malta, Switzerland, Norway and the United Kingdom.",
+        "A farm can have trees of several ages and densities: the farms of each class add up to more than the total.",
+        "Eurostat keeps some figures confidential, so the parts may not add up to the whole."
+      ]
+    },
+    "created_at": "2026-12-26",
+    "dataset_code": "ef_lus_orchpome",
+    "filters": {
+      "freq": "A",
+      "statinfo": "ABVTH",
+      "age": "Y_LT5",
+      "density": "TOTAL",
+      "unit": "HLD"
+    },
+    "period_start": "2015",
+    "period_end": "latest",
+    "indicator_dimension": "crops",
+    "coordinates": {
+      "age": {
+        "code": "Y_LT5",
+        "label": "Less than 5 years",
+        "total": false,
+        "scope": "macro"
+      },
+      "density": {
+        "code": "TOTAL",
+        "label": "Total",
+        "total": true,
+        "scope": "micro"
+      }
+    },
+    "variant": {
+      "dimension": "unit",
+      "code": "HLD",
+      "label": "Holding",
+      "unit": "Holding"
+    },
+    "indicators": [
+      {
+        "id": "f1110-1120",
+        "name": "Apples and pears",
+        "description": "Apple and pear trees — Apples and pears (F1110_1120).",
+        "unit": "Holding",
+        "statistic": "annual_value",
+        "definition": {
+          "age": "Y_LT5",
+          "density": "TOTAL",
+          "crops": "F1110_1120"
+        },
+        "code": "F1110_1120",
+        "short_name": "Apple and pear trees"
+      },
+      {
+        "id": "f1110",
+        "name": "Apples",
+        "description": "Apple and pear trees — Apples (F1110).",
+        "unit": "Holding",
+        "statistic": "annual_value",
+        "definition": {
+          "age": "Y_LT5",
+          "density": "TOTAL",
+          "crops": "F1110"
+        },
+        "aliases": {
+          "en": ["apple orchards"],
+          "it": ["meleti", "alberi di mele"]
+        },
+        "code": "F1110",
+        "primary": true,
+        "parent": "f1110-1120",
+        "short_name": "Apple trees"
+      },
+      {
+        "id": "f1120",
+        "name": "Pears",
+        "description": "Apple and pear trees — Pears (F1120).",
+        "unit": "Holding",
+        "statistic": "annual_value",
+        "definition": {
+          "age": "Y_LT5",
+          "density": "TOTAL",
+          "crops": "F1120"
+        },
+        "aliases": {
+          "en": ["pear orchards"],
+          "it": ["pereti", "alberi di pere"]
+        },
+        "code": "F1120",
+        "primary": true,
+        "parent": "f1110-1120",
+        "short_name": "Pear trees"
+      }
+    ],
+    "headline": "f1110",
+    "headline_note": "Opens on apples, more than three quarters of the hectares; apples and pears together are the root of the tree.",
+    "dimension_labels": {
+      "age": "Age of the trees",
+      "density": "Trees per hectare"
+    },
+    "opening_variant": "HA"
+  },
+  {
+    "id": "eurostat-ef-lus-orchpome-y5-14-total",
+    "title": "Apple and pear trees · From 5 to 14 years",
+    "description": "Hectares and farms with apple and pear orchards in each European region, by age and planting density. Limited to from 5 to 14 years.",
+    "subject": "Main farm land use",
+    "breakdown": "age and density of orchards",
+    "category": "Agriculture",
+    "publisher": "Eurostat",
+    "source_type": "official",
+    "status": "official_source",
+    "licence": {
+      "id": "EC-REUSE-2011-833",
+      "name": "European Commission reuse policy (Decision 2011/833/EU)",
+      "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+      "attribution": "Source: Eurostat (ef_lus_orchpome)",
+      "commercial_use": true,
+      "attribution_required": true,
+      "share_alike": false,
+      "redistribution": true
+    },
+    "geography": {
+      "scheme": "NUTS",
+      "version": "2024",
+      "levels": [0, 2]
+    },
+    "geographic_coverage": ["Europe (NUTS 2024)"],
+    "temporal_frequency": "annual",
+    "quality": {
+      "score": 95,
+      "methodology_documented": true,
+      "source_documented": true,
+      "reproducible": true,
+      "peer_reviews": 0,
+      "community_votes": 0
+    },
+    "methodology": "Direct extract from Eurostat ef_lus_orchpome. The slice this dataset publishes is fixed by its filters; what varies inside it becomes the indicators, discovered from the source rather than chosen. Coverage follows the NUTS 2024 geography contract and upstream availability, not a fixed country list. Limited to from 5 to 14 years.",
+    "source": "Eurostat ef_lus_orchpome",
+    "source_url": "https://ec.europa.eu/eurostat/databrowser/view/ef_lus_orchpome/default/table",
+    "semantic_hints": {
+      "topics": ["agriculture"],
+      "example_questions": {
+        "en": ["Which regions have the oldest apple orchards?"],
+        "it": ["Quali regioni hanno più meleti?"]
+      },
+      "caveats": [
+        "Only the farms above the survey threshold, a minimum size in land or in animals: seven countries, Italy, Poland and Spain among them, have no figures on all their farms.",
+        "One year only, 2023, so there is no change over time to read.",
+        "The survey of orchards reaches fewer farms than «Crops on farms», so its hectares are lower than the pome fruits there: 7,510 against 8,600 in Austria, 3,430 against 7,900 in Lithuania.",
+        "No figures for Cyprus, Estonia, Finland, Ireland, Luxembourg, Malta, Switzerland, Norway and the United Kingdom.",
+        "A farm can have trees of several ages and densities: the farms of each class add up to more than the total.",
+        "Eurostat keeps some figures confidential, so the parts may not add up to the whole."
+      ]
+    },
+    "created_at": "2026-12-26",
+    "dataset_code": "ef_lus_orchpome",
+    "filters": {
+      "freq": "A",
+      "statinfo": "ABVTH",
+      "age": "Y5-14",
+      "density": "TOTAL",
+      "unit": "HA"
+    },
+    "period_start": "2015",
+    "period_end": "latest",
+    "indicator_dimension": "crops",
+    "coordinates": {
+      "age": {
+        "code": "Y5-14",
+        "label": "From 5 to 14 years",
+        "total": false,
+        "scope": "macro"
+      },
+      "density": {
+        "code": "TOTAL",
+        "label": "Total",
+        "total": true,
+        "scope": "micro"
+      }
+    },
+    "variant": {
+      "dimension": "unit",
+      "code": "HA",
+      "label": "Hectare",
+      "unit": "hectares"
+    },
+    "indicators": [
+      {
+        "id": "f1110-1120",
+        "name": "Apples and pears",
+        "description": "Apple and pear trees — Apples and pears (F1110_1120).",
+        "unit": "hectares",
+        "statistic": "annual_value",
+        "definition": {
+          "age": "Y5-14",
+          "density": "TOTAL",
+          "crops": "F1110_1120"
+        },
+        "code": "F1110_1120",
+        "short_name": "Apple and pear trees"
+      },
+      {
+        "id": "f1110",
+        "name": "Apples",
+        "description": "Apple and pear trees — Apples (F1110).",
+        "unit": "hectares",
+        "statistic": "annual_value",
+        "definition": {
+          "age": "Y5-14",
+          "density": "TOTAL",
+          "crops": "F1110"
+        },
+        "aliases": {
+          "en": ["apple orchards"],
+          "it": ["meleti", "alberi di mele"]
+        },
+        "code": "F1110",
+        "primary": true,
+        "parent": "f1110-1120",
+        "short_name": "Apple trees"
+      },
+      {
+        "id": "f1120",
+        "name": "Pears",
+        "description": "Apple and pear trees — Pears (F1120).",
+        "unit": "hectares",
+        "statistic": "annual_value",
+        "definition": {
+          "age": "Y5-14",
+          "density": "TOTAL",
+          "crops": "F1120"
+        },
+        "aliases": {
+          "en": ["pear orchards"],
+          "it": ["pereti", "alberi di pere"]
+        },
+        "code": "F1120",
+        "primary": true,
+        "parent": "f1110-1120",
+        "short_name": "Pear trees"
+      }
+    ],
+    "headline": "f1110",
+    "headline_note": "Opens on apples, more than three quarters of the hectares; apples and pears together are the root of the tree.",
+    "dimension_labels": {
+      "age": "Age of the trees",
+      "density": "Trees per hectare"
+    },
+    "opening_variant": "HA"
+  },
+  {
+    "id": "eurostat-ef-lus-orchpome-y5-14-total-hld",
+    "title": "Apple and pear trees · From 5 to 14 years · Holding",
+    "description": "Hectares and farms with apple and pear orchards in each European region, by age and planting density. Limited to from 5 to 14 years.",
+    "subject": "Main farm land use",
+    "breakdown": "age and density of orchards",
+    "category": "Agriculture",
+    "publisher": "Eurostat",
+    "source_type": "official",
+    "status": "official_source",
+    "licence": {
+      "id": "EC-REUSE-2011-833",
+      "name": "European Commission reuse policy (Decision 2011/833/EU)",
+      "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+      "attribution": "Source: Eurostat (ef_lus_orchpome)",
+      "commercial_use": true,
+      "attribution_required": true,
+      "share_alike": false,
+      "redistribution": true
+    },
+    "geography": {
+      "scheme": "NUTS",
+      "version": "2024",
+      "levels": [0, 2]
+    },
+    "geographic_coverage": ["Europe (NUTS 2024)"],
+    "temporal_frequency": "annual",
+    "quality": {
+      "score": 95,
+      "methodology_documented": true,
+      "source_documented": true,
+      "reproducible": true,
+      "peer_reviews": 0,
+      "community_votes": 0
+    },
+    "methodology": "Direct extract from Eurostat ef_lus_orchpome. The slice this dataset publishes is fixed by its filters; what varies inside it becomes the indicators, discovered from the source rather than chosen. Coverage follows the NUTS 2024 geography contract and upstream availability, not a fixed country list. Limited to from 5 to 14 years.",
+    "source": "Eurostat ef_lus_orchpome",
+    "source_url": "https://ec.europa.eu/eurostat/databrowser/view/ef_lus_orchpome/default/table",
+    "semantic_hints": {
+      "topics": ["agriculture"],
+      "example_questions": {
+        "en": ["Which regions have the oldest apple orchards?"],
+        "it": ["Quali regioni hanno più meleti?"]
+      },
+      "caveats": [
+        "Only the farms above the survey threshold, a minimum size in land or in animals: seven countries, Italy, Poland and Spain among them, have no figures on all their farms.",
+        "One year only, 2023, so there is no change over time to read.",
+        "The survey of orchards reaches fewer farms than «Crops on farms», so its hectares are lower than the pome fruits there: 7,510 against 8,600 in Austria, 3,430 against 7,900 in Lithuania.",
+        "No figures for Cyprus, Estonia, Finland, Ireland, Luxembourg, Malta, Switzerland, Norway and the United Kingdom.",
+        "A farm can have trees of several ages and densities: the farms of each class add up to more than the total.",
+        "Eurostat keeps some figures confidential, so the parts may not add up to the whole."
+      ]
+    },
+    "created_at": "2026-12-26",
+    "dataset_code": "ef_lus_orchpome",
+    "filters": {
+      "freq": "A",
+      "statinfo": "ABVTH",
+      "age": "Y5-14",
+      "density": "TOTAL",
+      "unit": "HLD"
+    },
+    "period_start": "2015",
+    "period_end": "latest",
+    "indicator_dimension": "crops",
+    "coordinates": {
+      "age": {
+        "code": "Y5-14",
+        "label": "From 5 to 14 years",
+        "total": false,
+        "scope": "macro"
+      },
+      "density": {
+        "code": "TOTAL",
+        "label": "Total",
+        "total": true,
+        "scope": "micro"
+      }
+    },
+    "variant": {
+      "dimension": "unit",
+      "code": "HLD",
+      "label": "Holding",
+      "unit": "Holding"
+    },
+    "indicators": [
+      {
+        "id": "f1110-1120",
+        "name": "Apples and pears",
+        "description": "Apple and pear trees — Apples and pears (F1110_1120).",
+        "unit": "Holding",
+        "statistic": "annual_value",
+        "definition": {
+          "age": "Y5-14",
+          "density": "TOTAL",
+          "crops": "F1110_1120"
+        },
+        "code": "F1110_1120",
+        "short_name": "Apple and pear trees"
+      },
+      {
+        "id": "f1110",
+        "name": "Apples",
+        "description": "Apple and pear trees — Apples (F1110).",
+        "unit": "Holding",
+        "statistic": "annual_value",
+        "definition": {
+          "age": "Y5-14",
+          "density": "TOTAL",
+          "crops": "F1110"
+        },
+        "aliases": {
+          "en": ["apple orchards"],
+          "it": ["meleti", "alberi di mele"]
+        },
+        "code": "F1110",
+        "primary": true,
+        "parent": "f1110-1120",
+        "short_name": "Apple trees"
+      },
+      {
+        "id": "f1120",
+        "name": "Pears",
+        "description": "Apple and pear trees — Pears (F1120).",
+        "unit": "Holding",
+        "statistic": "annual_value",
+        "definition": {
+          "age": "Y5-14",
+          "density": "TOTAL",
+          "crops": "F1120"
+        },
+        "aliases": {
+          "en": ["pear orchards"],
+          "it": ["pereti", "alberi di pere"]
+        },
+        "code": "F1120",
+        "primary": true,
+        "parent": "f1110-1120",
+        "short_name": "Pear trees"
+      }
+    ],
+    "headline": "f1110",
+    "headline_note": "Opens on apples, more than three quarters of the hectares; apples and pears together are the root of the tree.",
+    "dimension_labels": {
+      "age": "Age of the trees",
+      "density": "Trees per hectare"
+    },
+    "opening_variant": "HA"
+  },
+  {
+    "id": "eurostat-ef-lus-orchpome-y15-24-total",
+    "title": "Apple and pear trees · From 15 to 24 years",
+    "description": "Hectares and farms with apple and pear orchards in each European region, by age and planting density. Limited to from 15 to 24 years.",
+    "subject": "Main farm land use",
+    "breakdown": "age and density of orchards",
+    "category": "Agriculture",
+    "publisher": "Eurostat",
+    "source_type": "official",
+    "status": "official_source",
+    "licence": {
+      "id": "EC-REUSE-2011-833",
+      "name": "European Commission reuse policy (Decision 2011/833/EU)",
+      "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+      "attribution": "Source: Eurostat (ef_lus_orchpome)",
+      "commercial_use": true,
+      "attribution_required": true,
+      "share_alike": false,
+      "redistribution": true
+    },
+    "geography": {
+      "scheme": "NUTS",
+      "version": "2024",
+      "levels": [0, 2]
+    },
+    "geographic_coverage": ["Europe (NUTS 2024)"],
+    "temporal_frequency": "annual",
+    "quality": {
+      "score": 95,
+      "methodology_documented": true,
+      "source_documented": true,
+      "reproducible": true,
+      "peer_reviews": 0,
+      "community_votes": 0
+    },
+    "methodology": "Direct extract from Eurostat ef_lus_orchpome. The slice this dataset publishes is fixed by its filters; what varies inside it becomes the indicators, discovered from the source rather than chosen. Coverage follows the NUTS 2024 geography contract and upstream availability, not a fixed country list. Limited to from 15 to 24 years.",
+    "source": "Eurostat ef_lus_orchpome",
+    "source_url": "https://ec.europa.eu/eurostat/databrowser/view/ef_lus_orchpome/default/table",
+    "semantic_hints": {
+      "topics": ["agriculture"],
+      "example_questions": {
+        "en": ["Which regions have the oldest apple orchards?"],
+        "it": ["Quali regioni hanno più meleti?"]
+      },
+      "caveats": [
+        "Only the farms above the survey threshold, a minimum size in land or in animals: seven countries, Italy, Poland and Spain among them, have no figures on all their farms.",
+        "One year only, 2023, so there is no change over time to read.",
+        "The survey of orchards reaches fewer farms than «Crops on farms», so its hectares are lower than the pome fruits there: 7,510 against 8,600 in Austria, 3,430 against 7,900 in Lithuania.",
+        "No figures for Cyprus, Estonia, Finland, Ireland, Luxembourg, Malta, Switzerland, Norway and the United Kingdom.",
+        "A farm can have trees of several ages and densities: the farms of each class add up to more than the total.",
+        "Eurostat keeps some figures confidential, so the parts may not add up to the whole."
+      ]
+    },
+    "created_at": "2026-12-26",
+    "dataset_code": "ef_lus_orchpome",
+    "filters": {
+      "freq": "A",
+      "statinfo": "ABVTH",
+      "age": "Y15-24",
+      "density": "TOTAL",
+      "unit": "HA"
+    },
+    "period_start": "2015",
+    "period_end": "latest",
+    "indicator_dimension": "crops",
+    "coordinates": {
+      "age": {
+        "code": "Y15-24",
+        "label": "From 15 to 24 years",
+        "total": false,
+        "scope": "macro"
+      },
+      "density": {
+        "code": "TOTAL",
+        "label": "Total",
+        "total": true,
+        "scope": "micro"
+      }
+    },
+    "variant": {
+      "dimension": "unit",
+      "code": "HA",
+      "label": "Hectare",
+      "unit": "hectares"
+    },
+    "indicators": [
+      {
+        "id": "f1110-1120",
+        "name": "Apples and pears",
+        "description": "Apple and pear trees — Apples and pears (F1110_1120).",
+        "unit": "hectares",
+        "statistic": "annual_value",
+        "definition": {
+          "age": "Y15-24",
+          "density": "TOTAL",
+          "crops": "F1110_1120"
+        },
+        "code": "F1110_1120",
+        "short_name": "Apple and pear trees"
+      },
+      {
+        "id": "f1110",
+        "name": "Apples",
+        "description": "Apple and pear trees — Apples (F1110).",
+        "unit": "hectares",
+        "statistic": "annual_value",
+        "definition": {
+          "age": "Y15-24",
+          "density": "TOTAL",
+          "crops": "F1110"
+        },
+        "aliases": {
+          "en": ["apple orchards"],
+          "it": ["meleti", "alberi di mele"]
+        },
+        "code": "F1110",
+        "primary": true,
+        "parent": "f1110-1120",
+        "short_name": "Apple trees"
+      },
+      {
+        "id": "f1120",
+        "name": "Pears",
+        "description": "Apple and pear trees — Pears (F1120).",
+        "unit": "hectares",
+        "statistic": "annual_value",
+        "definition": {
+          "age": "Y15-24",
+          "density": "TOTAL",
+          "crops": "F1120"
+        },
+        "aliases": {
+          "en": ["pear orchards"],
+          "it": ["pereti", "alberi di pere"]
+        },
+        "code": "F1120",
+        "primary": true,
+        "parent": "f1110-1120",
+        "short_name": "Pear trees"
+      }
+    ],
+    "headline": "f1110",
+    "headline_note": "Opens on apples, more than three quarters of the hectares; apples and pears together are the root of the tree.",
+    "dimension_labels": {
+      "age": "Age of the trees",
+      "density": "Trees per hectare"
+    },
+    "opening_variant": "HA"
+  },
+  {
+    "id": "eurostat-ef-lus-orchpome-y15-24-total-hld",
+    "title": "Apple and pear trees · From 15 to 24 years · Holding",
+    "description": "Hectares and farms with apple and pear orchards in each European region, by age and planting density. Limited to from 15 to 24 years.",
+    "subject": "Main farm land use",
+    "breakdown": "age and density of orchards",
+    "category": "Agriculture",
+    "publisher": "Eurostat",
+    "source_type": "official",
+    "status": "official_source",
+    "licence": {
+      "id": "EC-REUSE-2011-833",
+      "name": "European Commission reuse policy (Decision 2011/833/EU)",
+      "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+      "attribution": "Source: Eurostat (ef_lus_orchpome)",
+      "commercial_use": true,
+      "attribution_required": true,
+      "share_alike": false,
+      "redistribution": true
+    },
+    "geography": {
+      "scheme": "NUTS",
+      "version": "2024",
+      "levels": [0, 2]
+    },
+    "geographic_coverage": ["Europe (NUTS 2024)"],
+    "temporal_frequency": "annual",
+    "quality": {
+      "score": 95,
+      "methodology_documented": true,
+      "source_documented": true,
+      "reproducible": true,
+      "peer_reviews": 0,
+      "community_votes": 0
+    },
+    "methodology": "Direct extract from Eurostat ef_lus_orchpome. The slice this dataset publishes is fixed by its filters; what varies inside it becomes the indicators, discovered from the source rather than chosen. Coverage follows the NUTS 2024 geography contract and upstream availability, not a fixed country list. Limited to from 15 to 24 years.",
+    "source": "Eurostat ef_lus_orchpome",
+    "source_url": "https://ec.europa.eu/eurostat/databrowser/view/ef_lus_orchpome/default/table",
+    "semantic_hints": {
+      "topics": ["agriculture"],
+      "example_questions": {
+        "en": ["Which regions have the oldest apple orchards?"],
+        "it": ["Quali regioni hanno più meleti?"]
+      },
+      "caveats": [
+        "Only the farms above the survey threshold, a minimum size in land or in animals: seven countries, Italy, Poland and Spain among them, have no figures on all their farms.",
+        "One year only, 2023, so there is no change over time to read.",
+        "The survey of orchards reaches fewer farms than «Crops on farms», so its hectares are lower than the pome fruits there: 7,510 against 8,600 in Austria, 3,430 against 7,900 in Lithuania.",
+        "No figures for Cyprus, Estonia, Finland, Ireland, Luxembourg, Malta, Switzerland, Norway and the United Kingdom.",
+        "A farm can have trees of several ages and densities: the farms of each class add up to more than the total.",
+        "Eurostat keeps some figures confidential, so the parts may not add up to the whole."
+      ]
+    },
+    "created_at": "2026-12-26",
+    "dataset_code": "ef_lus_orchpome",
+    "filters": {
+      "freq": "A",
+      "statinfo": "ABVTH",
+      "age": "Y15-24",
+      "density": "TOTAL",
+      "unit": "HLD"
+    },
+    "period_start": "2015",
+    "period_end": "latest",
+    "indicator_dimension": "crops",
+    "coordinates": {
+      "age": {
+        "code": "Y15-24",
+        "label": "From 15 to 24 years",
+        "total": false,
+        "scope": "macro"
+      },
+      "density": {
+        "code": "TOTAL",
+        "label": "Total",
+        "total": true,
+        "scope": "micro"
+      }
+    },
+    "variant": {
+      "dimension": "unit",
+      "code": "HLD",
+      "label": "Holding",
+      "unit": "Holding"
+    },
+    "indicators": [
+      {
+        "id": "f1110-1120",
+        "name": "Apples and pears",
+        "description": "Apple and pear trees — Apples and pears (F1110_1120).",
+        "unit": "Holding",
+        "statistic": "annual_value",
+        "definition": {
+          "age": "Y15-24",
+          "density": "TOTAL",
+          "crops": "F1110_1120"
+        },
+        "code": "F1110_1120",
+        "short_name": "Apple and pear trees"
+      },
+      {
+        "id": "f1110",
+        "name": "Apples",
+        "description": "Apple and pear trees — Apples (F1110).",
+        "unit": "Holding",
+        "statistic": "annual_value",
+        "definition": {
+          "age": "Y15-24",
+          "density": "TOTAL",
+          "crops": "F1110"
+        },
+        "aliases": {
+          "en": ["apple orchards"],
+          "it": ["meleti", "alberi di mele"]
+        },
+        "code": "F1110",
+        "primary": true,
+        "parent": "f1110-1120",
+        "short_name": "Apple trees"
+      },
+      {
+        "id": "f1120",
+        "name": "Pears",
+        "description": "Apple and pear trees — Pears (F1120).",
+        "unit": "Holding",
+        "statistic": "annual_value",
+        "definition": {
+          "age": "Y15-24",
+          "density": "TOTAL",
+          "crops": "F1120"
+        },
+        "aliases": {
+          "en": ["pear orchards"],
+          "it": ["pereti", "alberi di pere"]
+        },
+        "code": "F1120",
+        "primary": true,
+        "parent": "f1110-1120",
+        "short_name": "Pear trees"
+      }
+    ],
+    "headline": "f1110",
+    "headline_note": "Opens on apples, more than three quarters of the hectares; apples and pears together are the root of the tree.",
+    "dimension_labels": {
+      "age": "Age of the trees",
+      "density": "Trees per hectare"
+    },
+    "opening_variant": "HA"
+  },
+  {
+    "id": "eurostat-ef-lus-orchpome-y-ge25-total",
+    "title": "Apple and pear trees · 25 years or over",
+    "description": "Hectares and farms with apple and pear orchards in each European region, by age and planting density. Limited to 25 years or over.",
+    "subject": "Main farm land use",
+    "breakdown": "age and density of orchards",
+    "category": "Agriculture",
+    "publisher": "Eurostat",
+    "source_type": "official",
+    "status": "official_source",
+    "licence": {
+      "id": "EC-REUSE-2011-833",
+      "name": "European Commission reuse policy (Decision 2011/833/EU)",
+      "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+      "attribution": "Source: Eurostat (ef_lus_orchpome)",
+      "commercial_use": true,
+      "attribution_required": true,
+      "share_alike": false,
+      "redistribution": true
+    },
+    "geography": {
+      "scheme": "NUTS",
+      "version": "2024",
+      "levels": [0, 2]
+    },
+    "geographic_coverage": ["Europe (NUTS 2024)"],
+    "temporal_frequency": "annual",
+    "quality": {
+      "score": 95,
+      "methodology_documented": true,
+      "source_documented": true,
+      "reproducible": true,
+      "peer_reviews": 0,
+      "community_votes": 0
+    },
+    "methodology": "Direct extract from Eurostat ef_lus_orchpome. The slice this dataset publishes is fixed by its filters; what varies inside it becomes the indicators, discovered from the source rather than chosen. Coverage follows the NUTS 2024 geography contract and upstream availability, not a fixed country list. Limited to 25 years or over.",
+    "source": "Eurostat ef_lus_orchpome",
+    "source_url": "https://ec.europa.eu/eurostat/databrowser/view/ef_lus_orchpome/default/table",
+    "semantic_hints": {
+      "topics": ["agriculture"],
+      "example_questions": {
+        "en": ["Which regions have the oldest apple orchards?"],
+        "it": ["Quali regioni hanno più meleti?"]
+      },
+      "caveats": [
+        "Only the farms above the survey threshold, a minimum size in land or in animals: seven countries, Italy, Poland and Spain among them, have no figures on all their farms.",
+        "One year only, 2023, so there is no change over time to read.",
+        "The survey of orchards reaches fewer farms than «Crops on farms», so its hectares are lower than the pome fruits there: 7,510 against 8,600 in Austria, 3,430 against 7,900 in Lithuania.",
+        "No figures for Cyprus, Estonia, Finland, Ireland, Luxembourg, Malta, Switzerland, Norway and the United Kingdom.",
+        "A farm can have trees of several ages and densities: the farms of each class add up to more than the total.",
+        "Eurostat keeps some figures confidential, so the parts may not add up to the whole."
+      ]
+    },
+    "created_at": "2026-12-26",
+    "dataset_code": "ef_lus_orchpome",
+    "filters": {
+      "freq": "A",
+      "statinfo": "ABVTH",
+      "age": "Y_GE25",
+      "density": "TOTAL",
+      "unit": "HA"
+    },
+    "period_start": "2015",
+    "period_end": "latest",
+    "indicator_dimension": "crops",
+    "coordinates": {
+      "age": {
+        "code": "Y_GE25",
+        "label": "25 years or over",
+        "total": false,
+        "scope": "macro"
+      },
+      "density": {
+        "code": "TOTAL",
+        "label": "Total",
+        "total": true,
+        "scope": "micro"
+      }
+    },
+    "variant": {
+      "dimension": "unit",
+      "code": "HA",
+      "label": "Hectare",
+      "unit": "hectares"
+    },
+    "indicators": [
+      {
+        "id": "f1110-1120",
+        "name": "Apples and pears",
+        "description": "Apple and pear trees — Apples and pears (F1110_1120).",
+        "unit": "hectares",
+        "statistic": "annual_value",
+        "definition": {
+          "age": "Y_GE25",
+          "density": "TOTAL",
+          "crops": "F1110_1120"
+        },
+        "code": "F1110_1120",
+        "short_name": "Apple and pear trees"
+      },
+      {
+        "id": "f1110",
+        "name": "Apples",
+        "description": "Apple and pear trees — Apples (F1110).",
+        "unit": "hectares",
+        "statistic": "annual_value",
+        "definition": {
+          "age": "Y_GE25",
+          "density": "TOTAL",
+          "crops": "F1110"
+        },
+        "aliases": {
+          "en": ["apple orchards"],
+          "it": ["meleti", "alberi di mele"]
+        },
+        "code": "F1110",
+        "primary": true,
+        "parent": "f1110-1120",
+        "short_name": "Apple trees"
+      },
+      {
+        "id": "f1120",
+        "name": "Pears",
+        "description": "Apple and pear trees — Pears (F1120).",
+        "unit": "hectares",
+        "statistic": "annual_value",
+        "definition": {
+          "age": "Y_GE25",
+          "density": "TOTAL",
+          "crops": "F1120"
+        },
+        "aliases": {
+          "en": ["pear orchards"],
+          "it": ["pereti", "alberi di pere"]
+        },
+        "code": "F1120",
+        "primary": true,
+        "parent": "f1110-1120",
+        "short_name": "Pear trees"
+      }
+    ],
+    "headline": "f1110",
+    "headline_note": "Opens on apples, more than three quarters of the hectares; apples and pears together are the root of the tree.",
+    "dimension_labels": {
+      "age": "Age of the trees",
+      "density": "Trees per hectare"
+    },
+    "opening_variant": "HA"
+  },
+  {
+    "id": "eurostat-ef-lus-orchpome-y-ge25-total-hld",
+    "title": "Apple and pear trees · 25 years or over · Holding",
+    "description": "Hectares and farms with apple and pear orchards in each European region, by age and planting density. Limited to 25 years or over.",
+    "subject": "Main farm land use",
+    "breakdown": "age and density of orchards",
+    "category": "Agriculture",
+    "publisher": "Eurostat",
+    "source_type": "official",
+    "status": "official_source",
+    "licence": {
+      "id": "EC-REUSE-2011-833",
+      "name": "European Commission reuse policy (Decision 2011/833/EU)",
+      "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+      "attribution": "Source: Eurostat (ef_lus_orchpome)",
+      "commercial_use": true,
+      "attribution_required": true,
+      "share_alike": false,
+      "redistribution": true
+    },
+    "geography": {
+      "scheme": "NUTS",
+      "version": "2024",
+      "levels": [0, 2]
+    },
+    "geographic_coverage": ["Europe (NUTS 2024)"],
+    "temporal_frequency": "annual",
+    "quality": {
+      "score": 95,
+      "methodology_documented": true,
+      "source_documented": true,
+      "reproducible": true,
+      "peer_reviews": 0,
+      "community_votes": 0
+    },
+    "methodology": "Direct extract from Eurostat ef_lus_orchpome. The slice this dataset publishes is fixed by its filters; what varies inside it becomes the indicators, discovered from the source rather than chosen. Coverage follows the NUTS 2024 geography contract and upstream availability, not a fixed country list. Limited to 25 years or over.",
+    "source": "Eurostat ef_lus_orchpome",
+    "source_url": "https://ec.europa.eu/eurostat/databrowser/view/ef_lus_orchpome/default/table",
+    "semantic_hints": {
+      "topics": ["agriculture"],
+      "example_questions": {
+        "en": ["Which regions have the oldest apple orchards?"],
+        "it": ["Quali regioni hanno più meleti?"]
+      },
+      "caveats": [
+        "Only the farms above the survey threshold, a minimum size in land or in animals: seven countries, Italy, Poland and Spain among them, have no figures on all their farms.",
+        "One year only, 2023, so there is no change over time to read.",
+        "The survey of orchards reaches fewer farms than «Crops on farms», so its hectares are lower than the pome fruits there: 7,510 against 8,600 in Austria, 3,430 against 7,900 in Lithuania.",
+        "No figures for Cyprus, Estonia, Finland, Ireland, Luxembourg, Malta, Switzerland, Norway and the United Kingdom.",
+        "A farm can have trees of several ages and densities: the farms of each class add up to more than the total.",
+        "Eurostat keeps some figures confidential, so the parts may not add up to the whole."
+      ]
+    },
+    "created_at": "2026-12-26",
+    "dataset_code": "ef_lus_orchpome",
+    "filters": {
+      "freq": "A",
+      "statinfo": "ABVTH",
+      "age": "Y_GE25",
+      "density": "TOTAL",
+      "unit": "HLD"
+    },
+    "period_start": "2015",
+    "period_end": "latest",
+    "indicator_dimension": "crops",
+    "coordinates": {
+      "age": {
+        "code": "Y_GE25",
+        "label": "25 years or over",
+        "total": false,
+        "scope": "macro"
+      },
+      "density": {
+        "code": "TOTAL",
+        "label": "Total",
+        "total": true,
+        "scope": "micro"
+      }
+    },
+    "variant": {
+      "dimension": "unit",
+      "code": "HLD",
+      "label": "Holding",
+      "unit": "Holding"
+    },
+    "indicators": [
+      {
+        "id": "f1110-1120",
+        "name": "Apples and pears",
+        "description": "Apple and pear trees — Apples and pears (F1110_1120).",
+        "unit": "Holding",
+        "statistic": "annual_value",
+        "definition": {
+          "age": "Y_GE25",
+          "density": "TOTAL",
+          "crops": "F1110_1120"
+        },
+        "code": "F1110_1120",
+        "short_name": "Apple and pear trees"
+      },
+      {
+        "id": "f1110",
+        "name": "Apples",
+        "description": "Apple and pear trees — Apples (F1110).",
+        "unit": "Holding",
+        "statistic": "annual_value",
+        "definition": {
+          "age": "Y_GE25",
+          "density": "TOTAL",
+          "crops": "F1110"
+        },
+        "aliases": {
+          "en": ["apple orchards"],
+          "it": ["meleti", "alberi di mele"]
+        },
+        "code": "F1110",
+        "primary": true,
+        "parent": "f1110-1120",
+        "short_name": "Apple trees"
+      },
+      {
+        "id": "f1120",
+        "name": "Pears",
+        "description": "Apple and pear trees — Pears (F1120).",
+        "unit": "Holding",
+        "statistic": "annual_value",
+        "definition": {
+          "age": "Y_GE25",
+          "density": "TOTAL",
+          "crops": "F1120"
+        },
+        "aliases": {
+          "en": ["pear orchards"],
+          "it": ["pereti", "alberi di pere"]
+        },
+        "code": "F1120",
+        "primary": true,
+        "parent": "f1110-1120",
+        "short_name": "Pear trees"
+      }
+    ],
+    "headline": "f1110",
+    "headline_note": "Opens on apples, more than three quarters of the hectares; apples and pears together are the root of the tree.",
+    "dimension_labels": {
+      "age": "Age of the trees",
+      "density": "Trees per hectare"
     },
     "opening_variant": "HA"
   },
