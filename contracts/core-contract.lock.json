@@ -26,7 +26,7 @@
   "eurostat_config_contract": {
     "path": "contracts/eurostat-datasets.json",
     "upstream_path": "data/provider-contracts/eurostat.json",
-    "sha256": "40cfe895781c7693d15d7ee990a47a76a02f0dff6ff7cb111cf1f37adc4c0d7a"
+    "sha256": "14934b4c1ab4ccad9f016d94414bb8566a90f256e017bf1a40088122b723dab9"
   },
   "jrc_provenance_contract": {
     "path": "contracts/jrc-provenance.schema.json",
@@ -36,7 +36,7 @@
   "jrc_config_contract": {
     "path": "contracts/jrc-datasets.json",
     "upstream_path": "data/provider-contracts/jrc.json",
-    "sha256": "18486f77c752769aad302bd514675ec823c6a0a4db9c201df599d1538a650d6d"
+    "sha256": "1c62d11676cc7b576d4142a242694534c48546c188c6b31cb98766d1bb909b9d"
   },
   "ecb_provenance_contract": {
     "path": "contracts/ecb-provenance.schema.json",
