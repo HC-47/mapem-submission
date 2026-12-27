@@ -26,7 +26,7 @@
   "eurostat_config_contract": {
     "path": "contracts/eurostat-datasets.json",
     "upstream_path": "data/provider-contracts/eurostat.json",
-    "sha256": "40cfe895781c7693d15d7ee990a47a76a02f0dff6ff7cb111cf1f37adc4c0d7a"
+    "sha256": "7a80a43e297c60df5cbdc81486f80d5cd310df79a3654deae976d22bf215f81c"
   },
   "jrc_provenance_contract": {
     "path": "contracts/jrc-provenance.schema.json",
