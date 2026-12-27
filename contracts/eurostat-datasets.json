@@ -29843,14 +29843,11 @@
         "en": [
           "greenhouse gases by country",
           "national greenhouse gas inventory",
-          "carbon emissions",
-          "CO2 emissions by sector",
           "UNFCCC inventory"
         ],
         "it": [
           "gas serra per paese",
           "inventario nazionale dei gas serra",
-          "emissioni di CO2 per settore",
           "emissioni di gas climalteranti",
           "emissioni dei trasporti"
         ]
@@ -31420,14 +31417,11 @@
         "en": [
           "greenhouse gases by country",
           "national greenhouse gas inventory",
-          "carbon emissions",
-          "CO2 emissions by sector",
           "UNFCCC inventory"
         ],
         "it": [
           "gas serra per paese",
           "inventario nazionale dei gas serra",
-          "emissioni di CO2 per settore",
           "emissioni di gas climalteranti",
           "emissioni dei trasporti"
         ]
@@ -32858,14 +32852,11 @@
         "en": [
           "greenhouse gases by country",
           "national greenhouse gas inventory",
-          "carbon emissions",
-          "CO2 emissions by sector",
           "UNFCCC inventory"
         ],
         "it": [
           "gas serra per paese",
           "inventario nazionale dei gas serra",
-          "emissioni di CO2 per settore",
           "emissioni di gas climalteranti",
           "emissioni dei trasporti"
         ]
@@ -34323,14 +34314,11 @@
         "en": [
           "greenhouse gases by country",
           "national greenhouse gas inventory",
-          "carbon emissions",
-          "CO2 emissions by sector",
           "UNFCCC inventory"
         ],
         "it": [
           "gas serra per paese",
           "inventario nazionale dei gas serra",
-          "emissioni di CO2 per settore",
           "emissioni di gas climalteranti",
           "emissioni dei trasporti"
         ]
@@ -35698,14 +35686,11 @@
         "en": [
           "greenhouse gases by country",
           "national greenhouse gas inventory",
-          "carbon emissions",
-          "CO2 emissions by sector",
           "UNFCCC inventory"
         ],
         "it": [
           "gas serra per paese",
           "inventario nazionale dei gas serra",
-          "emissioni di CO2 per settore",
           "emissioni di gas climalteranti",
           "emissioni dei trasporti"
         ]
@@ -35979,14 +35964,11 @@
         "en": [
           "greenhouse gases by country",
           "national greenhouse gas inventory",
-          "carbon emissions",
-          "CO2 emissions by sector",
           "UNFCCC inventory"
         ],
         "it": [
           "gas serra per paese",
           "inventario nazionale dei gas serra",
-          "emissioni di CO2 per settore",
           "emissioni di gas climalteranti",
           "emissioni dei trasporti"
         ]
@@ -36207,14 +36189,11 @@
         "en": [
           "greenhouse gases by country",
           "national greenhouse gas inventory",
-          "carbon emissions",
-          "CO2 emissions by sector",
           "UNFCCC inventory"
         ],
         "it": [
           "gas serra per paese",
           "inventario nazionale dei gas serra",
-          "emissioni di CO2 per settore",
           "emissioni di gas climalteranti",
           "emissioni dei trasporti"
         ]
@@ -67574,7 +67553,7 @@
   },
   {
     "id": "eurostat-env-ac-taxind2-co2",
-    "title": "Taxes on CO2 by payer",
+    "title": "Carbon taxes by payer",
     "description": "Carbon taxes and the emission permits sold at auction, paid by each economic activity and by households in each country.",
     "subject": "Environmental taxes",
     "publisher": "Eurostat",
@@ -67613,8 +67592,8 @@
     "created_at": "2026-12-27",
     "semantic_hints": {
       "aliases": {
-        "en": ["carbon tax", "CO2 tax", "emissions trading revenue"],
-        "it": ["carbon tax", "tassa sulla CO2", "permessi di emissione"]
+        "en": ["carbon tax", "ETS revenue", "carbon pricing"],
+        "it": ["carbon tax", "quote ETS"]
       },
       "topics": ["environment", "climate", "public finance"],
       "example_questions": {
@@ -67728,7 +67707,7 @@
       {
         "id": "total",
         "name": "Total - all NACE activities",
-        "description": "Taxes on CO2 by payer — Total - all NACE activities (TOTAL).",
+        "description": "Carbon taxes by payer — Total - all NACE activities (TOTAL).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -67742,7 +67721,7 @@
       {
         "id": "a",
         "name": "Agriculture, forestry and fishing",
-        "description": "Taxes on CO2 by payer — Agriculture, forestry and fishing (A).",
+        "description": "Carbon taxes by payer — Agriculture, forestry and fishing (A).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -67754,7 +67733,7 @@
       {
         "id": "a01",
         "name": "Crop and animal production, hunting and related service activities",
-        "description": "Taxes on CO2 by payer — Crop and animal production, hunting and related service activities (A01).",
+        "description": "Carbon taxes by payer — Crop and animal production, hunting and related service activities (A01).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -67767,7 +67746,7 @@
       {
         "id": "a02",
         "name": "Forestry and logging",
-        "description": "Taxes on CO2 by payer — Forestry and logging (A02).",
+        "description": "Carbon taxes by payer — Forestry and logging (A02).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -67779,7 +67758,7 @@
       {
         "id": "a03",
         "name": "Fishing and aquaculture",
-        "description": "Taxes on CO2 by payer — Fishing and aquaculture (A03).",
+        "description": "Carbon taxes by payer — Fishing and aquaculture (A03).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -67791,7 +67770,7 @@
       {
         "id": "b",
         "name": "Mining and quarrying",
-        "description": "Taxes on CO2 by payer — Mining and quarrying (B).",
+        "description": "Carbon taxes by payer — Mining and quarrying (B).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -67803,7 +67782,7 @@
       {
         "id": "c",
         "name": "Manufacturing",
-        "description": "Taxes on CO2 by payer — Manufacturing (C).",
+        "description": "Carbon taxes by payer — Manufacturing (C).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -67816,7 +67795,7 @@
       {
         "id": "c10-c12",
         "name": "Manufacture of food products; beverages and tobacco products",
-        "description": "Taxes on CO2 by payer — Manufacture of food products; beverages and tobacco products (C10-C12).",
+        "description": "Carbon taxes by payer — Manufacture of food products; beverages and tobacco products (C10-C12).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -67829,7 +67808,7 @@
       {
         "id": "c13-c15",
         "name": "Manufacture of textiles, wearing apparel, leather and related products",
-        "description": "Taxes on CO2 by payer — Manufacture of textiles, wearing apparel, leather and related products (C13-C15).",
+        "description": "Carbon taxes by payer — Manufacture of textiles, wearing apparel, leather and related products (C13-C15).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -67842,7 +67821,7 @@
       {
         "id": "c16",
         "name": "Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials",
-        "description": "Taxes on CO2 by payer — Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials (C16).",
+        "description": "Carbon taxes by payer — Manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials (C16).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -67855,7 +67834,7 @@
       {
         "id": "c17",
         "name": "Manufacture of paper and paper products",
-        "description": "Taxes on CO2 by payer — Manufacture of paper and paper products (C17).",
+        "description": "Carbon taxes by payer — Manufacture of paper and paper products (C17).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -67867,7 +67846,7 @@
       {
         "id": "c18",
         "name": "Printing and reproduction of recorded media",
-        "description": "Taxes on CO2 by payer — Printing and reproduction of recorded media (C18).",
+        "description": "Carbon taxes by payer — Printing and reproduction of recorded media (C18).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -67879,7 +67858,7 @@
       {
         "id": "c19",
         "name": "Manufacture of coke and refined petroleum products",
-        "description": "Taxes on CO2 by payer — Manufacture of coke and refined petroleum products (C19).",
+        "description": "Carbon taxes by payer — Manufacture of coke and refined petroleum products (C19).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -67891,7 +67870,7 @@
       {
         "id": "c20",
         "name": "Manufacture of chemicals and chemical products",
-        "description": "Taxes on CO2 by payer — Manufacture of chemicals and chemical products (C20).",
+        "description": "Carbon taxes by payer — Manufacture of chemicals and chemical products (C20).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -67903,7 +67882,7 @@
       {
         "id": "c21",
         "name": "Manufacture of basic pharmaceutical products and pharmaceutical preparations",
-        "description": "Taxes on CO2 by payer — Manufacture of basic pharmaceutical products and pharmaceutical preparations (C21).",
+        "description": "Carbon taxes by payer — Manufacture of basic pharmaceutical products and pharmaceutical preparations (C21).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -67916,7 +67895,7 @@
       {
         "id": "c22",
         "name": "Manufacture of rubber and plastic products",
-        "description": "Taxes on CO2 by payer — Manufacture of rubber and plastic products (C22).",
+        "description": "Carbon taxes by payer — Manufacture of rubber and plastic products (C22).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -67928,7 +67907,7 @@
       {
         "id": "c23",
         "name": "Manufacture of other non-metallic mineral products",
-        "description": "Taxes on CO2 by payer — Manufacture of other non-metallic mineral products (C23).",
+        "description": "Carbon taxes by payer — Manufacture of other non-metallic mineral products (C23).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -67940,7 +67919,7 @@
       {
         "id": "c24",
         "name": "Manufacture of basic metals",
-        "description": "Taxes on CO2 by payer — Manufacture of basic metals (C24).",
+        "description": "Carbon taxes by payer — Manufacture of basic metals (C24).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -67952,7 +67931,7 @@
       {
         "id": "c25",
         "name": "Manufacture of fabricated metal products, except machinery and equipment",
-        "description": "Taxes on CO2 by payer — Manufacture of fabricated metal products, except machinery and equipment (C25).",
+        "description": "Carbon taxes by payer — Manufacture of fabricated metal products, except machinery and equipment (C25).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -67965,7 +67944,7 @@
       {
         "id": "c26",
         "name": "Manufacture of computer, electronic and optical products",
-        "description": "Taxes on CO2 by payer — Manufacture of computer, electronic and optical products (C26).",
+        "description": "Carbon taxes by payer — Manufacture of computer, electronic and optical products (C26).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -67978,7 +67957,7 @@
       {
         "id": "c27",
         "name": "Manufacture of electrical equipment",
-        "description": "Taxes on CO2 by payer — Manufacture of electrical equipment (C27).",
+        "description": "Carbon taxes by payer — Manufacture of electrical equipment (C27).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -67990,7 +67969,7 @@
       {
         "id": "c28",
         "name": "Manufacture of machinery and equipment n.e.c.",
-        "description": "Taxes on CO2 by payer — Manufacture of machinery and equipment n.e.c. (C28).",
+        "description": "Carbon taxes by payer — Manufacture of machinery and equipment n.e.c. (C28).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -68002,7 +67981,7 @@
       {
         "id": "c29",
         "name": "Manufacture of motor vehicles, trailers and semi-trailers",
-        "description": "Taxes on CO2 by payer — Manufacture of motor vehicles, trailers and semi-trailers (C29).",
+        "description": "Carbon taxes by payer — Manufacture of motor vehicles, trailers and semi-trailers (C29).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -68015,7 +67994,7 @@
       {
         "id": "c30",
         "name": "Manufacture of other transport equipment",
-        "description": "Taxes on CO2 by payer — Manufacture of other transport equipment (C30).",
+        "description": "Carbon taxes by payer — Manufacture of other transport equipment (C30).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -68027,7 +68006,7 @@
       {
         "id": "c31-c32",
         "name": "Manufacture of furniture; other manufacturing",
-        "description": "Taxes on CO2 by payer — Manufacture of furniture; other manufacturing (C31_C32).",
+        "description": "Carbon taxes by payer — Manufacture of furniture; other manufacturing (C31_C32).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -68039,7 +68018,7 @@
       {
         "id": "c33",
         "name": "Repair and installation of machinery and equipment",
-        "description": "Taxes on CO2 by payer — Repair and installation of machinery and equipment (C33).",
+        "description": "Carbon taxes by payer — Repair and installation of machinery and equipment (C33).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -68051,7 +68030,7 @@
       {
         "id": "d",
         "name": "Electricity, gas, steam and air conditioning supply",
-        "description": "Taxes on CO2 by payer — Electricity, gas, steam and air conditioning supply (D).",
+        "description": "Carbon taxes by payer — Electricity, gas, steam and air conditioning supply (D).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -68064,7 +68043,7 @@
       {
         "id": "e",
         "name": "Water supply; sewerage, waste management and remediation activities",
-        "description": "Taxes on CO2 by payer — Water supply; sewerage, waste management and remediation activities (E).",
+        "description": "Carbon taxes by payer — Water supply; sewerage, waste management and remediation activities (E).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -68077,7 +68056,7 @@
       {
         "id": "e36",
         "name": "Water collection, treatment and supply",
-        "description": "Taxes on CO2 by payer — Water collection, treatment and supply (E36).",
+        "description": "Carbon taxes by payer — Water collection, treatment and supply (E36).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -68089,7 +68068,7 @@
       {
         "id": "e37-e39",
         "name": "Sewerage, waste management, remediation activities",
-        "description": "Taxes on CO2 by payer — Sewerage, waste management, remediation activities (E37-E39).",
+        "description": "Carbon taxes by payer — Sewerage, waste management, remediation activities (E37-E39).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -68101,7 +68080,7 @@
       {
         "id": "f",
         "name": "Construction",
-        "description": "Taxes on CO2 by payer — Construction (F).",
+        "description": "Carbon taxes by payer — Construction (F).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -68113,7 +68092,7 @@
       {
         "id": "g",
         "name": "Wholesale and retail trade; repair of motor vehicles and motorcycles",
-        "description": "Taxes on CO2 by payer — Wholesale and retail trade; repair of motor vehicles and motorcycles (G).",
+        "description": "Carbon taxes by payer — Wholesale and retail trade; repair of motor vehicles and motorcycles (G).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -68126,7 +68105,7 @@
       {
         "id": "g45",
         "name": "Wholesale and retail trade and repair of motor vehicles and motorcycles",
-        "description": "Taxes on CO2 by payer — Wholesale and retail trade and repair of motor vehicles and motorcycles (G45).",
+        "description": "Carbon taxes by payer — Wholesale and retail trade and repair of motor vehicles and motorcycles (G45).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -68139,7 +68118,7 @@
       {
         "id": "g46",
         "name": "Wholesale trade, except of motor vehicles and motorcycles",
-        "description": "Taxes on CO2 by payer — Wholesale trade, except of motor vehicles and motorcycles (G46).",
+        "description": "Carbon taxes by payer — Wholesale trade, except of motor vehicles and motorcycles (G46).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -68152,7 +68131,7 @@
       {
         "id": "g47",
         "name": "Retail trade, except of motor vehicles and motorcycles",
-        "description": "Taxes on CO2 by payer — Retail trade, except of motor vehicles and motorcycles (G47).",
+        "description": "Carbon taxes by payer — Retail trade, except of motor vehicles and motorcycles (G47).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -68164,7 +68143,7 @@
       {
         "id": "h",
         "name": "Transportation and storage",
-        "description": "Taxes on CO2 by payer — Transportation and storage (H).",
+        "description": "Carbon taxes by payer — Transportation and storage (H).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -68176,7 +68155,7 @@
       {
         "id": "h49",
         "name": "Land transport and transport via pipelines",
-        "description": "Taxes on CO2 by payer — Land transport and transport via pipelines (H49).",
+        "description": "Carbon taxes by payer — Land transport and transport via pipelines (H49).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -68188,7 +68167,7 @@
       {
         "id": "h50",
         "name": "Water transport",
-        "description": "Taxes on CO2 by payer — Water transport (H50).",
+        "description": "Carbon taxes by payer — Water transport (H50).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -68200,7 +68179,7 @@
       {
         "id": "h51",
         "name": "Air transport",
-        "description": "Taxes on CO2 by payer — Air transport (H51).",
+        "description": "Carbon taxes by payer — Air transport (H51).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -68212,7 +68191,7 @@
       {
         "id": "h52",
         "name": "Warehousing and support activities for transportation",
-        "description": "Taxes on CO2 by payer — Warehousing and support activities for transportation (H52).",
+        "description": "Carbon taxes by payer — Warehousing and support activities for transportation (H52).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -68224,7 +68203,7 @@
       {
         "id": "h53",
         "name": "Postal and courier activities",
-        "description": "Taxes on CO2 by payer — Postal and courier activities (H53).",
+        "description": "Carbon taxes by payer — Postal and courier activities (H53).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -68236,7 +68215,7 @@
       {
         "id": "i-u",
         "name": "Services (except wholesale and retail trade, transportation and storage)",
-        "description": "Taxes on CO2 by payer — Services (except wholesale and retail trade, transportation and storage) (I-U).",
+        "description": "Carbon taxes by payer — Services (except wholesale and retail trade, transportation and storage) (I-U).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -68249,7 +68228,7 @@
       {
         "id": "i",
         "name": "Accommodation and food service activities",
-        "description": "Taxes on CO2 by payer — Accommodation and food service activities (I).",
+        "description": "Carbon taxes by payer — Accommodation and food service activities (I).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -68261,7 +68240,7 @@
       {
         "id": "j58",
         "name": "Publishing activities",
-        "description": "Taxes on CO2 by payer — Publishing activities (J58).",
+        "description": "Carbon taxes by payer — Publishing activities (J58).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -68273,7 +68252,7 @@
       {
         "id": "j59-j60",
         "name": "Motion picture, video, television programme production; programming and broadcasting activities",
-        "description": "Taxes on CO2 by payer — Motion picture, video, television programme production; programming and broadcasting activities (J59_J60).",
+        "description": "Carbon taxes by payer — Motion picture, video, television programme production; programming and broadcasting activities (J59_J60).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -68286,7 +68265,7 @@
       {
         "id": "j61",
         "name": "Telecommunications",
-        "description": "Taxes on CO2 by payer — Telecommunications (J61).",
+        "description": "Carbon taxes by payer — Telecommunications (J61).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -68298,7 +68277,7 @@
       {
         "id": "j62-j63",
         "name": "Computer programming, consultancy, and information service activities",
-        "description": "Taxes on CO2 by payer — Computer programming, consultancy, and information service activities (J62_J63).",
+        "description": "Carbon taxes by payer — Computer programming, consultancy, and information service activities (J62_J63).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -68311,7 +68290,7 @@
       {
         "id": "k64",
         "name": "Financial service activities, except insurance and pension funding",
-        "description": "Taxes on CO2 by payer — Financial service activities, except insurance and pension funding (K64).",
+        "description": "Carbon taxes by payer — Financial service activities, except insurance and pension funding (K64).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -68324,7 +68303,7 @@
       {
         "id": "k65",
         "name": "Insurance, reinsurance and pension funding, except compulsory social security",
-        "description": "Taxes on CO2 by payer — Insurance, reinsurance and pension funding, except compulsory social security (K65).",
+        "description": "Carbon taxes by payer — Insurance, reinsurance and pension funding, except compulsory social security (K65).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -68337,7 +68316,7 @@
       {
         "id": "k66",
         "name": "Activities auxiliary to financial services and insurance activities",
-        "description": "Taxes on CO2 by payer — Activities auxiliary to financial services and insurance activities (K66).",
+        "description": "Carbon taxes by payer — Activities auxiliary to financial services and insurance activities (K66).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -68350,7 +68329,7 @@
       {
         "id": "l",
         "name": "Real estate activities",
-        "description": "Taxes on CO2 by payer — Real estate activities (L).",
+        "description": "Carbon taxes by payer — Real estate activities (L).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -68362,7 +68341,7 @@
       {
         "id": "m69-m70",
         "name": "Legal and accounting activities; activities of head offices; management consultancy activities",
-        "description": "Taxes on CO2 by payer — Legal and accounting activities; activities of head offices; management consultancy activities (M69_M70).",
+        "description": "Carbon taxes by payer — Legal and accounting activities; activities of head offices; management consultancy activities (M69_M70).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -68375,7 +68354,7 @@
       {
         "id": "m71",
         "name": "Architectural and engineering activities; technical testing and analysis",
-        "description": "Taxes on CO2 by payer — Architectural and engineering activities; technical testing and analysis (M71).",
+        "description": "Carbon taxes by payer — Architectural and engineering activities; technical testing and analysis (M71).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -68388,7 +68367,7 @@
       {
         "id": "m72",
         "name": "Scientific research and development",
-        "description": "Taxes on CO2 by payer — Scientific research and development (M72).",
+        "description": "Carbon taxes by payer — Scientific research and development (M72).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -68400,7 +68379,7 @@
       {
         "id": "m73",
         "name": "Advertising and market research",
-        "description": "Taxes on CO2 by payer — Advertising and market research (M73).",
+        "description": "Carbon taxes by payer — Advertising and market research (M73).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -68412,7 +68391,7 @@
       {
         "id": "m74-m75",
         "name": "Other professional, scientific and technical activities; veterinary activities",
-        "description": "Taxes on CO2 by payer — Other professional, scientific and technical activities; veterinary activities (M74_M75).",
+        "description": "Carbon taxes by payer — Other professional, scientific and technical activities; veterinary activities (M74_M75).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -68425,7 +68404,7 @@
       {
         "id": "n77",
         "name": "Rental and leasing activities",
-        "description": "Taxes on CO2 by payer — Rental and leasing activities (N77).",
+        "description": "Carbon taxes by payer — Rental and leasing activities (N77).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -68437,7 +68416,7 @@
       {
         "id": "n78",
         "name": "Employment activities",
-        "description": "Taxes on CO2 by payer — Employment activities (N78).",
+        "description": "Carbon taxes by payer — Employment activities (N78).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -68449,7 +68428,7 @@
       {
         "id": "n79",
         "name": "Travel agency, tour operator and other reservation service and related activities",
-        "description": "Taxes on CO2 by payer — Travel agency, tour operator and other reservation service and related activities (N79).",
+        "description": "Carbon taxes by payer — Travel agency, tour operator and other reservation service and related activities (N79).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -68462,7 +68441,7 @@
       {
         "id": "n80-n82",
         "name": "Security and investigation, service and landscape, office administrative and support activities",
-        "description": "Taxes on CO2 by payer — Security and investigation, service and landscape, office administrative and support activities (N80-N82).",
+        "description": "Carbon taxes by payer — Security and investigation, service and landscape, office administrative and support activities (N80-N82).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -68475,7 +68454,7 @@
       {
         "id": "o",
         "name": "Public administration and defence; compulsory social security",
-        "description": "Taxes on CO2 by payer — Public administration and defence; compulsory social security (O).",
+        "description": "Carbon taxes by payer — Public administration and defence; compulsory social security (O).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -68488,7 +68467,7 @@
       {
         "id": "p",
         "name": "Education",
-        "description": "Taxes on CO2 by payer — Education (P).",
+        "description": "Carbon taxes by payer — Education (P).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -68500,7 +68479,7 @@
       {
         "id": "q86",
         "name": "Human health activities",
-        "description": "Taxes on CO2 by payer — Human health activities (Q86).",
+        "description": "Carbon taxes by payer — Human health activities (Q86).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -68512,7 +68491,7 @@
       {
         "id": "q87-q88",
         "name": "Residential care activities and social work activities without accommodation",
-        "description": "Taxes on CO2 by payer — Residential care activities and social work activities without accommodation (Q87_Q88).",
+        "description": "Carbon taxes by payer — Residential care activities and social work activities without accommodation (Q87_Q88).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -68525,7 +68504,7 @@
       {
         "id": "r90-r92",
         "name": "Creative, arts and entertainment activities; libraries, archives, museums and other cultural activities; gambling and betting activities",
-        "description": "Taxes on CO2 by payer — Creative, arts and entertainment activities; libraries, archives, museums and other cultural activities; gambling and betting activities (R90-R92).",
+        "description": "Carbon taxes by payer — Creative, arts and entertainment activities; libraries, archives, museums and other cultural activities; gambling and betting activities (R90-R92).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -68538,7 +68517,7 @@
       {
         "id": "r93",
         "name": "Sports activities and amusement and recreation activities",
-        "description": "Taxes on CO2 by payer — Sports activities and amusement and recreation activities (R93).",
+        "description": "Carbon taxes by payer — Sports activities and amusement and recreation activities (R93).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -68551,7 +68530,7 @@
       {
         "id": "s94",
         "name": "Activities of membership organisations",
-        "description": "Taxes on CO2 by payer — Activities of membership organisations (S94).",
+        "description": "Carbon taxes by payer — Activities of membership organisations (S94).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -68563,7 +68542,7 @@
       {
         "id": "s95",
         "name": "Repair of computers and personal and household goods",
-        "description": "Taxes on CO2 by payer — Repair of computers and personal and household goods (S95).",
+        "description": "Carbon taxes by payer — Repair of computers and personal and household goods (S95).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -68575,7 +68554,7 @@
       {
         "id": "s96",
         "name": "Other personal service activities",
-        "description": "Taxes on CO2 by payer — Other personal service activities (S96).",
+        "description": "Carbon taxes by payer — Other personal service activities (S96).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -68587,7 +68566,7 @@
       {
         "id": "ep-hh",
         "name": "Households",
-        "description": "Taxes on CO2 by payer — Households (EP_HH).",
+        "description": "Carbon taxes by payer — Households (EP_HH).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -68599,7 +68578,7 @@
       {
         "id": "ep-nres",
         "name": "Non-residents",
-        "description": "Taxes on CO2 by payer — Non-residents (EP_NRES).",
+        "description": "Carbon taxes by payer — Non-residents (EP_NRES).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -68611,7 +68590,7 @@
       {
         "id": "total-hh-nres",
         "name": "All NACE activities plus households, non-residents and not allocated",
-        "description": "Taxes on CO2 by payer — All NACE activities plus households, non-residents and not allocated (TOTAL_HH_NRES).",
+        "description": "Carbon taxes by payer — All NACE activities plus households, non-residents and not allocated (TOTAL_HH_NRES).",
         "unit": "million €",
         "statistic": "annual_value",
         "definition": {
@@ -70401,7 +70380,7 @@
     "semantic_hints": {
       "aliases": {
         "en": ["green jobs", "environmental economy", "EGSS"],
-        "it": ["lavori verdi", "occupati verdi", "green jobs", "economia verde"]
+        "it": ["lavori verdi", "green jobs", "economia verde"]
       },
       "topics": ["environment", "economy"],
       "example_questions": {
@@ -70690,7 +70669,7 @@
     "semantic_hints": {
       "aliases": {
         "en": ["green jobs", "environmental economy", "EGSS"],
-        "it": ["lavori verdi", "occupati verdi", "green jobs", "economia verde"]
+        "it": ["lavori verdi", "green jobs", "economia verde"]
       },
       "topics": ["environment", "economy"],
       "example_questions": {
@@ -70938,7 +70917,7 @@
     "semantic_hints": {
       "aliases": {
         "en": ["green jobs", "environmental economy", "EGSS"],
-        "it": ["lavori verdi", "occupati verdi", "green jobs", "economia verde"]
+        "it": ["lavori verdi", "green jobs", "economia verde"]
       },
       "topics": ["environment", "economy"],
       "example_questions": {
@@ -71187,7 +71166,7 @@
     "semantic_hints": {
       "aliases": {
         "en": ["green jobs", "environmental economy", "EGSS"],
-        "it": ["lavori verdi", "occupati verdi", "green jobs", "economia verde"]
+        "it": ["lavori verdi", "green jobs", "economia verde"]
       },
       "topics": ["environment", "economy"],
       "example_questions": {
@@ -71476,7 +71455,7 @@
     "semantic_hints": {
       "aliases": {
         "en": ["green jobs", "environmental economy", "EGSS"],
-        "it": ["lavori verdi", "occupati verdi", "green jobs", "economia verde"]
+        "it": ["lavori verdi", "green jobs", "economia verde"]
       },
       "topics": ["environment", "economy"],
       "example_questions": {
@@ -71738,7 +71717,7 @@
     "semantic_hints": {
       "aliases": {
         "en": ["green jobs", "environmental economy", "EGSS"],
-        "it": ["lavori verdi", "occupati verdi", "green jobs", "economia verde"]
+        "it": ["lavori verdi", "green jobs", "economia verde"]
       },
       "topics": ["environment", "economy"],
       "example_questions": {
@@ -72027,7 +72006,7 @@
     "semantic_hints": {
       "aliases": {
         "en": ["green jobs", "environmental economy", "EGSS"],
-        "it": ["lavori verdi", "occupati verdi", "green jobs", "economia verde"]
+        "it": ["lavori verdi", "green jobs", "economia verde"]
       },
       "topics": ["environment", "economy"],
       "example_questions": {
@@ -72289,7 +72268,7 @@
     "semantic_hints": {
       "aliases": {
         "en": ["green jobs", "environmental economy", "EGSS"],
-        "it": ["lavori verdi", "occupati verdi", "green jobs", "economia verde"]
+        "it": ["lavori verdi", "green jobs", "economia verde"]
       },
       "topics": ["environment", "economy"],
       "example_questions": {
@@ -72578,7 +72557,7 @@
     "semantic_hints": {
       "aliases": {
         "en": ["green jobs", "environmental economy", "EGSS"],
-        "it": ["lavori verdi", "occupati verdi", "green jobs", "economia verde"]
+        "it": ["lavori verdi", "green jobs", "economia verde"]
       },
       "topics": ["environment", "economy"],
       "example_questions": {
@@ -72867,7 +72846,7 @@
     "semantic_hints": {
       "aliases": {
         "en": ["green jobs", "environmental economy", "EGSS"],
-        "it": ["lavori verdi", "occupati verdi", "green jobs", "economia verde"]
+        "it": ["lavori verdi", "green jobs", "economia verde"]
       },
       "topics": ["environment", "economy"],
       "example_questions": {
@@ -319217,11 +319196,7 @@
     "created_at": "2026-12-27",
     "semantic_hints": {
       "aliases": {
-        "en": [
-          "exports by enterprise size",
-          "trade by enterprise characteristics",
-          "exports of small firms"
-        ],
+        "en": ["trade by enterprise characteristics", "exports of small firms"],
         "it": [
           "esportazioni per dimensione d'impresa",
           "commercio estero delle imprese",
@@ -319953,11 +319928,7 @@
     "created_at": "2026-12-27",
     "semantic_hints": {
       "aliases": {
-        "en": [
-          "exports by enterprise size",
-          "trade by enterprise characteristics",
-          "exports of small firms"
-        ],
+        "en": ["trade by enterprise characteristics", "exports of small firms"],
         "it": [
           "esportazioni per dimensione d'impresa",
           "commercio estero delle imprese",
@@ -320673,11 +320644,7 @@
     "created_at": "2026-12-27",
     "semantic_hints": {
       "aliases": {
-        "en": [
-          "exports by enterprise size",
-          "trade by enterprise characteristics",
-          "exports of small firms"
-        ],
+        "en": ["trade by enterprise characteristics", "exports of small firms"],
         "it": [
           "esportazioni per dimensione d'impresa",
           "commercio estero delle imprese",
@@ -321773,11 +321740,7 @@
     "created_at": "2026-12-27",
     "semantic_hints": {
       "aliases": {
-        "en": [
-          "exports by enterprise size",
-          "trade by enterprise characteristics",
-          "exports of small firms"
-        ],
+        "en": ["trade by enterprise characteristics", "exports of small firms"],
         "it": [
           "esportazioni per dimensione d'impresa",
           "commercio estero delle imprese",
@@ -322573,11 +322536,7 @@
     "created_at": "2026-12-27",
     "semantic_hints": {
       "aliases": {
-        "en": [
-          "exports by enterprise size",
-          "trade by enterprise characteristics",
-          "exports of small firms"
-        ],
+        "en": ["trade by enterprise characteristics", "exports of small firms"],
         "it": [
           "esportazioni per dimensione d'impresa",
           "commercio estero delle imprese",
@@ -323389,11 +323348,7 @@
     "created_at": "2026-12-27",
     "semantic_hints": {
       "aliases": {
-        "en": [
-          "exports by enterprise size",
-          "trade by enterprise characteristics",
-          "exports of small firms"
-        ],
+        "en": ["trade by enterprise characteristics", "exports of small firms"],
         "it": [
           "esportazioni per dimensione d'impresa",
           "commercio estero delle imprese",
@@ -324157,11 +324112,7 @@
     "created_at": "2026-12-27",
     "semantic_hints": {
       "aliases": {
-        "en": [
-          "exports by enterprise size",
-          "trade by enterprise characteristics",
-          "exports of small firms"
-        ],
+        "en": ["trade by enterprise characteristics", "exports of small firms"],
         "it": [
           "esportazioni per dimensione d'impresa",
           "commercio estero delle imprese",
@@ -357784,7 +357735,6 @@
     "created_at": "2026-12-27",
     "semantic_hints": {
       "aliases": {
-        "en": ["imports by enterprise size"],
         "it": ["importazioni per dimensione d'impresa"]
       },
       "topics": ["economy", "trade"],
@@ -358553,7 +358503,6 @@
     "created_at": "2026-12-27",
     "semantic_hints": {
       "aliases": {
-        "en": ["imports by enterprise size"],
         "it": ["importazioni per dimensione d'impresa"]
       },
       "topics": ["economy", "trade"],
@@ -359306,7 +359255,6 @@
     "created_at": "2026-12-27",
     "semantic_hints": {
       "aliases": {
-        "en": ["imports by enterprise size"],
         "it": ["importazioni per dimensione d'impresa"]
       },
       "topics": ["economy", "trade"],
@@ -360413,7 +360361,6 @@
     "created_at": "2026-12-27",
     "semantic_hints": {
       "aliases": {
-        "en": ["imports by enterprise size"],
         "it": ["importazioni per dimensione d'impresa"]
       },
       "topics": ["economy", "trade"],
@@ -361198,7 +361145,6 @@
     "created_at": "2026-12-27",
     "semantic_hints": {
       "aliases": {
-        "en": ["imports by enterprise size"],
         "it": ["importazioni per dimensione d'impresa"]
       },
       "topics": ["economy", "trade"],
@@ -361999,7 +361945,6 @@
     "created_at": "2026-12-27",
     "semantic_hints": {
       "aliases": {
-        "en": ["imports by enterprise size"],
         "it": ["importazioni per dimensione d'impresa"]
       },
       "topics": ["economy", "trade"],
@@ -362800,7 +362745,6 @@
     "created_at": "2026-12-27",
     "semantic_hints": {
       "aliases": {
-        "en": ["imports by enterprise size"],
         "it": ["importazioni per dimensione d'impresa"]
       },
       "topics": ["economy", "trade"],
