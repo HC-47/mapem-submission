@@ -58,6 +58,25 @@ def read_json(path: Path) -> Any:
     return json.loads(path.read_text(encoding="utf-8"))
 
 
+def contract_sha256(path: Path) -> str:
+    """The digest of a pinned contract, a file or a folder with one file per table.
+
+    For a folder it is the digest of the list of its files, the one anybody can
+    print from inside it: `LC_ALL=C sha256sum *.json | sha256sum`. The same
+    function is in mapem and mapem-eurostat.
+    """
+    if not path.is_dir():
+        return sha256_file(path)
+    listing = "".join(f"{sha256_file(item)}  {item.name}\n" for item in sorted(path.glob("*.json")))
+    return hashlib.sha256(listing.encode()).hexdigest()
+
+
+def read_contract(path: Path) -> list[Any]:
+    """The dataset entries of a provider's contract, in a file or in a folder."""
+    files = sorted(path.glob("*.json")) if path.is_dir() else [path]
+    return [entry for item in files for entry in read_json(item)]
+
+
 def read_yaml(path: Path) -> dict[str, Any]:
     value = yaml.safe_load(path.read_text(encoding="utf-8"))
     if not isinstance(value, dict):
@@ -87,9 +106,9 @@ def verify_pinned_contracts(errors: list[str]) -> None:
     ):
         contract = lock[key]
         path = ROOT / contract["path"]
-        if not path.is_file():
+        if not path.exists():
             errors.append(f"pinned contract is missing: {contract['path']}")
-        elif sha256_file(path) != contract["sha256"]:
+        elif contract_sha256(path) != contract["sha256"]:
             errors.append(f"pinned contract checksum mismatch: {contract['path']}")
 
 
