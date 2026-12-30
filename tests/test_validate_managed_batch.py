@@ -28,9 +28,7 @@ class ManagedBatchContractTests(unittest.TestCase):
         self.batch = Path(self.temporary.name) / "managed-batches" / self.batch_id
         self.release = self.batch / "datasets" / self.dataset_id / self.version
         self.release.mkdir(parents=True)
-        configs = json.loads(
-            (ROOT / "contracts" / "eurostat-datasets.json").read_text(encoding="utf-8")
-        )
+        configs = validator.read_contract(ROOT / "contracts" / "eurostat-datasets")
         config = next(item for item in configs if item["id"] == self.dataset_id)
         metadata = {
             "schema_version": "1.0",
@@ -157,8 +155,8 @@ class ManagedBatchContractTests(unittest.TestCase):
             "provider": "Eurostat",
             "generated_at": "2099-01-01T00:00:00Z",
             "geography": {"scheme": "NUTS", "version": "2024"},
-            "source_config_sha256": validator.sha256_file(
-                ROOT / "contracts" / "eurostat-datasets.json"
+            "source_config_sha256": validator.contract_sha256(
+                ROOT / "contracts" / "eurostat-datasets"
             ),
             "datasets": [
                 {
@@ -405,6 +403,22 @@ class ManagedBatchContractTests(unittest.TestCase):
         manifest.update(changes)
         manifest_path.write_text(yaml.safe_dump(manifest, sort_keys=False), encoding="utf-8")
 
+    def test_a_contract_split_by_table_is_pinned_by_the_list_of_its_files(self) -> None:
+        folder = Path(self.temporary.name) / "eurostat-datasets"
+        folder.mkdir()
+        for name, entry in (("ilc_li02", "b"), ("nrg_bal_c", "a")):
+            (folder / f"{name}.json").write_text(json.dumps([{"id": entry}]), encoding="utf-8")
+        self.assertEqual([item["id"] for item in validator.read_contract(folder)], ["b", "a"])
+        listing = "".join(
+            f"{validator.sha256_file(folder / name)}  {name}\n"
+            for name in ("ilc_li02.json", "nrg_bal_c.json")
+        )
+        pinned = validator.contract_sha256(folder)
+        self.assertEqual(pinned, hashlib.sha256(listing.encode()).hexdigest())
+        # One table more, one less, one moved to another name: each is another contract.
+        (folder / "ilc_li02.json").rename(folder / "ilc_li03.json")
+        self.assertNotEqual(validator.contract_sha256(folder), pinned)
+
     def test_a_jrc_batch_passes_with_the_jrc_contracts(self) -> None:
         self._as_jrc()
         report = self._validate()
@@ -413,7 +427,7 @@ class ManagedBatchContractTests(unittest.TestCase):
     def test_a_jrc_batch_cannot_carry_the_eurostat_configuration(self) -> None:
         self._as_jrc()
         self._edit_manifest(
-            source_config_sha256=validator.sha256_file(ROOT / "contracts" / "eurostat-datasets.json")
+            source_config_sha256=validator.contract_sha256(ROOT / "contracts" / "eurostat-datasets")
         )
         report = self._validate()
         self.assertIn("batch.yaml: JRC source configuration is not the pinned contract", report.errors)

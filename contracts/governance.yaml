@@ -22,10 +22,11 @@ limits:
 
 managed_batches:
   # A batch carries one provider. Each one has its pinned configuration and
-  # provenance schema, copied from the core with the lock above.
+  # provenance schema, copied from the core with the lock above. The
+  # configuration is a file, or a folder with one file per source table.
   providers:
     Eurostat:
-      config: eurostat-datasets.json
+      config: eurostat-datasets
       provenance_schema: eurostat-provenance.schema.json
     JRC:
       config: jrc-datasets.json

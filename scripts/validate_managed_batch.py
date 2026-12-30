@@ -13,7 +13,9 @@ from validate_submission import (
     CONTRACTS,
     MAX_REPORTED_ERRORS,
     REQUIRED_FILES,
+    contract_sha256,
     git,
+    read_contract,
     read_json,
     read_yaml,
     sha256_file,
@@ -216,12 +218,12 @@ def validate_managed_batch(directory: Path, report: ManagedBatchReport) -> None:
     if manifest.get("channel") != limits["channel"]:
         report.errors.append("batch.yaml: channel must be managed_public")
     config_path = CONTRACTS / contracts["config"]
-    if manifest.get("source_config_sha256") != sha256_file(config_path):
+    if manifest.get("source_config_sha256") != contract_sha256(config_path):
         report.errors.append(
             f"batch.yaml: {provider} source configuration is not the pinned contract"
         )
 
-    configs = {item["id"]: item for item in read_json(config_path)}
+    configs = {item["id"]: item for item in read_contract(config_path)}
     entries = manifest.get("datasets", [])
     if not isinstance(entries, list):
         entries = []

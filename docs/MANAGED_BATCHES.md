@@ -41,8 +41,10 @@ The manifest validates against `contracts/managed-batch.schema.json` and declare
 
 - stable `batch_id`, `provider` (`Eurostat`, `JRC`, `ECB` or `WorldBank`, one per batch) and `channel: managed_public`;
 - generation timestamp and geography contract `NUTS/2024`;
-- SHA-256 of the provider's pinned configuration, `contracts/eurostat-datasets.json`,
-  `contracts/jrc-datasets.json`, `contracts/ecb-datasets.json` or `contracts/worldbank-datasets.json`;
+- SHA-256 of the provider's pinned configuration, `contracts/eurostat-datasets/`,
+  `contracts/jrc-datasets.json`, `contracts/ecb-datasets.json` or `contracts/worldbank-datasets.json`.
+  Eurostat's is a folder with one file per source table, and its digest is the one of the list of its
+  files: `cd contracts/eurostat-datasets && LC_ALL=C sha256sum *.json | sha256sum`;
 - every changed dataset, candidate and previous version, exact directory and row count;
 - SHA-256 of `dataset.yaml`, `observations.csv` and `provenance.json`;
 - regression counts, coverage loss, removal fraction and an empty failure list;
